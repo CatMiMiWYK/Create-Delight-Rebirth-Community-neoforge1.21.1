@@ -9,11 +9,21 @@ Thumbs.db
 # Additional archive exclusions not covered by .gitignore.
 *.mrpack
 *.7z
+/client-full.zip
+/curseforge-export.zip
+/server-pack.zip
+/server-installer.zip
 
 # Repository maintenance files.
 docs
 pack
 scripts
+artifacts
+dist
+.cache
+.bkmpw
+.pw
+node_modules
 .agents
 .github
 .vscode
@@ -21,6 +31,16 @@ scripts
 package.json
 package-lock.json
 AGENTS.md
+CHANGELOG.md
+CONTRIBUTING.md
+LICENSE
+README.md
+.prettierignore
+.prettierrc
 .gitattributes
 devtool.bat
 devtool.sh
+
+# Launcher / local runtime directories that are not part of a distribution.
+PCL
+local
