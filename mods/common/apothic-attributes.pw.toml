@@ -3,11 +3,7 @@ filename = "ApothicAttributes-1.21.1-2.10.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "6a6b84d09801621df5cc2c8a68f35bd93a6cda0f"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 8502288
-project-id = 898963
+url = "https://github.com/CatMiMiWYK/CDPR-External-Mods/releases/download/v1.21.1-aeronautics-mods/apothic-attributes.pw__091ec431.jar"
+hash-format = "sha256"
+hash = "091ec4317de6593a2dbb85d930434952a91345351fcaabeb12cc835969086b14"
+mode = "url"

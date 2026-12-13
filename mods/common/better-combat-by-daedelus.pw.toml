@@ -3,11 +3,7 @@ filename = "bettercombat-neoforge-2.4.0+1.21.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "bacbc8c86671663e9998b141c5732250c1f4d4fb"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 8430183
-project-id = 639842
+url = "https://github.com/CatMiMiWYK/CDPR-External-Mods/releases/download/v1.21.1-aeronautics-mods/better-combat-by-daedelus.pw__1deb6968.jar"
+hash-format = "sha256"
+hash = "1deb6968fa03603069d987f5b1e5ab446e05062d91f06a92441470c92d3fa558"
+mode = "url"

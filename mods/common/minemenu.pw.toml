@@ -1,0 +1,8 @@
+name = "MineMenu"
+filename = "MineMenu-neoforge-1.21-1.14.2.jar"
+side = "both"
+[download]
+url = "https://github.com/CatMiMiWYK/CDPR-External-Mods/releases/download/v1.21.1-aeronautics-mods/minemenu.pw__d1e9d2bf.jar"
+hash-format = "sha256"
+hash = "d1e9d2bfdeb47f18b66eacc88851688dfa5ee34bd0a9493367626e691a641ea7"
+mode = "url"
