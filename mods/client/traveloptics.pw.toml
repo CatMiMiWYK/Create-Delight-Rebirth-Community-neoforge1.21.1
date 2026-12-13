@@ -1,6 +1,6 @@
 name = "Traveloptics"
 filename = "traveloptics-1.21.1-7.2.0.jar"
-side = "both"
+side = "client"
 
 [download]
 url = "https://github.com/CatMiMiWYK/CDPR-External-Mods/releases/download/v1.21.1-1/traveloptics-1.21.1-7.2.0.jar"
