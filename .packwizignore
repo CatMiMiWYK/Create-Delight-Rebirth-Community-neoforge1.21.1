@@ -1,10 +1,14 @@
 # Extra bkmpw distribution exclusions.
 # Supplements .gitignore with files that should not be distributed.
+# Root-only entries are anchored with a leading slash so nested folders
+# such as config/crash_assistant/scripts are untouched.
 
 # Local bookkeeping inside otherwise allowed directories.
 **/.gitignore
 **/.DS_Store
 Thumbs.db
+**/*.bak
+**/*.bak/**
 
 # Additional archive exclusions not covered by .gitignore.
 *.mrpack
@@ -14,33 +18,34 @@ Thumbs.db
 /server-pack.zip
 /server-installer.zip
 
-# Repository maintenance files.
-docs
-pack
-scripts
-artifacts
-dist
-.cache
-.bkmpw
-.pw
-node_modules
-.agents
-.github
-.vscode
-.husky
-package.json
-package-lock.json
-AGENTS.md
-CHANGELOG.md
-CONTRIBUTING.md
-LICENSE
-README.md
-.prettierignore
-.prettierrc
-.gitattributes
-devtool.bat
-devtool.sh
+# Repository maintenance files (root only).
+/docs
+/pack
+/scripts
+/artifacts
+/dist
+/.cache
+/.bkmpw
+/.pw
+/node_modules
+/.agents
+/.github
+/.vscode
+/.husky
+/package.json
+/package-lock.json
+/AGENTS.md
+/CHANGELOG.md
+/CONTRIBUTING.md
+/LICENSE
+/README.md
+/.prettierignore
+/.prettierrc
+/.gitattributes
+/devtool.bat
+/devtool.sh
 
 # Launcher / local runtime directories that are not part of a distribution.
-PCL
-local
+/PCL
+/local
+config/bountiful/errors.log

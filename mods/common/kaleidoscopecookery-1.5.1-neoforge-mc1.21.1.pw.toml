@@ -3,7 +3,11 @@ filename = "kaleidoscopecookery-1.5.1-neoforge+mc1.21.1.jar"
 side = "common"
 
 [download]
-url = "https://cdn.modrinth.com/data/v17FatAc/versions/7vH6mhde/kaleidoscopecookery-1.5.1-neoforge%2Bmc1.21.1.jar"
-hash-format = "sha512"
-hash = "8d2d89fd83a9440d2b6045d564a05c9e6cfdeafd80e1ab7f385993618d91605a28a692c332a3df6ef2c9a3df3bdc85f644dddcb02ee69a3e17fcc9852ab31406"
-mode = "url"
+hash-format = "sha1"
+hash = "2d5aca874bd5920d5c716da4f1d500b3f4ab6d56"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8945532
+project-id = 1309203
