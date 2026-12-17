@@ -1,0 +1,16 @@
+{
+	id: "051AD7319446C4E0"
+	loot_size: 1
+	order_index: 15
+	rewards: [
+		{ id: "5A06CDE1C97F7B11", item: { count: 1, id: "ae2:logic_processor" } }
+		{ id: "640821DD7BB2BBE9", item: { count: 1, id: "ae2:printed_calculation_processor" } }
+		{ id: "1E406F4893B0AEFE", item: { count: 1, id: "ae2:engineering_processor" } }
+		{ id: "17A2821B24EED814", item: { count: 1, id: "ae2:calculation_processor" } }
+		{ id: "1A6FA50FD99B8E3B", item: { count: 1, id: "ae2:printed_engineering_processor" } }
+		{ id: "1F586945061832A4", item: { count: 1, id: "ae2:printed_logic_processor" } }
+		{ id: "1D90BCBD4A212EF7", item: { count: 1, id: "ae2:printed_silicon" } }
+		{ id: "16B65D6EE79EF45F", item: { count: 1, id: "megacells:accumulation_processor" } }
+		{ id: "2F3C9446190EF534", item: { count: 1, id: "megacells:printed_accumulation_processor" } }
+	]
+}

@@ -1,0 +1,75 @@
+{
+	id: "2538494FC6E89C28"
+	loot_size: 1
+	order_index: 22
+	rewards: [
+		{
+			id: "6741E3301177EB69"
+			item: {
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "79E5EB03EE9852A4"
+			item: {
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "008E7D82A948DBB7"
+			item: {
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "2D1EA112D4BDB3D1"
+			item: {
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 1.5f
+		}
+		{
+			id: "50A3E2956D92B7CB"
+			item: {
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 1.5f
+		}
+		{
+			id: "46B55D2ACDF52EA9"
+			item: {
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 1.5f
+		}
+		{
+			id: "64DD5FB527EC2FE2"
+			item: {
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 1.5f
+		}
+		{ id: "315303C79DB42BD2", item: { count: 1, id: "gateways:gate_pearl" } }
+		{ id: "406E9838718147FF", item: { count: 1, id: "gateways:gate_pearl" } }
+		{ id: "4DC4C50F2C669E7C", item: { count: 1, id: "gateways:gate_pearl" } }
+		{ id: "3A400F8121BEC200", item: { count: 1, id: "gateways:gate_pearl" } }
+		{ id: "0EF2204D60FB7773", item: { count: 1, id: "gateways:gate_pearl" } }
+		{ id: "35EDA2C3CC887237", item: { count: 1, id: "gateways:gate_pearl" } }
+		{ id: "1D4749C0003EF7F2", item: { count: 1, id: "gateways:gate_pearl" } }
+		{ id: "3F2D1A6E6AD6003A", item: { count: 1, id: "gateways:gate_pearl" } }
+		{ id: "08D5C0CA1059CF88", item: { count: 1, id: "gateways:gate_pearl" } }
+		{ id: "31A1EA4193850DF6", item: { count: 1, id: "gateways:gate_pearl" } }
+		{ id: "247A8ACB86D3DD01", item: { count: 1, id: "gateways:gate_pearl" } }
+		{ id: "507F47B1A635EC42", item: { count: 1, id: "gateways:gate_pearl" } }
+	]
+}

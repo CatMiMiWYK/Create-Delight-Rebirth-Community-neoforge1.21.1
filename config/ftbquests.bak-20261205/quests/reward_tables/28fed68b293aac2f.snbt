@@ -1,0 +1,19 @@
+{
+	id: "28FED68B293AAC2F"
+	loot_size: 1
+	order_index: 23
+	rewards: [
+		{ id: "1E76FACE79050FBB", item: { count: 1, id: "gateways:gate_pearl" } }
+		{ id: "731905F7235D2C3D", item: { count: 1, id: "gateways:gate_pearl" } }
+		{ id: "0F3C3EAE777664AE", item: { count: 1, id: "gateways:gate_pearl" } }
+		{ id: "212950CB6ECCC9E2", item: { count: 1, id: "gateways:gate_pearl" } }
+		{ id: "7980AEF5CAEF42E8", item: { count: 1, id: "gateways:gate_pearl" } }
+		{ id: "6E5C99CB6B4FB796", item: { count: 1, id: "gateways:gate_pearl" } }
+		{ id: "4D6D518C83D21E22", item: { count: 1, id: "gateways:gate_pearl" } }
+		{ id: "3E8EC252DB5E4DC2", item: { count: 1, id: "gateways:gate_pearl" } }
+		{ id: "76FB5343D059F95F", item: { count: 1, id: "gateways:gate_pearl" } }
+		{ id: "539ED9F9BB0F7FB8", item: { count: 1, id: "gateways:gate_pearl" } }
+		{ id: "3E5D7181A5518DA3", item: { count: 1, id: "gateways:gate_pearl" } }
+		{ id: "4800301A32630231", item: { count: 1, id: "gateways:gate_pearl" } }
+	]
+}

@@ -22,7 +22,8 @@ function combination(event, inputs, output, count) {
   event.custom(recipe).id(`refurbished_furniture:combining/${output.split(':')[1]}`);
   //增加机动兼容
   if (inputs.length == 2)
-    cd_deploy(output, inputs).id(`createdelightcore:deploying/${output.split(':')[1]}`);
+    cd_deploy(output, inputs)
+      .id(`createdelightcore:deploying/${output.split(':')[1]}`);
   else if (inputs.length > 2) {
     let deploy_list = [];
     for (let index = 1; index < inputs.length; index++) {

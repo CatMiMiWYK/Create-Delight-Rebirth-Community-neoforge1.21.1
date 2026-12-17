@@ -1,0 +1,10 @@
+{
+	id: "7C7F5EC61AC97C50"
+	loot_size: 1
+	order_index: 16
+	rewards: [
+		{ id: "4F6F5784645273C2", item: { components: { "ftbquests:missing_item": "blackknightarmor:frost_beast_axe" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "3A22856B38491FF9", item: { components: { "ftbquests:missing_item": "blackknightarmor:black_knight_sword" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "7AC7B9BFFB4962C1", item: { components: { "ftbquests:missing_item": "blackknightarmor:lava_great_sword" }, count: 1, id: "ftbquests:missing_item" } }
+	]
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "user": {
+      "type": "player",
+      "name": "White_LXB",
+      "uniqueId": "d1ad994c-c513-4fe5-9524-3ef9a6b41f9c"
+    },
+    "time": 1797439677037,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/7csJau3fbW"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "White_LXB",
+      "uniqueId": "d1ad994c-c513-4fe5-9524-3ef9a6b41f9c"
+    },
+    "time": 1797436321172,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/iaUIybybsd"
+    }
+  }
+]

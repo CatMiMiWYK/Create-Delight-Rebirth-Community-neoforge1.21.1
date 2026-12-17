@@ -1,0 +1,11 @@
+{
+	id: "07353B900F4DA13F"
+	loot_size: 1
+	order_index: 20
+	rewards: [
+		{ id: "03FA2370359CFA1C", item: { count: 1, id: "farmersrespite:green_tea" } }
+		{ id: "2C13F3CF5B520EB5", item: { count: 1, id: "farmersrespite:yellow_tea" } }
+		{ id: "720CBA7881192B2D", item: { count: 1, id: "farmersrespite:black_tea" } }
+		{ id: "3780AE7E4A47E98B", item: { count: 1, id: "youkaishomecoming:white_tea" } }
+	]
+}

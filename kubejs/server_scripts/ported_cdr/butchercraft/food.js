@@ -17,9 +17,7 @@ ServerEvents.recipes((e) => {
     .loops(1)
     .id('createdelightcore:braised_intestines_in_brown_sauce');
   e.recipes.farmersdelight
-    .cooking(
-      'meals',
-      [
+    .cooking('meals', [
         'butchercraft:cooked_tripe',
         'dumplings_delight:greenonion',
         'butchercraft:lard',
@@ -42,9 +40,7 @@ ServerEvents.recipes((e) => {
     .heated()
     .id('createdelightcore:boiling_water_cabbage');
   e.recipes.farmersdelight
-    .cooking(
-      'meals',
-      ['dumplings_delight:chinese_cabbage', 'vintagedelight:salt_dust', 'minecraft:water_bucket'],
+    .cooking('meals', ['dumplings_delight:chinese_cabbage', 'vintagedelight:salt_dust', 'minecraft:water_bucket'],
       'createdelightcore:boiling_water_cabbage',
       1.0,
       200,

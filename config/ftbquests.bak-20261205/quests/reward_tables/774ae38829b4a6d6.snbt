@@ -1,0 +1,36 @@
+{
+	id: "774AE38829B4A6D6"
+	loot_size: 1
+	order_index: 5
+	rewards: [
+		{ id: "1D13208A8DA691CF", item: { count: 1, id: "minecraft:dirt" } }
+		{ id: "4EB62EBDAEED7DC5", item: { count: 1, id: "minecraft:mangrove_roots" } }
+		{ id: "46D78D8DE0A968DE", item: { count: 1, id: "minecraft:dead_tube_coral_block" } }
+		{ id: "463809B78008DA93", item: { count: 1, id: "minecraft:cut_red_sandstone_slab" } }
+		{ id: "391B08FDFFCE7B06", item: { count: 1, id: "minecraft:cobweb" } }
+		{
+			count: 8
+			id: "5D99C9CF7E41A164"
+			item: {
+				count: 1
+				id: "minecraft:iron_nugget"
+			}
+		}
+		{
+			count: 8
+			id: "7A1C656ADB23E64D"
+			item: {
+				count: 1
+				id: "quark:clear_shard"
+			}
+		}
+		{
+			count: 4
+			id: "63B06210C2934154"
+			item: {
+				count: 1
+				id: "vinery:coarse_dirt_slab"
+			}
+		}
+	]
+}

@@ -46,6 +46,22 @@
 					}
 					type: "item"
 				}
+				{
+					id: "04644E4B885E544D"
+					item: {
+						count: 1
+						id: "exposure:camera"
+					}
+					type: "item"
+				}
+				{
+					id: "5672433B5BC759CB"
+					item: {
+						count: 1
+						id: "exposure:high_sensitivity_color_film"
+					}
+					type: "item"
+				}
 			]
 			shape: "hexagon"
 			size: 4.0d
@@ -360,29 +376,6 @@
 			y: 1.0d
 		}
 		{
-			icon: {
-				id: "minecraft:brick"
-			}
-			id: "6D88BDC3681A445F"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "6FE2492283ED6A85"
-				item: {
-					count: 1
-					id: "minecraft:enchanted_golden_apple"
-				}
-				type: "item"
-			}]
-			shape: "pentagon"
-			size: 2.0d
-			tasks: [{
-				id: "294ED5BD3E8222C1"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: 5.0d
-		}
-		{
 			dependencies: ["55C42BCE0E399B3D"]
 			id: "1D22CD4640CF708B"
 			quest_enhance_disable_scroll_paging: false
@@ -620,39 +613,6 @@
 					item: {
 						count: 1
 						id: "universalscroll:forgotten_her"
-					}
-					type: "item"
-				}
-				{
-					id: "00585776618EEE8E"
-					item: {
-						components: {
-							"ftbquests:missing_item": "exposure:camera"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
-					type: "item"
-				}
-				{
-					id: "2A2EFB90103E2CA7"
-					item: {
-						components: {
-							"ftbquests:missing_item": "exposure:color_film"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
-					}
-					type: "item"
-				}
-				{
-					id: "2A4E5C78F8E81838"
-					item: {
-						components: {
-							"ftbquests:missing_item": "exposure:lightroom"
-						}
-						count: 1
-						id: "ftbquests:missing_item"
 					}
 					type: "item"
 				}

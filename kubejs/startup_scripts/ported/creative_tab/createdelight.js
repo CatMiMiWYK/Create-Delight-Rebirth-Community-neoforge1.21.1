@@ -3,11 +3,7 @@
 try {
   // 物品栏分类
   StartupEvents.modifyCreativeTab('createdelightcore:food', (e) => {
-    const add = (arr) =>
-      global.cdTabAdd(
-        e,
-        arr.filter((i) => global.itemStackExists(i))
-      );
+    const add = (arr) => global.cdTabAdd(e, arr.filter((i) => global.itemStackExists(i)));
     //食物
     add([
       // 原材料
@@ -91,11 +87,7 @@ try {
     ]);
   });
   StartupEvents.modifyCreativeTab('createdelightcore:misc', (e) => {
-    const add = (arr) =>
-      global.cdTabAdd(
-        e,
-        arr.filter((i) => global.itemStackExists(i))
-      );
+    const add = (arr) => global.cdTabAdd(e, arr.filter((i) => global.itemStackExists(i)));
     add([
       // 矿物
       'createdelightcore:enriched_sky_stone_block',
@@ -161,11 +153,7 @@ try {
     ]);
   });
   StartupEvents.modifyCreativeTab('createdelightcore:fluid', (e) => {
-    const add = (arr) =>
-      global.cdTabAdd(
-        e,
-        arr.filter((i) => global.itemStackExists(i))
-      );
+    const add = (arr) => global.cdTabAdd(e, arr.filter((i) => global.itemStackExists(i)));
     add([
       // 熔融液体
       'createdelightcore:fire_dragon_blood_bucket',

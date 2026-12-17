@@ -1,0 +1,16 @@
+{
+  "id": "1797141853019-e208df50",
+  "startedAt": 1797141853019,
+  "endedAt": 1797142127024,
+  "active": false,
+  "interrupted": true,
+  "metrics": {
+    "durationMillis": 274005,
+    "rawIngress": 0,
+    "rawEgress": 0,
+    "tcpIngress": 0,
+    "tcpEgress": 0,
+    "udpIngress": 0,
+    "udpEgress": 0
+  }
+}

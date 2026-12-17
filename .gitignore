@@ -1,135 +1,57 @@
-# Repository allowlist. Runtime files are ignored by default.
-/*
-
-# Repo metadata
-!/.gitattributes
-!/.gitignore
-!/.prettierrc
-!/.prettierignore
-!/.github/
-!/.github/**
-!/.agents/
-!/.agents/**
-!/.husky/
-!/.husky/**
-!/.vscode/
-/.vscode/*
-!/.vscode/extensions.json
-
-# Pack metadata and generated release-root files
-!/package.json
-!/package-lock.json
-!/.pw/
-/.pw/*
-!/.pw/config.toml
-!/.packwizignore
-!/pack/
-!/pack/**
-!/options.txt
-
-# Docs and project assets
-!/README.md
-!/CONTRIBUTING.md
-!/AGENTS.md
-!/LICENSE
-!/docs/
-!/docs/**
-/docs/local/
-/docs/generated/
-
-# Launchers and local examples
-!/devtool.bat
-!/devtool.sh
-
-# Packwiz-managed downloads. Track descriptors, never downloaded jars/zips.
-!/mods/
-!/mods/*.pw.toml
-!/resourcepacks/
-!/resourcepacks/**
-!/shaderpacks/
-!/shaderpacks/**
-
-# Maintained pack data
-!/config/
-!/defaultconfigs/
-!/defaultconfigs/**
-!/kubejs/
-!/kubejs/**
-!/ldlib/
-!/ldlib/**
-!/hotai/
-!/hotai/**
-!/schematics/
-!/schematics/**
-!/tacz/
-!/tacz/**
-!/minemenu/
-!/minemenu/**
-!/roots/
-!/roots/**
-!/tlm_custom_pack/
-!/tlm_custom_pack/**
-!/fancymenu_data/
-!/fancymenu_data/**
-!/oei/
-!/oei/**
-!/skin_palettes/
-!/skin_palettes/**
-!/local/
-!/local/**
-!/scripts/
-!/scripts/**
-
-# Explicit runtime exclusions inside allowed directories.
-scripts/bin/*
-mods/*.jar
-mods/*.jar.disabled
-logs/
-crash-reports/
-saves/
-/world/
-/world*/
-libraries/
-versions/
-downloads/
-node_modules/
-server.properties
-eula.txt
-user_jvm_args.txt
-run.bat
-run.sh
-neoforge.jar
-minecraft_server*.jar
+# Runtime files and local-only artifacts are ignored; the pack content itself is tracked in full.
+/artifacts/
+/dist/
+/build/
+/node_modules/
+/.cache/
+/.bkmpw/
+/.probe/
+/logs/
+/crash-reports/
+/saves/
+/screenshots/
+/downloads/
+/simplebackups/
+/xaero/
+/XaeroWaypoints_BACKUP*/
+/*-natives/
+/dynamic-data-pack-cache/
+/dynamic-resource-pack-cache/
+/lightspeed-cache/
+/.lightspeed/
+/.mixin.out/
+/.pg-native/
+/.sable/
+/.gunsmithlib/
+/PCL/
+/test_server/
+/server/
+hs_err_pid*.log
+replay_pid*.log
 *.log
 *.lock
 *.tmp
+usercache.json
+usernamecache.json
+patchouli_data.json
+ponders_watched*.json
+TrashSlotSaveState.json
+command_history.txt
+observable_announce
 
-# Local dedicated test server runtime files.
-test_server/
+# Release export archives at repo root.
+/client-full.zip
+/curseforge-export.zip
+/server-pack.zip
+/server-installer.zip
+*.mrpack
+*.7z
 
-# Legacy local test server directory; keep ignored during migration.
-server/
+# Launcher-generated version files.
+/Create-Delight-Project-Rebirth-Aeronautics.jar
+/Create-Delight-Project-Rebirth-Aeronautics.json
 
-.probe
-kubejs/config/probe-settings.json
-kubejs/config/web_server.json
-kubejs/package.json
-.github/agents/kubejs-planner.agent.md
-.github/agents/kubejs-explore.agent.md
-.github/agents/kubejs-survey.agent.md
+# Generated/local repo docs.
+/docs/generated/
+/docs/local/
 
-# Release export artifacts.
-artifacts/
-*.zip
-!pack/**/*.zip
-!resourcepacks/**/*.zip
-!shaderpacks/**/*.zip
-!tacz/*.zip
-!kubejs/assets/**/*.zip
-
-# 缓存与备份不随包分发。
-config/inventory-particles/cache/
-config/QuantifiedAPI/
-kubejs/_backup-*/
-*.bak
-*.bak-*

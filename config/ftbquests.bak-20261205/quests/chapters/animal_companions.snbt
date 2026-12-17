@@ -1,0 +1,46 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "animal_companions"
+	group: "445171CC29E98940"
+	id: "385CDEE9B44CE7DF"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "329597CAA8B8D983"
+			tasks: [{
+				advancement: "minecraft:story/root"
+				criterion: ""
+				id: "443BF498DB0DC050"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2D43C89747A7B7EA"
+			tasks: [{
+				id: "03659C2299D467B9"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "72BA8A6D655609B8"
+			tasks: [{
+				id: "38BC20E2B47797FA"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2D498ED418390340"
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

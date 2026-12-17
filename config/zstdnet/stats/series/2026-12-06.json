@@ -1,0 +1,1265 @@
+{
+  "date": "2026-12-06",
+  "buckets": [
+    {
+      "start": 1796486400000,
+      "metrics": {
+        "durationMillis": 92066,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796486700000,
+      "metrics": {
+        "durationMillis": 39057,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796487000000,
+      "metrics": {
+        "durationMillis": 24060,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796487300000,
+      "metrics": {
+        "durationMillis": 28001,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796487600000,
+      "metrics": {
+        "durationMillis": 30063,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796487900000,
+      "metrics": {
+        "durationMillis": 30055,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796488200000,
+      "metrics": {
+        "durationMillis": 91532,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796518500000,
+      "metrics": {
+        "durationMillis": 133067,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796518800000,
+      "metrics": {
+        "durationMillis": 50999,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796519100000,
+      "metrics": {
+        "durationMillis": 290053,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796519400000,
+      "metrics": {
+        "durationMillis": 136021,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796519700000,
+      "metrics": {
+        "durationMillis": 91054,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796520000000,
+      "metrics": {
+        "durationMillis": 174066,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796520300000,
+      "metrics": {
+        "durationMillis": 129013,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796520600000,
+      "metrics": {
+        "durationMillis": 121062,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796520900000,
+      "metrics": {
+        "durationMillis": 155055,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796521200000,
+      "metrics": {
+        "durationMillis": 62047,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796521500000,
+      "metrics": {
+        "durationMillis": 113010,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796521800000,
+      "metrics": {
+        "durationMillis": 180051,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796522100000,
+      "metrics": {
+        "durationMillis": 132052,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796522400000,
+      "metrics": {
+        "durationMillis": 284130,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796523000000,
+      "metrics": {
+        "durationMillis": 115044,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796523300000,
+      "metrics": {
+        "durationMillis": 66003,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796523600000,
+      "metrics": {
+        "durationMillis": 243052,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796523900000,
+      "metrics": {
+        "durationMillis": 66041,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796524200000,
+      "metrics": {
+        "durationMillis": 300011,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796524500000,
+      "metrics": {
+        "durationMillis": 175004,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796524800000,
+      "metrics": {
+        "durationMillis": 191045,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796525100000,
+      "metrics": {
+        "durationMillis": 69047,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796525400000,
+      "metrics": {
+        "durationMillis": 162004,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796525700000,
+      "metrics": {
+        "durationMillis": 216059,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796526000000,
+      "metrics": {
+        "durationMillis": 298988,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796526300000,
+      "metrics": {
+        "durationMillis": 301005,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796526600000,
+      "metrics": {
+        "durationMillis": 299005,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796526900000,
+      "metrics": {
+        "durationMillis": 219003,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796527200000,
+      "metrics": {
+        "durationMillis": 119054,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796527500000,
+      "metrics": {
+        "durationMillis": 61001,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796527800000,
+      "metrics": {
+        "durationMillis": 183053,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796528100000,
+      "metrics": {
+        "durationMillis": 181045,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796528400000,
+      "metrics": {
+        "durationMillis": 71039,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796528700000,
+      "metrics": {
+        "durationMillis": 111999,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796529000000,
+      "metrics": {
+        "durationMillis": 243041,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796529300000,
+      "metrics": {
+        "durationMillis": 60001,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796529600000,
+      "metrics": {
+        "durationMillis": 212055,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796529900000,
+      "metrics": {
+        "durationMillis": 136040,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796530200000,
+      "metrics": {
+        "durationMillis": 300002,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796530500000,
+      "metrics": {
+        "durationMillis": 299001,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796530800000,
+      "metrics": {
+        "durationMillis": 301001,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796531100000,
+      "metrics": {
+        "durationMillis": 24826,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796531400000,
+      "metrics": {
+        "durationMillis": 166013,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796531700000,
+      "metrics": {
+        "durationMillis": 301001,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796532000000,
+      "metrics": {
+        "durationMillis": 250997,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796533800000,
+      "metrics": {
+        "durationMillis": 137029,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796534100000,
+      "metrics": {
+        "durationMillis": 118949,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796534400000,
+      "metrics": {
+        "durationMillis": 40049,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796534700000,
+      "metrics": {
+        "durationMillis": 172001,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796535000000,
+      "metrics": {
+        "durationMillis": 100252,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796535900000,
+      "metrics": {
+        "durationMillis": 182039,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796536200000,
+      "metrics": {
+        "durationMillis": 100054,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796536500000,
+      "metrics": {
+        "durationMillis": 85000,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796536800000,
+      "metrics": {
+        "durationMillis": 183040,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796537100000,
+      "metrics": {
+        "durationMillis": 162048,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796537400000,
+      "metrics": {
+        "durationMillis": 233999,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796537700000,
+      "metrics": {
+        "durationMillis": 120051,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796538000000,
+      "metrics": {
+        "durationMillis": 141578,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796541900000,
+      "metrics": {
+        "durationMillis": 162016,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796542200000,
+      "metrics": {
+        "durationMillis": 300000,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796542500000,
+      "metrics": {
+        "durationMillis": 300000,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796542800000,
+      "metrics": {
+        "durationMillis": 299000,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796543100000,
+      "metrics": {
+        "durationMillis": 301000,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796543400000,
+      "metrics": {
+        "durationMillis": 300000,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796543700000,
+      "metrics": {
+        "durationMillis": 300000,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796544000000,
+      "metrics": {
+        "durationMillis": 299999,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796544300000,
+      "metrics": {
+        "durationMillis": 300000,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796544600000,
+      "metrics": {
+        "durationMillis": 300001,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796544900000,
+      "metrics": {
+        "durationMillis": 300000,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796545200000,
+      "metrics": {
+        "durationMillis": 300001,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796545500000,
+      "metrics": {
+        "durationMillis": 299999,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796545800000,
+      "metrics": {
+        "durationMillis": 299001,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796546100000,
+      "metrics": {
+        "durationMillis": 300999,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796546400000,
+      "metrics": {
+        "durationMillis": 300000,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796546700000,
+      "metrics": {
+        "durationMillis": 300001,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796547000000,
+      "metrics": {
+        "durationMillis": 299999,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796547300000,
+      "metrics": {
+        "durationMillis": 299001,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796547600000,
+      "metrics": {
+        "durationMillis": 300000,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796547900000,
+      "metrics": {
+        "durationMillis": 300999,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796548200000,
+      "metrics": {
+        "durationMillis": 300000,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796548500000,
+      "metrics": {
+        "durationMillis": 47001,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796557500000,
+      "metrics": {
+        "durationMillis": 57022,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796557800000,
+      "metrics": {
+        "durationMillis": 300006,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796558100000,
+      "metrics": {
+        "durationMillis": 127198,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796560800000,
+      "metrics": {
+        "durationMillis": 59010,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796561100000,
+      "metrics": {
+        "durationMillis": 299004,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796561400000,
+      "metrics": {
+        "durationMillis": 301003,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796561700000,
+      "metrics": {
+        "durationMillis": 299004,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796562000000,
+      "metrics": {
+        "durationMillis": 300004,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796562300000,
+      "metrics": {
+        "durationMillis": 145001,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796562600000,
+      "metrics": {
+        "durationMillis": 214023,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796563200000,
+      "metrics": {
+        "durationMillis": 255023,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796563500000,
+      "metrics": {
+        "durationMillis": 300003,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796563800000,
+      "metrics": {
+        "durationMillis": 84000,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796564400000,
+      "metrics": {
+        "durationMillis": 132029,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796564700000,
+      "metrics": {
+        "durationMillis": 300002,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796565000000,
+      "metrics": {
+        "durationMillis": 301002,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    },
+    {
+      "start": 1796565300000,
+      "metrics": {
+        "durationMillis": 116001,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    }
+  ]
+}

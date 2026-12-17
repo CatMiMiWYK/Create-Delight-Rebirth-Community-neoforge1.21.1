@@ -1,0 +1,12 @@
+man_of_many_planes:economy_plane	inventory_particles:economy_plane/fallback/standard_0	0	0	8	8
+man_of_many_planes:economy_plane	inventory_particles:economy_plane/fallback/standard_1	8	0	8	8
+man_of_many_planes:economy_plane	inventory_particles:economy_plane/fallback/standard_2	16	0	8	8
+man_of_many_planes:economy_plane	inventory_particles:economy_plane/fallback/standard_3	24	0	8	8
+man_of_many_planes:economy_plane	inventory_particles:economy_plane/fallback/standard_4	32	0	8	8
+man_of_many_planes:economy_plane	inventory_particles:economy_plane/fallback/standard_5	40	0	8	8
+man_of_many_planes:scarlet_biplane	inventory_particles:scarlet_biplane/fallback/standard_0	48	0	8	8
+man_of_many_planes:scarlet_biplane	inventory_particles:scarlet_biplane/fallback/standard_1	56	0	8	8
+man_of_many_planes:scarlet_biplane	inventory_particles:scarlet_biplane/fallback/standard_2	64	0	8	8
+man_of_many_planes:scarlet_biplane	inventory_particles:scarlet_biplane/fallback/standard_3	72	0	8	8
+man_of_many_planes:scarlet_biplane	inventory_particles:scarlet_biplane/fallback/standard_4	80	0	8	8
+man_of_many_planes:scarlet_biplane	inventory_particles:scarlet_biplane/fallback/standard_5	88	0	8	8

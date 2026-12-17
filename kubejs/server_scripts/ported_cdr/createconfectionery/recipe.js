@@ -1,5 +1,6 @@
 ServerEvents.recipes((e) => {
-  remove_recipes_id(e, []);
+  remove_recipes_id(e, [
+  ]);
 
   e.replaceInput(
     { id: 'create_confectionery:black_chocolate_candy_1_recipe' },
@@ -17,4 +18,6 @@ ServerEvents.recipes((e) => {
     'create:bar_of_chocolate'
   );
   const { create } = e.recipes;
+
+
 });

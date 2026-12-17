@@ -1,5 +1,6 @@
 {
-    "tip": {
-        "translate": "createdelight.tip.enter_alexscaves_dimension"
-    }
+  "type": "tipsmod:simple",
+  "text": {
+    "translate": "createdelight.tip.enter_alexscaves_dimension"
+  }
 }

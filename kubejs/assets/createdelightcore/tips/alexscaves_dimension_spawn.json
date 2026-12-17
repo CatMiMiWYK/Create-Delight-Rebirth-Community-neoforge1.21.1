@@ -1,5 +1,6 @@
 {
-    "tip": {
-        "translate": "createdelight.tip.alexscaves_dimension_spawn"
-    }
+  "type": "tipsmod:simple",
+  "text": {
+    "translate": "createdelight.tip.alexscaves_dimension_spawn"
+  }
 }

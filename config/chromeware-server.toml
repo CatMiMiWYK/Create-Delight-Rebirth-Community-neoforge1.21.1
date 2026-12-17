@@ -11,6 +11,10 @@
 	limb_damage = false
 	#Implants nobody can have: item ids (chromeware:sandevistan). Installed ones are taken out and given back, and chromed mobs spawn without them. The Admin Book toggles them with a double-click.
 	disabled_implants = []
+	#Augments nobody can fit: item ids (chromeware:sandevistan_limitbreaker). Fitted ones are taken out and given back, and chromed mobs spawn without them. The Admin Book toggles them with a double-click.
+	disabled_augments = []
+	#Quickhacks nobody can run: quickhack ids (short_circuit, cyberpsychosis). Players and mobs can't upload them, and chromed mobs spawn without them.
+	disabled_quickhacks = []
 
 	[cyberpsychosis.humanity]
 		#Turn the whole Humanity and cyberpsychosis system on or off.
@@ -67,10 +71,6 @@
 		# Default: 8.0
 		# Range: 0.0 ~ 64.0
 		pet_range = 8.0
-		#Strain for killing a creature (%).
-		# Default: 0.25
-		# Range: 0.0 ~ 100.0
-		creature_kill = 0.25
 		#Strain for killing a player, villager, wandering trader or someone else's pet (%).
 		# Default: 1.0
 		# Range: 0.0 ~ 100.0
@@ -243,10 +243,6 @@
 [chromed_mobs]
 	#Let mobs spawn with cyberware. Off: no new chromed mobs, mobs that already have chrome keep it.
 	enabled = true
-	#Chance (%) that a zombie, skeleton, illager, piglin, villager, wandering trader, witch, enderman, iron golem or warden spawns with cyberware at medium regional difficulty on a fresh world (World Level 0). Easy areas halve it, the hardest raise it by half. Add other mobs with the entity tag chromeware:cyberware_mobs, keep mobs out with chromeware:no_cyberware.
-	# Default: 5.0
-	# Range: 0.0 ~ 100.0
-	spawn_chance = 5.0
 	#Chance (%) that a Tier 4 or Tier 5 chromed mob is a cyberpsycho and attacks anything alive it sees for good. Lower tiers are never cyberpsychos.
 	# Default: 30.0
 	# Range: 0.0 ~ 100.0
@@ -291,16 +287,24 @@
 	# Default: 540.0
 	# Range: 0.0 ~ 10000.0
 	tier_5_capacity = 540.0
+	#Chance (%) that a zombie, skeleton, illager, piglin, villager, wandering trader, witch, enderman, iron golem or warden spawns with cyberware at medium regional difficulty on a fresh world (World Level 0). Easy areas halve it, the hardest raise it by half. Add other mobs with the entity tag chromeware:cyberware_mobs, keep mobs out with chromeware:no_cyberware.
+	# Default: 0.5
+	# Range: 0.0 ~ 100.0
+	spawn_chance = 0.5
+	#Bosses (chromeware:bosses or bosses.boss_max_health) are this many times as likely to spawn with cyberware, at every World Level.
+	# Default: 3.0
+	# Range: 0.0 ~ 100.0
+	boss_spawn_multiplier = 3.0
+	#Chance (%) that a chromed mob whose build runs a Sandevistan actually gets one. Without it the mob has no operating system. Lower tiers also roll their usual chance to have an operating system at all.
+	# Default: 40.0
+	# Range: 0.0 ~ 100.0
+	sandevistan_chance = 40.0
 
 	[chromed_mobs.world_level]
 		#Make chromed mobs more common and higher tier as the world levels up. Off: the World Level 0 chances above always apply.
 		enabled = true
 		#Advancements that level the world up the first time anyone on it earns them: advancement id = points (minecraft:story/enter_the_nether=5). World Level is the share of all these points the world has earned, from 0 to 100. Spawn and tier chances slide in a straight line between their World Level 0 and 100 values.
 		milestones = ["minecraft:story/smelt_iron=2", "minecraft:story/mine_diamond=3", "minecraft:story/enter_the_nether=5", "minecraft:nether/find_fortress=3", "minecraft:nether/obtain_ancient_debris=4", "minecraft:story/follow_ender_eye=3", "minecraft:nether/summon_wither=6", "minecraft:end/kill_dragon=8", "minecraft:end/find_end_city=3", "minecraft:end/elytra=4", "minecraft:nether/netherite_armor=5", "minecraft:adventure/hero_of_the_village=4", "chromeware:rudimentary_implant=5", "chromeware:limitbreaker=7", "chromeware:silverhand=6", "chromeware:blackwallnt=8", "chromeware:debt_free=8", "chromeware:special=8", "chromeware:full_borg=8"]
-		#Chance (%) that a mob spawns with cyberware at World Level 100. Regional difficulty scales it the same way as the World Level 0 chance.
-		# Default: 12.0
-		# Range: 0.0 ~ 100.0
-		spawn_chance = 12.0
 		#Chance (%) that a chromed mob is Tier 2 at World Level 100.
 		# Default: 25.0
 		# Range: 0.0 ~ 100.0
@@ -317,6 +321,10 @@
 		# Default: 15.0
 		# Range: 0.0 ~ 100.0
 		tier_5_chance = 15.0
+		#Chance (%) that a mob spawns with cyberware at World Level 100. Regional difficulty scales it the same way as the World Level 0 chance.
+		# Default: 10.0
+		# Range: 0.0 ~ 100.0
+		spawn_chance = 10.0
 
 [launcher]
 	#Items the Projectile Launch System will not fire: item ids (minecraft:tnt), item tags (#createbigcannons:big_cartridges) or whole mods (createbigcannons:*).
@@ -369,18 +377,6 @@
 	# Default: 1.0
 	# Range: 0.0 ~ 100.0
 	alchemy_duration_per_level = 1.0
-	#Armor per Defense point from Mining (1 per level up to 14, then 2).
-	# Default: 0.05
-	# Range: 0.0 ~ 10.0
-	armor_per_defense = 0.05
-	#Max health per Health point from Farming and Fishing (2, 3, 4, then 5 per level).
-	# Default: 0.05
-	# Range: 0.0 ~ 10.0
-	health_per_health_point = 0.05
-	#Attack damage per Strength point from Foraging (1 per level up to 14, then 2).
-	# Default: 0.02
-	# Range: 0.0 ~ 10.0
-	damage_per_strength = 0.02
 	#Faster quickhack uploads per Netrunning level (%).
 	# Default: 1.0
 	# Range: 0.0 ~ 100.0
@@ -431,12 +427,25 @@
 	# Default: 1.0
 	# Range: 0.0 ~ 100.0
 	engineering_xp_multiplier = 1.0
+	#Armor from a level 50 Mining shard. Lower levels give a share that grows faster from level 15, in half points.
+	# Default: 4.0
+	# Range: 0.0 ~ 100.0
+	max_level_armor = 4.0
+	#Max health (%) from a level 50 Farming or Fishing shard, counted like Epimorphic Skeleton on base health plus flat health from other mods, and added to Epimorphic's bonus instead of multiplied by it. Lower levels give a share that grows faster from level 15, in steps of 10%. The default 50 with a stock Epimorphic Skeleton doubles a player's health.
+	# Default: 50.0
+	# Range: 0.0 ~ 1000.0
+	max_level_health = 50.0
+	#Attack damage from a level 50 Foraging shard. Lower levels give a share that grows faster from level 15, in half points.
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	max_level_damage = 2.0
 
 [netrunning]
 	#How far away (blocks) you can scan, quickhack mobs and players and hack devices.
 	# Default: 32.0
 	# Range: 4.0 ~ 128.0
 	quickhack_range = 32.0
+	shitasshrex = false
 
 [engrams]
 	#How long an engram controls a body after winning a Take Over breach or being handed control.
@@ -531,6 +540,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.adrenaline_converter]
 		armor = 0.0
@@ -546,6 +561,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:adreno_trigger"]
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.adreno_trigger]
 		armor = 0.0
@@ -561,6 +582,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:adrenaline_converter"]
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.atomic_sensors]
 		armor = 0.0
@@ -576,6 +603,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.axolotl]
 		armor = 0.0
@@ -588,6 +621,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:newton_module"]
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.bioconductor]
 		armor = 0.0
@@ -603,6 +642,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:cox_2_cybersomatic_optimizer"]
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.biomonitor]
 		armor = 0.0
@@ -621,6 +666,12 @@
 		# Default: 20.0
 		# Range: 0.0 ~ 100.0
 		immuno_pump_strain_threshold = 20.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.bionic_joints]
 		armor = 3.0
@@ -630,6 +681,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.black_mamba]
 		armor = 0.0
@@ -645,6 +702,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.blood_pump]
 		armor = 0.0
@@ -669,6 +732,12 @@
 		# Default: 2
 		# Range: 0 ~ 4
 		augment_slots = 2
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.camillo_ram_manager]
 		armor = 0.0
@@ -690,6 +759,12 @@
 		# Default: 2
 		# Range: 0 ~ 4
 		augment_slots = 2
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:ram_reallocator"]
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.carapace]
 		armor = 2.5
@@ -702,6 +777,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.chitin]
 		armor = 5.0
@@ -714,6 +795,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.chrome_compressor]
 		armor = 0.0
@@ -726,6 +813,12 @@
 		# Default: 0
 		# Range: 0 ~ 4
 		augment_slots = 0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.clairvoyant]
 		# Default: 5.0
@@ -741,6 +834,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:stalker"]
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.clutch_padding]
 		armor = 0.0
@@ -753,6 +852,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:isometric_stabilizer"]
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.cockatrice]
 		# Default: 5.0
@@ -768,6 +873,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.chest_machine_gun]
 		armor = 0.0
@@ -780,6 +891,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:built_in_cooker"]
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.cogito_lattice]
 		armor = 2.5
@@ -795,6 +912,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.countershell]
 		armor = 2.0
@@ -819,6 +942,12 @@
 		# Default: 2
 		# Range: 0 ~ 4
 		augment_slots = 2
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.cox_2_cybersomatic_optimizer]
 		armor = 0.0
@@ -834,6 +963,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:bioconductor"]
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.cyber_arm]
 		armor = 1.0
@@ -852,6 +987,12 @@
 		# Default: 0
 		# Range: 0 ~ 4
 		augment_slots = 0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.cyber_head]
 		armor = 1.0
@@ -867,6 +1008,12 @@
 		# Default: 0
 		# Range: 0 ~ 4
 		augment_slots = 0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.cyber_leg]
 		armor = 3.5
@@ -888,6 +1035,12 @@
 		# Default: 0
 		# Range: 0 ~ 4
 		augment_slots = 0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.cyber_torso]
 		armor = 6.0
@@ -903,6 +1056,12 @@
 		# Default: 0
 		# Range: 0 ~ 4
 		augment_slots = 0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.cyberdeck]
 		armor = 0.0
@@ -927,6 +1086,12 @@
 		# Default: 2
 		# Range: 0 ~ 4
 		augment_slots = 2
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:amplifier", "chromeware:limiter"]
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.deep_field_visual_interface]
 		armor = 0.0
@@ -942,6 +1107,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:visual_cortex_support"]
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.dense_marrow]
 		armor = 1.5
@@ -957,6 +1128,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.doomsayer]
 		# Default: 5.0
@@ -972,6 +1149,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.electromag_recycler]
 		armor = 0.0
@@ -984,6 +1167,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:feedback_circuit"]
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.epimorphic_skeleton]
 		armor = 4.0
@@ -996,6 +1185,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.ex_disk]
 		armor = 0.0
@@ -1011,6 +1206,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.extendo_grip]
 		armor = 0.0
@@ -1026,6 +1227,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.feedback_circuit]
 		armor = 0.0
@@ -1038,6 +1245,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:electromag_recycler"]
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.feen_x]
 		armor = 1.0
@@ -1053,6 +1266,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.fortified_ankles]
 		armor = 2.5
@@ -1071,6 +1290,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.gorilla_arms]
 		armor = 0.0
@@ -1113,6 +1338,12 @@
 		# Default: 2
 		# Range: 0 ~ 4
 		augment_slots = 2
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.handle_wrap]
 		armor = 0.0
@@ -1125,6 +1356,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.heal_on_kill]
 		armor = 0.0
@@ -1137,6 +1374,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.immovable_force]
 		armor = 0.0
@@ -1152,6 +1395,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.isometric_stabilizer]
 		armor = 0.0
@@ -1164,6 +1413,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:clutch_padding"]
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.jenkins_tendons]
 		armor = 1.5
@@ -1182,6 +1437,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.kinetic_frame]
 		armor = 2.5
@@ -1197,6 +1458,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.kiroshi_optics]
 		# Default: 5.0
@@ -1209,6 +1476,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.leeroy_ligament_system]
 		armor = 1.0
@@ -1221,6 +1494,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.lynx_paws]
 		armor = 1.0
@@ -1236,6 +1515,12 @@
 		# Default: 2
 		# Range: 0 ~ 4
 		augment_slots = 2
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.mantis_blades]
 		armor = 0.0
@@ -1269,6 +1554,12 @@
 		# Default: 2
 		# Range: 0 ~ 4
 		augment_slots = 2
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.mechatronic_core]
 		armor = 0.0
@@ -1284,6 +1575,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.memory_boost]
 		armor = 0.0
@@ -1299,6 +1596,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.microgenerator]
 		armor = 0.0
@@ -1311,6 +1614,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.microrotors]
 		armor = 0.0
@@ -1323,6 +1632,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.monowire]
 		armor = 0.0
@@ -1383,6 +1698,12 @@
 		# Default: 2
 		# Range: 0 ~ 4
 		augment_slots = 2
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.neofiber]
 		armor = 0.0
@@ -1398,6 +1719,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.newton_module]
 		armor = 0.0
@@ -1410,6 +1737,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:axolotl"]
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.optical_camo]
 		armor = 1.0
@@ -1425,6 +1758,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.pain_editor]
 		armor = 3.0
@@ -1437,6 +1776,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.painducer]
 		armor = 4.0
@@ -1452,6 +1797,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.para_bellum]
 		armor = 3.0
@@ -1464,6 +1815,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:rara_avis"]
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.peripheral_inverse]
 		armor = 1.5
@@ -1482,6 +1839,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:proxishield"]
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.projectile_launch_system]
 		armor = 0.0
@@ -1524,6 +1887,12 @@
 		# Default: 2
 		# Range: 0 ~ 4
 		augment_slots = 2
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.proxishield]
 		armor = 1.0
@@ -1542,6 +1911,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:peripheral_inverse"]
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.quantum_tuner]
 		armor = 0.0
@@ -1560,6 +1935,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.ram_reallocator]
 		armor = 0.0
@@ -1581,6 +1962,12 @@
 		# Default: 2
 		# Range: 0 ~ 4
 		augment_slots = 2
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:camillo_ram_manager"]
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.ram_recoup]
 		armor = 1.0
@@ -1596,6 +1983,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.ram_upgrade]
 		armor = 0.0
@@ -1611,6 +2004,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.rangeguard]
 		armor = 1.0
@@ -1626,6 +2025,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.rara_avis]
 		armor = 0.0
@@ -1638,6 +2043,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:para_bellum"]
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.reflex_tuner]
 		armor = 0.0
@@ -1662,6 +2073,12 @@
 		# Default: 2
 		# Range: 0 ~ 4
 		augment_slots = 2
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:revulsor"]
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.reinforced_tendons]
 		armor = 0.5
@@ -1674,6 +2091,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.revulsor]
 		armor = 0.0
@@ -1698,6 +2121,12 @@
 		# Default: 2
 		# Range: 0 ~ 4
 		augment_slots = 2
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:reflex_tuner"]
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.scar_coalescer]
 		armor = 1.0
@@ -1713,6 +2142,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.scarab]
 		armor = 1.0
@@ -1728,6 +2163,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.second_heart]
 		armor = 0.0
@@ -1740,6 +2181,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.identity_scrambler]
 		# Default: 4
@@ -1748,6 +2195,12 @@
 		# Default: 0
 		# Range: 0 ~ 4
 		augment_slots = 0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.self_ice]
 		armor = 0.0
@@ -1769,6 +2222,12 @@
 		# Default: 2
 		# Range: 0 ~ 4
 		augment_slots = 2
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.sentry]
 		# Default: 5.0
@@ -1784,6 +2243,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.shock_absorber]
 		armor = 0.0
@@ -1796,6 +2261,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.shock_n_awe]
 		armor = 2.5
@@ -1814,6 +2285,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.spring_joints]
 		armor = 1.0
@@ -1826,6 +2303,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.stabber]
 		armor = 0.0
@@ -1838,6 +2321,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.stalker]
 		# Default: 5.0
@@ -1856,6 +2345,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:clairvoyant"]
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.subdermal_armor]
 		armor = 1.5
@@ -1865,6 +2360,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.the_oracle]
 		# Default: 5.0
@@ -1877,6 +2378,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.threat_evac]
 		armor = 0.0
@@ -1895,6 +2402,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.titanium_bones]
 		armor = 1.0
@@ -1904,6 +2417,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.tyrosine_injector]
 		armor = 0.0
@@ -1922,6 +2441,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.universal_booster]
 		armor = 4.0
@@ -1943,6 +2468,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.visual_cortex_support]
 		armor = 0.0
@@ -1958,6 +2489,12 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:deep_field_visual_interface"]
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.immuno_pump]
 		armor = 0.0
@@ -1970,11 +2507,64 @@
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[implants.relic]
 		# Default: 1
 		# Range: 0 ~ 4
 		augment_slots = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+
+	[implants.built_in_cooker]
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:chest_machine_gun"]
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
+		armor = 0.0
+		# Default: 12
+		# Range: 0 ~ 10000
+		capacity = 12
+		# Default: 0
+		# Range: 0 ~ 4
+		augment_slots = 0
+
+	[implants.copper_backtank]
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
+		armor = 1.0
+		# Default: 6
+		# Range: 0 ~ 10000
+		capacity = 6
+		# Default: 0
+		# Range: 0 ~ 4
+		augment_slots = 0
+
+	[implants.netherite_backtank]
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
+		armor = 2.0
+		# Default: 8
+		# Range: 0 ~ 10000
+		capacity = 8
+		# Default: 0
+		# Range: 0 ~ 4
+		augment_slots = 0
 
 	[operating_systems.sandevistan]
 		armor = 0.0
@@ -2008,6 +2598,12 @@
 		# Default: 3
 		# Range: 0 ~ 4
 		augment_slots = 3
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:amplifier", "chromeware:limiter"]
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[operating_systems.sandevistan_apogee]
 		# Default: 35
@@ -2028,6 +2624,8 @@
 		# Default: 26
 		# Range: -10000 ~ 10000
 		capacity = 26
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:sandevistan_falcon", "chromeware:sandevistan_zetatech", "chromeware:sandevistan_warp_dancer"]
 
 	[operating_systems.sandevistan_falcon]
 		# Default: 20
@@ -2054,6 +2652,8 @@
 		# Default: 21
 		# Range: -10000 ~ 10000
 		capacity = 21
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:sandevistan_apogee", "chromeware:sandevistan_zetatech", "chromeware:sandevistan_warp_dancer"]
 
 	[operating_systems.sandevistan_zetatech]
 		# Default: -20
@@ -2083,6 +2683,8 @@
 		# Default: 2
 		# Range: -10000 ~ 10000
 		capacity = 2
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:sandevistan_apogee", "chromeware:sandevistan_falcon", "chromeware:sandevistan_warp_dancer"]
 
 	[operating_systems.sandevistan_warp_dancer]
 		# Default: -30
@@ -2109,6 +2711,8 @@
 		# Default: -4
 		# Range: -10000 ~ 10000
 		capacity = -4
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:sandevistan_apogee", "chromeware:sandevistan_falcon", "chromeware:sandevistan_zetatech", "chromeware:sandevistan_blink"]
 
 	[operating_systems.zetatech_berserk]
 		armor = 0.0
@@ -2148,6 +2752,12 @@
 		# Default: 0.0
 		# Range: 0.0 ~ 300.0
 		kill_extension_seconds = 0.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:amplifier", "chromeware:limiter"]
+		#Mob ids (minecraft:iron_golem) that always spawn chromed with this implant. Empty by default.
+		guaranteed_mobs = []
+		#Mob ids (minecraft:warden) that never get this implant.
+		banned_mobs = []
 
 	[operating_systems.berserk_militech]
 		# Default: 0.5
@@ -2168,6 +2778,8 @@
 		# Default: 23
 		# Range: -10000 ~ 10000
 		capacity = 23
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:berserk_biodyne", "chromeware:berserk_zetatech"]
 
 	[operating_systems.berserk_biodyne]
 		# Default: 0.3
@@ -2182,6 +2794,8 @@
 		# Default: 8
 		# Range: -10000 ~ 10000
 		capacity = 8
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:berserk_militech", "chromeware:berserk_zetatech"]
 
 	[operating_systems.berserk_zetatech]
 		# Default: 0.2
@@ -2193,6 +2807,8 @@
 		# Default: 4
 		# Range: -10000 ~ 10000
 		capacity = 4
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:berserk_militech", "chromeware:berserk_biodyne"]
 
 	[operating_systems.sandevistan_limitbreaker]
 		# Default: 1
@@ -2207,25 +2823,31 @@
 		# Default: 2.0
 		# Range: 1.0 ~ 10.0
 		overdrive_growth = 2.0
-		# Default: 3.0
-		# Range: 0.1 ~ 100.0
-		overdrive_heat_capacity = 3.0
 		# Default: 30.0
 		# Range: 1.0 ~ 600.0
 		overdrive_cooling_seconds = 30.0
 		# Default: 30
 		# Range: -10000 ~ 10000
 		capacity = 30
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:os_chargeback", "chromeware:heatsink"]
+		# Default: 2.0
+		# Range: 0.1 ~ 100.0
+		overdrive_heat_capacity = 2.0
 
 	[operating_systems.sandevistan_blink]
 		# Default: 10
 		# Range: -10000 ~ 10000
 		capacity = 10
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:sandevistan_warp_dancer", "chromeware:sandevistan_fast_forward"]
 
 	[operating_systems.sandevistan_fast_forward]
 		# Default: 10
 		# Range: -10000 ~ 10000
 		capacity = 10
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:sandevistan_blink"]
 
 	[arm_augments.gorilla_jackhammer]
 		# Default: -5.0
@@ -2246,6 +2868,8 @@
 		# Default: -0.85
 		# Range: -100.0 ~ 100.0
 		knockback_multiplier = -0.85
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:gorilla_feedbacker"]
 
 	[arm_augments.gorilla_manhandler]
 		# Default: 3.0
@@ -2269,6 +2893,8 @@
 		# Default: 6
 		# Range: -10000 ~ 10000
 		capacity = 6
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[arm_augments.pls_shotgun]
 		# Default: 4
@@ -2283,6 +2909,8 @@
 		# Default: 2
 		# Range: -10000 ~ 10000
 		capacity = 2
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[arm_augments.gorilla_feedbacker]
 		# Default: 30.0
@@ -2297,6 +2925,8 @@
 		# Default: 5
 		# Range: -10000 ~ 10000
 		capacity = 5
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:gorilla_jackhammer"]
 
 	[arm_augments.mantis_long_long_man]
 		# Default: 2.0
@@ -2311,6 +2941,8 @@
 		# Default: 4
 		# Range: -10000 ~ 10000
 		capacity = 4
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[arm_augments.mantis_spin_to_win]
 		# Default: 0.4
@@ -2349,6 +2981,8 @@
 		# Default: 6
 		# Range: -10000 ~ 10000
 		capacity = 6
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[arm_augments.monowire_grapple]
 		# Default: -5.0
@@ -2360,11 +2994,15 @@
 		# Default: 4
 		# Range: -10000 ~ 10000
 		capacity = 4
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[arm_augments.mantis_wallclimber]
 		# Default: 5
 		# Range: -10000 ~ 10000
 		capacity = 5
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[operating_system_augments.os_chargeback]
 		# Default: 1.0
@@ -2373,6 +3011,8 @@
 		# Default: 5
 		# Range: -10000 ~ 10000
 		capacity = 5
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:sandevistan_limitbreaker"]
 
 	[operating_system_augments.os_automatic_activation]
 		# Default: 0.2
@@ -2384,11 +3024,15 @@
 		# Default: 6
 		# Range: -10000 ~ 10000
 		capacity = 6
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[operating_system_augments.berserk_open_arms]
 		# Default: 8
 		# Range: -10000 ~ 10000
 		capacity = 8
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[operating_system_augments.berserk_adrenaline]
 		# Default: 0.6
@@ -2397,6 +3041,8 @@
 		# Default: 3
 		# Range: -10000 ~ 10000
 		capacity = 3
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[operating_system_augments.cyberdeck_paraline]
 		# Default: 0.1
@@ -2420,6 +3066,8 @@
 		# Default: 0
 		# Range: -10000 ~ 10000
 		capacity = 0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:cyberdeck_arasaka", "chromeware:cyberdeck_biotech", "chromeware:cyberdeck_microcyber", "chromeware:cyberdeck_rippler", "chromeware:cyberdeck_netdriver", "chromeware:cyberdeck_canto"]
 
 	[operating_system_augments.cyberdeck_arasaka]
 		# Default: 2
@@ -2434,6 +3082,8 @@
 		# Default: 0
 		# Range: -10000 ~ 10000
 		capacity = 0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:cyberdeck_paraline", "chromeware:cyberdeck_biotech", "chromeware:cyberdeck_microcyber", "chromeware:cyberdeck_rippler", "chromeware:cyberdeck_netdriver", "chromeware:cyberdeck_canto"]
 
 	[operating_system_augments.cyberdeck_biotech]
 		# Default: 0.6
@@ -2451,6 +3101,8 @@
 		# Default: 2
 		# Range: -10000 ~ 10000
 		capacity = 2
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:cyberdeck_paraline", "chromeware:cyberdeck_arasaka", "chromeware:cyberdeck_microcyber", "chromeware:cyberdeck_rippler", "chromeware:cyberdeck_netdriver", "chromeware:cyberdeck_canto"]
 
 	[operating_system_augments.cyberdeck_microcyber]
 		# Default: 1.0
@@ -2471,6 +3123,8 @@
 		# Default: 6
 		# Range: -10000 ~ 10000
 		capacity = 6
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:cyberdeck_paraline", "chromeware:cyberdeck_arasaka", "chromeware:cyberdeck_biotech", "chromeware:cyberdeck_rippler", "chromeware:cyberdeck_netdriver", "chromeware:cyberdeck_canto"]
 
 	[operating_system_augments.cyberdeck_rippler]
 		# Default: 11
@@ -2491,6 +3145,8 @@
 		# Default: 2
 		# Range: -10000 ~ 10000
 		capacity = 2
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:cyberdeck_paraline", "chromeware:cyberdeck_arasaka", "chromeware:cyberdeck_biotech", "chromeware:cyberdeck_microcyber", "chromeware:cyberdeck_netdriver", "chromeware:cyberdeck_canto"]
 
 	[operating_system_augments.cyberdeck_netdriver]
 		# Default: 4
@@ -2511,6 +3167,8 @@
 		# Default: 11
 		# Range: -10000 ~ 10000
 		capacity = 11
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:cyberdeck_paraline", "chromeware:cyberdeck_arasaka", "chromeware:cyberdeck_biotech", "chromeware:cyberdeck_microcyber", "chromeware:cyberdeck_rippler", "chromeware:cyberdeck_canto"]
 
 	[operating_system_augments.cyberdeck_canto]
 		# Default: 1
@@ -2519,6 +3177,8 @@
 		# Default: 19
 		# Range: -10000 ~ 10000
 		capacity = 19
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:cyberdeck_paraline", "chromeware:cyberdeck_arasaka", "chromeware:cyberdeck_biotech", "chromeware:cyberdeck_microcyber", "chromeware:cyberdeck_rippler", "chromeware:cyberdeck_netdriver"]
 
 	[leg_augments.lynx_stabilizer]
 		# Default: 0.6
@@ -2527,6 +3187,8 @@
 		# Default: 1
 		# Range: -10000 ~ 10000
 		capacity = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[leg_augments.lynx_climbing_soles]
 		# Default: 1.0
@@ -2535,6 +3197,8 @@
 		# Default: 10
 		# Range: -10000 ~ 10000
 		capacity = 10
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[leg_augments.tendons_extra_reserve]
 		# Default: -0.15
@@ -2543,6 +3207,8 @@
 		# Default: 3
 		# Range: -10000 ~ 10000
 		capacity = 3
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[leg_augments.ankles_long_jump]
 		# Default: 1.2
@@ -2551,11 +3217,15 @@
 		# Default: 14
 		# Range: -10000 ~ 10000
 		capacity = 14
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[leg_augments.jenkins_reverse]
 		# Default: 14
 		# Range: -10000 ~ 10000
 		capacity = 14
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[utility_augments.kiroshi_zoom]
 		# Default: 3.0
@@ -2570,11 +3240,15 @@
 		# Default: 1
 		# Range: -10000 ~ 10000
 		capacity = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[utility_augments.carapace_front_plate]
 		# Default: 2
 		# Range: -10000 ~ 10000
 		capacity = 2
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[utility_augments.ice_traceback]
 		# Default: 10.0
@@ -2583,6 +3257,8 @@
 		# Default: 1
 		# Range: -10000 ~ 10000
 		capacity = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[utility_augments.ice_yellow]
 		# Default: 1
@@ -2591,6 +3267,8 @@
 		# Default: 2
 		# Range: -10000 ~ 10000
 		capacity = 2
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:ice_green", "chromeware:ice_blue", "chromeware:ice_purple", "chromeware:ice_black"]
 
 	[utility_augments.ice_green]
 		# Default: 1
@@ -2605,6 +3283,8 @@
 		# Default: 4
 		# Range: -10000 ~ 10000
 		capacity = 4
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:ice_yellow", "chromeware:ice_blue", "chromeware:ice_purple", "chromeware:ice_black"]
 
 	[utility_augments.ice_blue]
 		# Default: 2
@@ -2616,6 +3296,8 @@
 		# Default: 7
 		# Range: -10000 ~ 10000
 		capacity = 7
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:ice_yellow", "chromeware:ice_green", "chromeware:ice_purple", "chromeware:ice_black"]
 
 	[utility_augments.ice_purple]
 		# Default: 3
@@ -2630,6 +3312,8 @@
 		# Default: 11
 		# Range: -10000 ~ 10000
 		capacity = 11
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:ice_yellow", "chromeware:ice_green", "chromeware:ice_blue", "chromeware:ice_black"]
 
 	[utility_augments.ice_black]
 		# Default: 4
@@ -2650,16 +3334,22 @@
 		# Default: 18
 		# Range: -10000 ~ 10000
 		capacity = 18
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:ice_yellow", "chromeware:ice_green", "chromeware:ice_blue", "chromeware:ice_purple"]
 
 	[utility_augments.ram_manual_override]
 		# Default: 1
 		# Range: -10000 ~ 10000
 		capacity = 1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[utility_augments.trajectory_analysis]
 		# Default: 15
 		# Range: -10000 ~ 10000
 		capacity = 15
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[utility_augments.relic_humanity_share]
 		# Default: 50.0
@@ -2668,6 +3358,8 @@
 		# Default: 40
 		# Range: -10000 ~ 10000
 		capacity = 40
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[utility_augments.relic_netrunner]
 		# Default: 2.0
@@ -2676,6 +3368,8 @@
 		# Default: 10
 		# Range: -10000 ~ 10000
 		capacity = 10
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[utility_augments.relic_manual_override]
 		# Default: 15.0
@@ -2684,6 +3378,8 @@
 		# Default: 12
 		# Range: -10000 ~ 10000
 		capacity = 12
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[universal_augments.heatsink]
 		# Default: -0.15
@@ -2695,6 +3391,8 @@
 		# Default: 2
 		# Range: 0 ~ 10000
 		minimum_capacity_increase = 2
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:sandevistan_limitbreaker"]
 
 	[universal_augments.amplifier]
 		# Default: 0.2
@@ -2706,6 +3404,8 @@
 		# Default: 4
 		# Range: 0 ~ 10000
 		minimum_capacity_increase = 4
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:limiter", "chromeware:sandevistan", "chromeware:zetatech_berserk", "chromeware:cyberdeck"]
 
 	[universal_augments.overclock]
 		# Default: 0.15
@@ -2717,6 +3417,8 @@
 		# Default: 2
 		# Range: 0 ~ 10000
 		minimum_capacity_increase = 2
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[universal_augments.limiter]
 		# Default: -0.2
@@ -2725,6 +3427,8 @@
 		# Default: -0.25
 		# Range: -1.0 ~ 10.0
 		capacity_change = -0.25
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = ["chromeware:amplifier", "chromeware:sandevistan", "chromeware:zetatech_berserk", "chromeware:cyberdeck"]
 
 	[quickhacks.quickhack_short_circuit_t1]
 		# Default: 3
@@ -2742,6 +3446,8 @@
 		# Default: 40.0
 		# Range: 0.0 ~ 10000.0
 		health_cap = 40.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_short_circuit_t2]
 		# Default: 4
@@ -2762,6 +3468,8 @@
 		# Default: 40.0
 		# Range: 0.0 ~ 10000.0
 		health_cap = 40.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_short_circuit_t3]
 		# Default: 5
@@ -2785,6 +3493,8 @@
 		# Default: 40.0
 		# Range: 0.0 ~ 10000.0
 		health_cap = 40.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_short_circuit_t4]
 		# Default: 7
@@ -2811,6 +3521,8 @@
 		# Default: 40.0
 		# Range: 0.0 ~ 10000.0
 		health_cap = 40.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_short_circuit_t5]
 		# Default: 10
@@ -2840,6 +3552,8 @@
 		# Default: 40.0
 		# Range: 0.0 ~ 10000.0
 		health_cap = 40.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_overheat_t1]
 		# Default: 3
@@ -2851,6 +3565,8 @@
 		# Default: 5.0
 		# Range: 0.05 ~ 3600.0
 		duration_seconds = 5.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_overheat_t2]
 		# Default: 4
@@ -2862,6 +3578,8 @@
 		# Default: 5.0
 		# Range: 0.05 ~ 3600.0
 		duration_seconds = 5.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_overheat_t3]
 		# Default: 6
@@ -2876,6 +3594,8 @@
 		# Default: 0.5
 		# Range: 0.0 ~ 3600.0
 		attack_extension_seconds = 0.5
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_overheat_t4]
 		# Default: 7
@@ -2896,6 +3616,8 @@
 		# Default: 0.4
 		# Range: 0.0 ~ 10.0
 		armor_melt_max = 0.4
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_overheat_t5]
 		# Default: 9
@@ -2919,6 +3641,8 @@
 		# Default: 0.1
 		# Range: 0.0 ~ 10.0
 		thermal_fraction = 0.1
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_contagion_t2]
 		# Default: 5
@@ -2942,6 +3666,8 @@
 		# Default: 2
 		# Range: 0 ~ 1000
 		max_stacks = 2
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_contagion_t3]
 		# Default: 6
@@ -2965,6 +3691,8 @@
 		# Default: 2
 		# Range: 0 ~ 1000
 		max_stacks = 2
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_contagion_t4]
 		# Default: 9
@@ -2988,6 +3716,8 @@
 		# Default: 2
 		# Range: 0 ~ 1000
 		max_stacks = 2
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_contagion_t5]
 		# Default: 12
@@ -3014,6 +3744,8 @@
 		# Default: 0.15
 		# Range: 0.0 ~ 10.0
 		damage_bonus_per_target = 0.15
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_synapse_burnout_t3]
 		# Default: 10
@@ -3031,6 +3763,8 @@
 		# Default: 3.0
 		# Range: 0.0 ~ 10.0
 		damage_bonus_max = 3.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_synapse_burnout_t4]
 		# Default: 14
@@ -3057,6 +3791,8 @@
 		# Default: 3
 		# Range: 0 ~ 1000
 		kill_discount_stacks = 3
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_synapse_burnout_t5]
 		# Default: 16
@@ -3089,6 +3825,8 @@
 		# Default: 3.0
 		# Range: 0.0 ~ 3600.0
 		overclock_extension_seconds = 3.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_reboot_optics_t1]
 		# Default: 2
@@ -3100,6 +3838,8 @@
 		# Default: 8.0
 		# Range: 0.05 ~ 3600.0
 		duration_seconds = 8.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_reboot_optics_t2]
 		# Default: 2
@@ -3111,6 +3851,8 @@
 		# Default: 15.0
 		# Range: 0.05 ~ 3600.0
 		duration_seconds = 15.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_reboot_optics_t3]
 		# Default: 5
@@ -3125,6 +3867,8 @@
 		# Default: 0.15
 		# Range: 0.0 ~ 10.0
 		headshot_bonus = 0.15
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_reboot_optics_t4]
 		# Default: 5
@@ -3142,6 +3886,8 @@
 		# Default: 4.0
 		# Range: 0.0 ~ 3600.0
 		player_blind_seconds = 4.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_reboot_optics_t5]
 		# Default: 7
@@ -3165,6 +3911,8 @@
 		# Default: 4.0
 		# Range: 0.0 ~ 3600.0
 		player_blind_seconds = 4.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_weapon_glitch_t2]
 		# Default: 3
@@ -3176,6 +3924,8 @@
 		# Default: 14.0
 		# Range: 0.05 ~ 3600.0
 		duration_seconds = 14.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_weapon_glitch_t3]
 		# Default: 4
@@ -3187,6 +3937,8 @@
 		# Default: 14.0
 		# Range: 0.05 ~ 3600.0
 		duration_seconds = 14.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_weapon_glitch_t4]
 		# Default: 5
@@ -3198,6 +3950,8 @@
 		# Default: 14.0
 		# Range: 0.05 ~ 3600.0
 		duration_seconds = 14.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_weapon_glitch_t5]
 		# Default: 6
@@ -3218,6 +3972,8 @@
 		# Default: 5
 		# Range: 0 ~ 1000
 		crit_stacks = 5
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_cripple_movement_t2]
 		# Default: 3
@@ -3232,6 +3988,8 @@
 		# Default: 3
 		# Range: 1 ~ 10
 		slowness_level = 3
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_cripple_movement_t3]
 		# Default: 4
@@ -3249,6 +4007,8 @@
 		# Default: 3
 		# Range: 1 ~ 10
 		slowness_level = 3
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_cripple_movement_t4]
 		# Default: 5
@@ -3269,6 +4029,8 @@
 		# Default: 4
 		# Range: 1 ~ 10
 		slowness_level = 4
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_cripple_movement_t5]
 		# Default: 6
@@ -3295,6 +4057,8 @@
 		# Default: 4
 		# Range: 1 ~ 10
 		slowness_level = 4
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_cyberware_malfunction_t2]
 		# Default: 3
@@ -3312,6 +4076,8 @@
 		# Default: 0.05
 		# Range: 0.0 ~ 10.0
 		damage_bonus_per_stack = 0.05
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_cyberware_malfunction_t3]
 		# Default: 3
@@ -3332,6 +4098,8 @@
 		# Default: 2
 		# Range: 0 ~ 1000
 		shock_stacks = 2
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_cyberware_malfunction_t4]
 		# Default: 4
@@ -3358,6 +4126,8 @@
 		# Default: 0.02
 		# Range: 0.0 ~ 10.0
 		burn_damage_fraction = 0.02
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_cyberware_malfunction_t5]
 		# Default: 4
@@ -3387,6 +4157,8 @@
 		# Default: 4.0
 		# Range: 0.0 ~ 10000.0
 		explosion_power = 4.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_bait_t1]
 		# Default: 2
@@ -3398,6 +4170,8 @@
 		# Default: 15.0
 		# Range: 0.05 ~ 3600.0
 		duration_seconds = 15.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_bait_t2]
 		# Default: 2
@@ -3409,6 +4183,8 @@
 		# Default: 15.0
 		# Range: 0.05 ~ 3600.0
 		duration_seconds = 15.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_bait_t3]
 		# Default: 3
@@ -3420,6 +4196,8 @@
 		# Default: 15.0
 		# Range: 0.05 ~ 3600.0
 		duration_seconds = 15.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_bait_t4]
 		# Default: 3
@@ -3431,6 +4209,8 @@
 		# Default: 15.0
 		# Range: 0.05 ~ 3600.0
 		duration_seconds = 15.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_bait_t5]
 		# Default: 4
@@ -3442,6 +4222,8 @@
 		# Default: 15.0
 		# Range: 0.05 ~ 3600.0
 		duration_seconds = 15.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_request_backup_t2]
 		# Default: 3
@@ -3456,6 +4238,8 @@
 		# Default: 10.0
 		# Range: 0.0 ~ 128.0
 		range = 10.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_request_backup_t3]
 		# Default: 4
@@ -3470,6 +4254,8 @@
 		# Default: 15.0
 		# Range: 0.0 ~ 128.0
 		range = 15.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_request_backup_t4]
 		# Default: 5
@@ -3484,6 +4270,8 @@
 		# Default: 20.0
 		# Range: 0.0 ~ 128.0
 		range = 20.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_request_backup_t5]
 		# Default: 6
@@ -3501,6 +4289,8 @@
 		# Default: 4
 		# Range: 0 ~ 1000
 		baited_calls = 4
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_memory_wipe_t3]
 		# Default: 8
@@ -3512,6 +4302,8 @@
 		# Default: 5.0
 		# Range: 0.05 ~ 3600.0
 		duration_seconds = 5.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_memory_wipe_t4]
 		# Default: 10
@@ -3523,6 +4315,8 @@
 		# Default: 5.0
 		# Range: 0.05 ~ 3600.0
 		duration_seconds = 5.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_memory_wipe_t5]
 		# Default: 32
@@ -3537,6 +4331,8 @@
 		# Default: 32.0
 		# Range: 0.0 ~ 128.0
 		wipe_range = 32.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_cyberpsychosis_t4]
 		# Default: 22
@@ -3551,6 +4347,8 @@
 		# Default: 16.0
 		# Range: 0.0 ~ 128.0
 		victim_range = 16.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_cyberpsychosis_t5]
 		# Default: 22
@@ -3568,6 +4366,8 @@
 		# Default: 0.25
 		# Range: 0.0 ~ 10.0
 		bonus_per_hack = 0.25
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_suicide_t4]
 		# Default: 24
@@ -3588,6 +4388,8 @@
 		# Default: 5.0
 		# Range: 0.05 ~ 3600.0
 		duration_seconds = 5.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_suicide_t5]
 		# Default: 24
@@ -3611,6 +4413,8 @@
 		# Default: 8.0
 		# Range: 0.05 ~ 3600.0
 		duration_seconds = 8.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_system_collapse_t4]
 		# Default: 28
@@ -3625,6 +4429,8 @@
 		# Default: 0.25
 		# Range: 0.0 ~ 10.0
 		damage_fraction = 0.25
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_detonate_grenade_t4]
 		# Default: 24
@@ -3645,6 +4451,8 @@
 		# Default: 2
 		# Range: 0 ~ 1000
 		discount_stacks = 2
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_detonate_grenade_t5]
 		# Default: 24
@@ -3662,6 +4470,8 @@
 		# Default: 2
 		# Range: 0 ~ 1000
 		discount_stacks = 2
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_shard_ejector_t1]
 		# Default: 4
@@ -3670,6 +4480,8 @@
 		# Default: 1.0
 		# Range: 0.05 ~ 3600.0
 		upload_seconds = 1.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_blackwall_gateway]
 		# Default: 12
@@ -3693,6 +4505,8 @@
 		# Default: 0.25
 		# Range: 0.0 ~ 10.0
 		fail_damage_fraction = 0.25
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_remote_activation]
 		# Default: 2
@@ -3701,6 +4515,8 @@
 		# Default: 0.5
 		# Range: 0.05 ~ 3600.0
 		upload_seconds = 0.5
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[quickhacks.quickhack_take_control]
 		# Default: 4
@@ -3709,6 +4525,8 @@
 		# Default: 1.0
 		# Range: 0.05 ~ 3600.0
 		upload_seconds = 1.0
+		#Item ids (chromeware:mantis_blades) this can't be used with. Implants can't be installed together, augments can't share an implant or go into a listed implant, quickhacks can't be loaded together. Either side listing the other is enough, so to lift a clash remove it from both.
+		incompatible = []
 
 	[slots.circulatory_system]
 		# Default: 4
@@ -3759,9 +4577,3 @@
 		# Default: 2
 		# Range: 1 ~ 8
 		sockets = 2
-
-[Trollge]
-	#Show the Reboot Optics image prank for its four target accounts.
-	reboot_optics_images = false
-	#Whether this world's one-use Trollge chat phrase has been consumed.
-	phrase_used = false

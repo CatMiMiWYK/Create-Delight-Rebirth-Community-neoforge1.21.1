@@ -1,0 +1,9 @@
+{
+	id: "7969CDE3258E92C4"
+	loot_size: 1
+	order_index: 32
+	rewards: [
+		{ id: "31A41D1F6993104D", item: { count: 1, id: "create:empty_schematic" } }
+		{ id: "1E56B42A6483A515", item: { count: 1, id: "fluidlogistics:empty_fluid_schematic" } }
+	]
+}

@@ -2,11 +2,7 @@
 // 由 CDR 创造标签移植
 try {
   StartupEvents.modifyCreativeTab('createoreexcavation:create_ore_excavation', (e) => {
-    const add = (arr) =>
-      global.cdTabAdd(
-        e,
-        arr.filter((i) => global.itemStackExists(i))
-      );
+    const add = (arr) => global.cdTabAdd(e, arr.filter((i) => global.itemStackExists(i)));
     add([
       'createdelightcore:prospector',
       'createdelightcore:prospector_core',

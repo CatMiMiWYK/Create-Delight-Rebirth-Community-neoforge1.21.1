@@ -10,9 +10,7 @@ ServerEvents.recipes((e) => {
     .id('createdelightcore:squeezing/vermicelli');
   // 挂面相关
   e.recipes.farmersdelight
-    .cooking(
-      'meals',
-      [
+    .cooking('meals', [
         'minecraft:carrot',
         'minecraft:brown_mushroom',
         'createdelightcore:vermicelli',
@@ -26,9 +24,7 @@ ServerEvents.recipes((e) => {
     .id('createdelightcore:cooking/vegetable_noodles')
     .container('bowl');
   e.recipes.farmersdelight
-    .cooking(
-      'meals',
-      [
+    .cooking('meals', [
         'createdelightcore:vermicelli',
         'farmersdelight:fried_egg',
         'minecraft:dried_kelp',
@@ -41,9 +37,7 @@ ServerEvents.recipes((e) => {
     .id('createdelightcore:cooking/noodle_soup')
     .container('bowl');
   e.recipes.farmersdelight
-    .cooking(
-      'meals',
-      [
+    .cooking('meals', [
         'minecraft:beef',
         'minecraft:beef',
         'createdelightcore:board_noodles',
@@ -57,14 +51,5 @@ ServerEvents.recipes((e) => {
     )
     .id('createdelightcore:cooking/beef_noodles')
     .container('bowl');
-  // 板面相关
-  e.recipes.create
-    .sequenced_assembly('4x createdelightcore:board_noodles', 'bakeries:whole_wheat_dough', [
-      e.recipes.create.pressing('bakeries:whole_wheat_dough', 'bakeries:whole_wheat_dough'),
-      e.recipes.create.cutting('bakeries:whole_wheat_dough', 'bakeries:whole_wheat_dough'),
-    ])
-    .transitionalItem('bakeries:whole_wheat_dough')
-    .loops(2)
-    .id('createdelightcore:recipes/board_noodles');
-  cutting(e, 'bakeries:whole_wheat_dough', 'createdelightcore:board_noodles');
+  // F11: board_noodles 装配线与切割已由 mods/createdelightcore/recipes.js 注册（带 id()），这里不再重复注册
 });

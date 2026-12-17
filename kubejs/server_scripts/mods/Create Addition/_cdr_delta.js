@@ -1,5 +1,6 @@
 // priority: 900
-// 由 CDR main 自动提取的增量（Create Addition）。每条配方都做存在性守卫，缺物品时静默跳过。
+// 由 CDR main 自动提取的增量（Create Addition）。
+// F11: capacitor / large_connector / portable_energy_interface 3 条与 mods/createaddition/recipes.js 重复，已移除（保留正式文件那份）。每条配方都做存在性守卫，缺物品时静默跳过。
 ServerEvents.recipes((event) => {
   const e = event;
   const run = (ids, fn) => {
@@ -10,25 +11,6 @@ ServerEvents.recipes((event) => {
       console.warn('[CDR增量跳过] ' + err);
     }
   };
-  run(['create:copper_sheet', 'createaddition:zinc_sheet', 'createaddition:copper_rod'], () => {
-    e.recipes.minecraft
-      .crafting_shaped('2x createaddition:capacitor', [' A ', ' B ', ' C '], {
-        A: 'create:copper_sheet',
-        B: 'createaddition:zinc_sheet',
-        C: 'createaddition:copper_rod',
-      })
-      .id('createdelightcore:crafting/capacitor');
-  });
-  run(['create:andesite_alloy'], () => {
-    e.recipes.kubejs
-      .shapeless('2x createaddition:large_connector', [
-        '#c:rods/electric',
-        'create:andesite_alloy',
-        'create:andesite_alloy',
-        '#c:slimeballs',
-      ])
-      .id('createdelightcore:crafting/large_connector_electrum');
-  });
   run(
     ['createaddition:modular_accumulator', 'create:brass_sheet', 'createaddition:capacitor'],
     () => {
@@ -86,22 +68,6 @@ ServerEvents.recipes((event) => {
   );
   run(
     [
-      'createaddition:portable_energy_interface',
-      'create:brass_casing',
-      'createaddition:copper_spool',
-    ],
-    () => {
-      e.recipes.kubejs
-        .shapeless('createaddition:portable_energy_interface', [
-          '#c:spring/below_500',
-          'create:brass_casing',
-          'createaddition:copper_spool',
-        ])
-        .id('createdelightcore:crafting/portable_energy_interface');
-    }
-  );
-  run(
-    [
       'vvaddon:mine_ingot',
       'createaddition:electrum_ingot',
       'createdelightcore:sky_solution',
@@ -144,10 +110,7 @@ ServerEvents.recipes((event) => {
     }
   );
   run(['vvaddon:mine_ingot'], () => {
-    e.recipes.createaddition.rolling(
-      '2x createaddition:superconducting_wire',
-      'vvaddon:mine_ingot'
-    );
+    e.recipes.createaddition.rolling('2x createaddition:superconducting_wire', 'vvaddon:mine_ingot');
   });
   run(
     [

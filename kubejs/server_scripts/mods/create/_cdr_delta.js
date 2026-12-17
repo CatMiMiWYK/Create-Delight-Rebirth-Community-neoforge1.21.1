@@ -353,9 +353,8 @@ ServerEvents.recipes((event) => {
       .id('createdelightcore:crafting/portable_fuel_interface');
   });
   run(['create:brass_sheet', 'alexscavesup:telecore'], () => {
-    cd_deploy('2x create:precision_mechanism', ['create:brass_sheet', 'alexscavesup:telecore']).id(
-      'createdelightcore:deploying/precision_mechanism_from_telecore'
-    );
+    cd_deploy('2x create:precision_mechanism', ['create:brass_sheet', 'alexscavesup:telecore'])
+      .id('createdelightcore:deploying/precision_mechanism_from_telecore');
   });
   run(
     [
@@ -403,5 +402,6 @@ ServerEvents.recipes((event) => {
     ]);
   });
 });
+
 
 // 12-12 修正：以下标签原本写在错误的 tags 事件里（item/block/fluid 混用），按真实类型归位

@@ -8,17 +8,7 @@
 		id: "ae2:drive"
 	}
 	id: "467649501F6EE065"
-	images: [{
-		click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default奖励表"
-		height: 0.4583333333333333d
-		id: "1E4E072B6A28F350"
-		image: ""
-		quest_enhance_exclude_from_box_selection: 0b
-		rotation: 0.0d
-		width: 1.0833333333333333d
-		x: 11.0d
-		y: 1.0d
-	}]
+	images: [ ]
 	order_index: 2
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]

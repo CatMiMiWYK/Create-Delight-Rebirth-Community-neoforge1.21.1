@@ -1,8 +1,0 @@
-name = "FancyMenu"
-filename = "fancymenu_neoforge_3.9.12_MC_1.21.1.jar"
-side = "both"
-[download]
-url = "https://github.com/CatMiMiWYK/CDPR-External-Mods/releases/download/v1.21.1-aeronautics-mods/fancymenu.pw__a89df9c3.jar"
-hash-format = "sha256"
-hash = "a89df9c340ddf9d1873f1af914fa2bd71673bba87e7a357439588eebab6b74b9"
-mode = "url"

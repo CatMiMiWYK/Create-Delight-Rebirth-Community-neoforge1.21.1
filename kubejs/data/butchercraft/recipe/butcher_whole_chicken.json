@@ -111,7 +111,8 @@
       "tool": {
         "item": "butchercraft:butcher_knife"
       },
-      "uses": 12
+      "uses": 12,
+      "effects": []
     }
   ]
 }

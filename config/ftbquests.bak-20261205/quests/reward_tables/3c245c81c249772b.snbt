@@ -1,0 +1,170 @@
+{
+	id: "3C245C81C249772B"
+	loot_size: 1
+	order_index: 21
+	rewards: [
+		{
+			id: "28E1B83A92DF05FB"
+			item: {
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "43A31A15B20B3D25"
+			item: {
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "75D25D4EE463C39A"
+			item: {
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 2.0f
+		}
+		{
+			id: "401DE8413FB40FB0"
+			item: {
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 2.0f
+		}
+		{ id: "45CEA1CC49D4F171", item: { count: 1, id: "gateways:gate_pearl" } }
+		{ id: "75BE1994420B5ED8", item: { count: 1, id: "gateways:gate_pearl" } }
+		{ id: "60CAA9D2BE3D775A", item: { count: 1, id: "gateways:gate_pearl" } }
+		{
+			id: "1EA4FFAB8955E7FA"
+			item: {
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 0.5f
+		}
+		{
+			id: "6CB04D3B253033E7"
+			item: {
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 0.5f
+		}
+		{
+			id: "639B6F12E32ED303"
+			item: {
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 0.5f
+		}
+		{
+			id: "5D95DBE9CC6D9F90"
+			item: {
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 0.5f
+		}
+		{
+			id: "48D80395A8A6C442"
+			item: {
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 0.5f
+		}
+		{
+			id: "10933FDA66473C49"
+			item: {
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 0.5f
+		}
+		{
+			id: "1158951BB96DA3A6"
+			item: {
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 0.1f
+		}
+		{
+			id: "5475B479AC603F9B"
+			item: {
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 0.1f
+		}
+		{
+			id: "11268C7B122FD43C"
+			item: {
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 0.1f
+		}
+		{
+			id: "13971416A0CCCAA3"
+			item: {
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 0.5f
+		}
+		{
+			id: "417B30F595E0091D"
+			item: {
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 0.5f
+		}
+		{
+			id: "317AFAEB5364B7FE"
+			item: {
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 0.2f
+		}
+		{
+			id: "2A361B6378FDA5FA"
+			item: {
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 0.2f
+		}
+		{
+			id: "2E97377B32C13517"
+			item: {
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 0.2f
+		}
+		{
+			id: "4D53655A2C427B2C"
+			item: {
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 0.5f
+		}
+		{
+			id: "716D76B3F16ECA70"
+			item: {
+				count: 1
+				id: "gateways:gate_pearl"
+			}
+			weight: 0.5f
+		}
+	]
+}

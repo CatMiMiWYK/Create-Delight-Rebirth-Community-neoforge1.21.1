@@ -1,0 +1,424 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ae2_production_amplification"
+	group: "0E8A6F1771B90E2E"
+	id: "2CAE49FE48790F23"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "534742BED850E751"
+			tasks: [{
+				id: "490DF8C3941CD16D"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1551BA92CF2E1580"
+			tasks: [{
+				id: "402B23BC806C17C7"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "55889D281FB84C4D"
+			tasks: [{
+				id: "23D821A8F7A6855F"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "070FCFD15EA22E5B"
+			tasks: [{
+				id: "342ECA2EE20C855C"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "64FEFE0EE74CB76B"
+			tasks: [{
+				id: "23AD812C09ADDF67"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1A851F2AC4486963"
+			tasks: [{
+				id: "5B414093FD083583"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "70BA3B5FB6BA1B8A"
+			tasks: [
+				{
+					id: "1BF899F66642A721"
+					item: { }
+					type: "item"
+				}
+				{
+					id: "47204766D8D38839"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "minecraft:dirt"
+					type: "observation"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "05D52AC3EBD5ACF6"
+			tasks: [{
+				id: "111FE5AC3C0B14DC"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "30AFE2C4EC9DBBDB"
+			tasks: [
+				{
+					id: "27697107C2114B7E"
+					item: { }
+					type: "item"
+				}
+				{
+					id: "18FB75FEB4157334"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "minecraft:dirt"
+					type: "observation"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "23844625502BCC3B"
+			tasks: [
+				{
+					id: "59A479FDD08F9721"
+					item: { }
+					type: "item"
+				}
+				{
+					id: "5B7781020F9EA800"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "minecraft:dirt"
+					type: "observation"
+				}
+				{
+					id: "035DF3514DF0BE6F"
+					item: { }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "0A879354109B6029"
+			tasks: [{
+				id: "34E54AAAECDFD7F8"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6F8DB4C688CDE79B"
+			tasks: [
+				{
+					id: "1BDFD72F0AB4370C"
+					item: { }
+					type: "item"
+				}
+				{
+					id: "749D765DD0B92A46"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "minecraft:dirt"
+					type: "observation"
+				}
+				{
+					id: "20910B35741F5547"
+					item: { }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6DC3E0168AC06ADC"
+			tasks: [
+				{
+					id: "21621443FFB0841A"
+					item: { }
+					type: "item"
+				}
+				{
+					id: "2C743DE3A4A538E8"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "minecraft:dirt"
+					type: "observation"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "5901D18C4E177068"
+			tasks: [{
+				id: "2E76C8326C8DBA2A"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "13E21DC010216882"
+			tasks: [{
+				id: "61D812868846E2EF"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "51627CB273142F22"
+			tasks: [{
+				id: "41B169413B0150E1"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "5AB2EBBD2243DE6B"
+			tasks: [{
+				id: "1F1A65BE47AAEE87"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "300372C7A93BD7C5"
+			tasks: [{
+				id: "729F8418B5976DAA"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "0462FFB851550962"
+			tasks: [{
+				id: "074988C6E5470F39"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3087A516BF36628A"
+			tasks: [{
+				id: "1D2D4A931752E8D4"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "278BC1E140416413"
+			tasks: [{
+				id: "6296458FD67FE8E9"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "57F8817405EFEF38"
+			tasks: [{
+				id: "6193E4C687C96D49"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "34D57250C41B9518"
+			tasks: [
+				{
+					id: "3C078801F694F43D"
+					item: { }
+					type: "item"
+				}
+				{
+					id: "3F42AB1544695045"
+					item: { }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "063E7664355E0526"
+			tasks: [{
+				id: "0D41CCFE880689AC"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "69C732CD62ED4E20"
+			tasks: [
+				{
+					id: "7F4A88C9F1BD03FB"
+					item: { }
+					type: "item"
+				}
+				{
+					id: "2D19407B36C2AC62"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "minecraft:dirt"
+					type: "observation"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2D565BC4989BC56E"
+			tasks: [{
+				id: "1A431B3BD081A454"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "290D330CC831FB79"
+			tasks: [{
+				id: "2C1637FA29256CE9"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "79E21703C72C52C4"
+			tasks: [{
+				id: "403687B5D7F1D7DF"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1E75F90CA8E6E2EE"
+			tasks: [{
+				id: "7785B3C2623D1A9F"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "0B84C8CAB2D017A0"
+			tasks: [{
+				id: "03AD4554831085FD"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3F2537B88B8517A7"
+			tasks: [{
+				id: "792328DB75F63176"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "690EB66CF852144F"
+			tasks: [{
+				id: "0F3B3513844EEED8"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "5BD09E44BC234702"
+			tasks: [{
+				id: "1F4A789245801210"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1F11EC5781998C5F"
+			tasks: [{
+				id: "43FE8A88EA3D9B66"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

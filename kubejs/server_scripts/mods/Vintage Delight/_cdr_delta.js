@@ -53,9 +53,7 @@ ServerEvents.recipes((event) => {
     ],
     () => {
       e.recipes.farmersdelight
-        .cooking(
-          'meals',
-          [
+        .cooking('meals', [
             'minecraft:blaze_powder',
             '#mynethersdelight:hot_spice',
             'minecraft:nether_wart',

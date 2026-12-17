@@ -1,0 +1,10 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"more_mod_tetra:copper_lantern"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"more_mod_tetra:harbinger_core"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"more_mod_tetra:reverse_mirror"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"extendedae_plus:basic_core"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"extendedae_plus:storage_core_4"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"more_mod_tetra:obsidian_core"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"more_mod_tetra:abyssal_core"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

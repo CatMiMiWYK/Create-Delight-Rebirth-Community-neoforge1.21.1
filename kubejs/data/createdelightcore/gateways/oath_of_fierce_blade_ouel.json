@@ -20,22 +20,22 @@
 			"modifiers": [
 				{
 					"attribute": "generic.max_health",
-					"operation": "MULTIPLY_TOTAL",
+					"operation": "add_multiplied_total",
 					"value": 8.0
 				},
 				{
 					"attribute": "generic.armor",
-					"operation": "ADDITION",
+					"operation": "add_value",
 					"value": 12
 				},
 				{
 					"attribute": "generic.attack_damage",
-					"operation": "MULTIPLY_TOTAL",
+					"operation": "add_multiplied_total",
 					"value": 0.4
 				},
 				{
 					"attribute": "generic.knockback_resistance",
-					"operation": "ADDITION",
+					"operation": "add_value",
 					"value": 0.2
 				}
 			],
@@ -102,22 +102,22 @@
 			"modifiers": [
 				{
 					"attribute": "generic.max_health",
-					"operation": "MULTIPLY_TOTAL",
+					"operation": "add_multiplied_total",
 					"value": 8.0
 				},
 				{
 					"attribute": "generic.armor",
-					"operation": "ADDITION",
+					"operation": "add_value",
 					"value": 12
 				},
 				{
 					"attribute": "generic.attack_damage",
-					"operation": "MULTIPLY_TOTAL",
+					"operation": "add_multiplied_total",
 					"value": 0.4
 				},
 				{
 					"attribute": "generic.knockback_resistance",
-					"operation": "ADDITION",
+					"operation": "add_value",
 					"value": 0.2
 				}
 			],
@@ -177,22 +177,22 @@
 			"modifiers": [
 				{
 					"attribute": "generic.max_health",
-					"operation": "MULTIPLY_TOTAL",
+					"operation": "add_multiplied_total",
 					"value": 4.0
 				},
 				{
 					"attribute": "generic.armor",
-					"operation": "ADDITION",
+					"operation": "add_value",
 					"value": 12
 				},
 				{
 					"attribute": "generic.attack_damage",
-					"operation": "MULTIPLY_TOTAL",
+					"operation": "add_multiplied_total",
 					"value": 0.1
 				},
 				{
 					"attribute": "generic.knockback_resistance",
-					"operation": "ADDITION",
+					"operation": "add_value",
 					"value": 0.2
 				}
 			],
@@ -246,22 +246,22 @@
 			"modifiers": [
 				{
 					"attribute": "generic.max_health",
-					"operation": "MULTIPLY_TOTAL",
+					"operation": "add_multiplied_total",
 					"value": 2.0
 				},
 				{
 					"attribute": "generic.armor",
-					"operation": "ADDITION",
+					"operation": "add_value",
 					"value": 12
 				},
 				{
 					"attribute": "generic.attack_damage",
-					"operation": "MULTIPLY_TOTAL",
+					"operation": "add_multiplied_total",
 					"value": 0.1
 				},
 				{
 					"attribute": "generic.knockback_resistance",
-					"operation": "ADDITION",
+					"operation": "add_value",
 					"value": 0.2
 				}
 			],
@@ -305,22 +305,22 @@
 			"modifiers": [
 				{
 					"attribute": "generic.max_health",
-					"operation": "MULTIPLY_TOTAL",
+					"operation": "add_multiplied_total",
 					"value": 0.8
 				},
 				{
 					"attribute": "generic.armor",
-					"operation": "ADDITION",
+					"operation": "add_value",
 					"value": 12
 				},
 				{
 					"attribute": "generic.attack_damage",
-					"operation": "MULTIPLY_TOTAL",
+					"operation": "add_multiplied_total",
 					"value": 0.1
 				},
 				{
 					"attribute": "generic.knockback_resistance",
-					"operation": "ADDITION",
+					"operation": "add_value",
 					"value": 0.2
 				}
 			],
@@ -367,22 +367,22 @@
 			"modifiers": [
 				{
 					"attribute": "generic.max_health",
-					"operation": "MULTIPLY_TOTAL",
+					"operation": "add_multiplied_total",
 					"value": -0.1
 				},
 				{
 					"attribute": "generic.armor",
-					"operation": "ADDITION",
+					"operation": "add_value",
 					"value": 12
 				},
 				{
 					"attribute": "generic.attack_damage",
-					"operation": "MULTIPLY_TOTAL",
+					"operation": "add_multiplied_total",
 					"value": -0.1
 				},
 				{
 					"attribute": "generic.knockback_resistance",
-					"operation": "ADDITION",
+					"operation": "add_value",
 					"value": 0.2
 				}
 			],
@@ -459,22 +459,22 @@
 			"modifiers": [
 				{
 					"attribute": "generic.max_health",
-					"operation": "MULTIPLY_TOTAL",
+					"operation": "add_multiplied_total",
 					"value": 2.0
 				},
 				{
 					"attribute": "generic.armor",
-					"operation": "ADDITION",
+					"operation": "add_value",
 					"value": 12
 				},
 				{
 					"attribute": "generic.attack_damage",
-					"operation": "MULTIPLY_TOTAL",
+					"operation": "add_multiplied_total",
 					"value": 0.3
 				},
 				{
 					"attribute": "generic.knockback_resistance",
-					"operation": "ADDITION",
+					"operation": "add_value",
 					"value": 0.2
 				}
 			],
@@ -532,17 +532,17 @@
 			"modifiers": [
 				{
 					"attribute": "generic.armor",
-					"operation": "ADDITION",
+					"operation": "add_value",
 					"value": 12
 				},
 				{
 					"attribute": "generic.attack_damage",
-					"operation": "MULTIPLY_TOTAL",
+					"operation": "add_multiplied_total",
 					"value": 0.1
 				},
 				{
 					"attribute": "generic.knockback_resistance",
-					"operation": "ADDITION",
+					"operation": "add_value",
 					"value": 0.2
 				}
 			],

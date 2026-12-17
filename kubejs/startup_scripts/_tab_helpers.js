@@ -42,10 +42,9 @@ global.cdTabToStacks = function (entries) {
       // 即使外面 catch 住也照样刷屏（1.21 拆物品拆出来的 *_cell 就是这种情况）。
       const raw = String(entry).trim();
       if (raw.startsWith('#')) return;
-      const id =
-        typeof global.itemIdFromStack === 'function'
-          ? global.itemIdFromStack(raw)
-          : raw.replace(/^\d+x?\s+/, '');
+      const id = typeof global.itemIdFromStack === 'function'
+        ? global.itemIdFromStack(raw)
+        : raw.replace(/^\d+x?\s+/, '');
       if (typeof global.itemExists === 'function' && !global.itemExists(id)) return;
       const stack = Item.of(raw);
       if (stack && !stack.isEmpty()) stacks.push(stack);

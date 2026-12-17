@@ -3324,7 +3324,7 @@
 			tasks: [{
 				count: 16L
 				id: "4B5A22A23465092C"
-				item: { count: 1, id: "neapolitan:adzuki_beans" }
+				item: { count: 1, id: "createdelightcore:adzuki_beans_seed" }
 				type: "item"
 			}]
 			x: -2.0d

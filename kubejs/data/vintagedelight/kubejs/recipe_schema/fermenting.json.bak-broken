@@ -1,0 +1,14 @@
+{
+  "keys": [
+    { "name": "output", "role": "output", "type": "item_stack" },
+    { "name": "ingredients", "role": "input", "type": { "type": "list", "component": "ingredient" } },
+    { "name": "processingTime", "role": "input", "type": "ticks", "optional": 100, "function_names": ["processingTime", "processing_time"] },
+    { "name": "container", "role": "input", "type": "ingredient", "excluded": true },
+    { "name": "secondaryOutput", "role": "output", "type": "item_stack", "excluded": true }
+  ],
+  "unique": ["output"],
+  "constructors": [
+    { "keys": ["output", "ingredients"] },
+    { "keys": ["output", "ingredients", "processingTime"] }
+  ]
+}

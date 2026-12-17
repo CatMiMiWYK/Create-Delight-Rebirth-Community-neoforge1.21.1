@@ -1,0 +1,321 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "unlock_trade"
+	group: "445171CC29E98940"
+	id: "00F7CEC38A8C570C"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7D54AF3A775B6E9E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "573303E67651AA32"
+				type: "random"
+			}]
+			tasks: [{
+				id: "17418DAEEA91BD2E"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7A608C48C3947975"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "28C7939A0F5FBEFE"
+				type: "random"
+			}]
+			tasks: [{
+				id: "02E3F757C7A0B05A"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3A1374A5FCBE5558"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2CFE90AC17DF4C7A"
+				type: "random"
+			}]
+			tasks: [{
+				id: "6FD81D14D36A11B2"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2C75BC13E58E3293"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6A595D480AEB32E3"
+				type: "random"
+			}]
+			tasks: [{
+				id: "0332AD0CBF0A5718"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "027EEF0721C497D3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4981AB4D4934A8ED"
+				type: "random"
+			}]
+			tasks: [{
+				id: "0688348A64449814"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7794F6910AF7591C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "71E67BED8BD74C25"
+				type: "random"
+			}]
+			tasks: [{
+				id: "0A4EEBE474158827"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "52CAEFBED4952D92"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3612193510C12676"
+				type: "random"
+			}]
+			tasks: [{
+				id: "5EB0E9EE15FAB25A"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "50B7170A5AAEBA8A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "576DB7F516735A5C"
+				type: "random"
+			}]
+			tasks: [{
+				id: "70B8769F799B25FE"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1219B75C2EB5BDD3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5C20AC0EF126EC0E"
+				type: "random"
+			}]
+			tasks: [{
+				id: "5C585492B1EC7D39"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "5B0583F6E1474359"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3081725AC206A31F"
+				type: "random"
+			}]
+			tasks: [{
+				id: "1C6219D413B09470"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "555915045BD9EEC0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1416AA9D0A3C2CBC"
+				type: "random"
+			}]
+			tasks: [{
+				id: "3466BE6753EB4F9B"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "611F3C0D64351D0F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "571A23ED58FF4745"
+				type: "random"
+			}]
+			tasks: [{
+				id: "1EA3AE785C233920"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7781E14E3569EDC6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7E94862A4DCD8112"
+				type: "random"
+			}]
+			tasks: [{
+				id: "5092344F051C7D74"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3042E8CAEFF3F7CE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "601858FB3AD4103E"
+				type: "random"
+			}]
+			tasks: [{
+				id: "180E01E7F67EF1BA"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6098CD2DFB98E121"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "689A8CDFD3E5F215"
+				type: "random"
+			}]
+			tasks: [{
+				id: "0863767B88380B86"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "63356DE1A41FB7E0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6D78680FD048795D"
+				type: "random"
+			}]
+			tasks: [{
+				id: "1179F1528EE3C8DA"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "441F72B76AC3D7AC"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3FA77512E37574BF"
+				type: "random"
+			}]
+			tasks: [{
+				id: "03203E12099BD581"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "36114A8D5283E6E5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6671669B0F094B57"
+				type: "random"
+			}]
+			tasks: [{
+				id: "2C26C76470E8A96A"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4F6ECCDD7821B95F"
+			tasks: [{
+				id: "203652284EACF73E"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "02FD263E4D2BFD82"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7B9DEE75A55B6D08"
+				type: "random"
+			}]
+			tasks: [{
+				id: "4C0BB2845A4E927D"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "256EC76BA5595E4C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4A096A376FA3CD2E"
+				type: "random"
+			}]
+			tasks: [{
+				id: "142FE90DA9EF717A"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

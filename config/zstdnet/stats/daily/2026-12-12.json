@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-12",
+  "firstSampleAt": 1797006440564,
+  "lastSampleAt": 1797084430731,
+  "metrics": {
+    "durationMillis": 16724631,
+    "rawIngress": 0,
+    "rawEgress": 0,
+    "tcpIngress": 0,
+    "tcpEgress": 0,
+    "udpIngress": 0,
+    "udpEgress": 0
+  }
+}

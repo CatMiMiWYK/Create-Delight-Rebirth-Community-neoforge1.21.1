@@ -1,0 +1,73 @@
+{
+	id: "1ECB2C18081DB52B"
+	loot_size: 1
+	order_index: 4
+	rewards: [
+		{ id: "75449C6AA169A6A3", item: { count: 1, id: "create:spout" } }
+		{ id: "60A91F3581B7EEB6", item: { count: 1, id: "create:item_drain" } }
+		{ id: "458E52E7B6406CA0", item: { count: 1, id: "create:hose_pulley" } }
+		{
+			count: 8
+			id: "1E8071CDB395EB69"
+			item: {
+				count: 1
+				id: "create:fluid_tank"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "03B35F5175BBED48"
+			item: {
+				count: 1
+				id: "create:copper_valve_handle"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 2
+			id: "0D63DFFF03A01A7B"
+			item: {
+				count: 1
+				id: "create:fluid_valve"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 2
+			id: "1F66CA4B450B6343"
+			item: {
+				count: 1
+				id: "create:smart_fluid_pipe"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 2
+			id: "78DB8ED8E9CE630C"
+			item: {
+				count: 1
+				id: "create:mechanical_pump"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 32
+			id: "0C219A1D02A3FBF4"
+			item: {
+				count: 1
+				id: "create:fluid_pipe"
+			}
+			weight: 10.0f
+		}
+		{
+			id: "0514D9A72CDF4352"
+			item: {
+				count: 1
+				id: "create:portable_fluid_interface"
+			}
+			weight: 10.0f
+		}
+		{ id: "530831E81B601118", item: { count: 1, id: "create:steam_engine" } }
+	]
+}

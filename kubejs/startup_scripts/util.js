@@ -32,9 +32,7 @@ global.itemExists = function (id) {
 global.itemIdFromStack = function (stack) {
   // KubeJS 7 里 String(ItemStack) 是 "1 minecraft:stone"（数量 + 空格 + id），
   // 旧正则只吃 "1x "，于是整串被送进 ResourceLocation.parse 直接抛异常。
-  return String(stack)
-    .replace(/^\d+x?\s+/, '')
-    .trim();
+  return String(stack).replace(/^\d+x?\s+/, '').trim();
 };
 
 global.itemStackExists = function (stack) {

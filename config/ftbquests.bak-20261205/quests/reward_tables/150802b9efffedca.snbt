@@ -1,0 +1,89 @@
+{
+	id: "150802B9EFFFEDCA"
+	loot_size: 1
+	order_index: 18
+	rewards: [
+		{
+			count: 2
+			id: "5E757713CA741EA5"
+			item: {
+				count: 1
+				id: "dreadsteel:dreadsteel_ingot"
+			}
+		}
+		{
+			count: 2
+			id: "6B15FFDADA313ACA"
+			item: {
+				count: 1
+				id: "dreadsteel:dreadsteel_ingot"
+			}
+		}
+		{
+			count: 4
+			id: "12045121CDCA7DEC"
+			item: {
+				count: 1
+				id: "iceandfire:dragonsteel_fire_ingot"
+			}
+		}
+		{
+			count: 4
+			id: "6591080745A344CA"
+			item: {
+				count: 1
+				id: "iceandfire:dragonsteel_lightning_ingot"
+			}
+		}
+		{
+			count: 4
+			id: "21010000307280E2"
+			item: {
+				count: 1
+				id: "iceandfire:dragonsteel_ice_ingot"
+			}
+		}
+		{
+			count: 8
+			id: "0FE8862B1CB422EB"
+			item: {
+				count: 1
+				id: "minecraft:netherite_ingot"
+			}
+		}
+		{ id: "2B98077CBA1E7E3D", item: { components: { "ftbquests:missing_item": "createdelight:dread_heart" }, count: 1, id: "ftbquests:missing_item" } }
+		{
+			count: 4
+			id: "1D33AC748B425C6C"
+			item: {
+				components: {
+					"ftbquests:missing_item": "alexscaves:immortal_embryo"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+		}
+		{
+			id: "19D48F2F7DB4F200"
+			item: {
+				components: {
+					"ftbquests:missing_item": "alexscaves:immortal_embryo"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+			weight: 0.2f
+		}
+		{
+			id: "16DFA59E537FC4D8"
+			item: {
+				components: {
+					"ftbquests:missing_item": "alexscaves:pure_darkness"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+			weight: 0.2f
+		}
+	]
+}

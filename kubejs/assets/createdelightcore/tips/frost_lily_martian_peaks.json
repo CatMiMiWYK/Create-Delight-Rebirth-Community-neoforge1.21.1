@@ -1,5 +1,6 @@
 {
-    "tip": {
-        "translate": "createdelight.tip.frost_lily_martian_peaks"
-    }
+  "type": "tipsmod:simple",
+  "text": {
+    "translate": "createdelight.tip.frost_lily_martian_peaks"
+  }
 }

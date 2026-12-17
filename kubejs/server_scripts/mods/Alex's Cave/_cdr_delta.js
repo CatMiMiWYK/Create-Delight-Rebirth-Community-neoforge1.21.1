@@ -65,9 +65,10 @@ ServerEvents.recipes((event) => {
   );
   run(['alexscavesup:purple_soda_bottle_rocket', 'alexscavesup:purple_soda_bottle'], () => {
     cd_deploy('alexscavesup:purple_soda_bottle_rocket', [
-      'alexscavesup:purple_soda_bottle',
-      '#createdelightcore:mint_candy',
-    ]).id('createdelightcore:purple_soda_bottle_rocket');
+        'alexscavesup:purple_soda_bottle',
+        '#createdelightcore:mint_candy',
+      ])
+      .id('createdelightcore:purple_soda_bottle_rocket');
   });
   run(['neapolitan:mint_candies', 'alexscavesup:peppermint_powder', 'create:honey'], () => {
     e.recipes.create
@@ -113,9 +114,9 @@ ServerEvents.recipes((event) => {
     ],
     () => {
       cd_deploy('alexscavesup:block_of_frosted_chocolate', [
-        'alexscavesup:block_of_chocolate',
-        'alexscavesup:block_of_frosting',
-      ])
+          'alexscavesup:block_of_chocolate',
+          'alexscavesup:block_of_frosting',
+        ])
         .id('createdelightcore:block_of_frosted_chocolate')
         .keepIngredient('alexscavesup:block_of_frosting');
     }
@@ -250,7 +251,10 @@ ServerEvents.recipes((event) => {
   });
   run(['alexscavesup:licoroot_vine', 'alexscavesup:licoroot'], () => {
     e.recipes.create.crushing(
-      [Item.of('alexscavesup:licoroot_vine'), CreateItem.of('alexscavesup:licoroot_vine', 0.25)],
+      [
+        Item.of('alexscavesup:licoroot_vine'),
+        CreateItem.of('alexscavesup:licoroot_vine', 0.25),
+      ],
       'alexscavesup:licoroot'
     );
   });
@@ -548,14 +552,20 @@ ServerEvents.recipes((event) => {
   );
   run(['alexscavesup:sea_glass_shards', 'alexscavesup:pearl'], () => {
     e.recipes.create.crushing(
-      ['3x alexscavesup:sea_glass_shards', CreateItem.of('3x alexscavesup:sea_glass_shards', 0.5)],
+      [
+        '3x alexscavesup:sea_glass_shards',
+        CreateItem.of('3x alexscavesup:sea_glass_shards', 0.5),
+      ],
       'alexscavesup:pearl'
     );
   });
   run(['createdelightcore:uranium_dust', 'alexscavesup:uranium'], () => {
     e.recipes.create
       .crushing(
-        ['createdelightcore:uranium_dust', CreateItem.of('createdelightcore:uranium_dust', 0.25)],
+        [
+          'createdelightcore:uranium_dust',
+          CreateItem.of('createdelightcore:uranium_dust', 0.25),
+        ],
         'alexscavesup:uranium'
       )
       .id('createdelightcore:crushing/uranium_dust');

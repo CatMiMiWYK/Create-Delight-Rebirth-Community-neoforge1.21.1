@@ -1,0 +1,12 @@
+createdelight:orbital_telemetry_scanner	inventory_particles:orbital_telemetry_scanner/fallback/standard_0	0	0	8	8
+createdelight:orbital_telemetry_scanner	inventory_particles:orbital_telemetry_scanner/fallback/standard_1	8	0	8	8
+createdelight:orbital_telemetry_scanner	inventory_particles:orbital_telemetry_scanner/fallback/standard_2	16	0	8	8
+createdelight:orbital_telemetry_scanner	inventory_particles:orbital_telemetry_scanner/fallback/standard_3	24	0	8	8
+createdelight:orbital_telemetry_scanner	inventory_particles:orbital_telemetry_scanner/fallback/standard_4	32	0	8	8
+createdelight:orbital_telemetry_scanner	inventory_particles:orbital_telemetry_scanner/fallback/standard_5	40	0	8	8
+createdelight:order_seal	inventory_particles:order_seal/fallback/standard_0	48	0	8	8
+createdelight:order_seal	inventory_particles:order_seal/fallback/standard_1	56	0	8	8
+createdelight:order_seal	inventory_particles:order_seal/fallback/standard_2	64	0	8	8
+createdelight:order_seal	inventory_particles:order_seal/fallback/standard_3	72	0	8	8
+createdelight:order_seal	inventory_particles:order_seal/fallback/standard_4	80	0	8	8
+createdelight:order_seal	inventory_particles:order_seal/fallback/standard_5	88	0	8	8

@@ -1,0 +1,8 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"chromeware:monowire"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:chain"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"chromeware:monowire_grapple"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"chromeware:cyberdeck_paraline"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:wheat"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

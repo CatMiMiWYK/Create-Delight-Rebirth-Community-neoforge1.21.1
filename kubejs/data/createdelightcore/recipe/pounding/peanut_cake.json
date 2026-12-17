@@ -32,11 +32,14 @@
         "count": 1
       }
     ],
-    "tool": [
-      {
-        "item": "northeast_china_delight:wooden_mallet"
-      }
-    ],
+    "tool": {
+      "type": "neoforge:compound",
+      "children": [
+        {
+          "item": "northeast_china_delight:wooden_mallet"
+        }
+      ]
+    },
     "pound_times": 4,
     "stage_model_mode": "overlay",
     "stage_models": [
@@ -47,8 +50,8 @@
     ],
     "finished_model": "northeast_china_delight:block/wooden_mortar_peanut_cake",
     "result": {
-      "count": 2,
-      "id": "northeast_china_delight:peanut_cake"
+      "id": "northeast_china_delight:peanut_cake",
+      "count": 2
     },
     "transition": "sequential"
   }

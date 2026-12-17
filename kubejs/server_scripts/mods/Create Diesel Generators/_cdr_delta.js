@@ -47,7 +47,10 @@ ServerEvents.recipes((event) => {
       e.recipes.create.sequenced_assembly(
         'createdieselgenerators:large_diesel_engine',
         'createdieselgenerators:diesel_engine',
-        [cd_step_deploying(iner2, iner2, '#c:plates/bronze'), cd_step_pressing(iner2, iner2)]
+        [
+          cd_step_deploying(iner2, iner2, '#c:plates/bronze'),
+          cd_step_pressing(iner2, iner2),
+        ]
       );
     }
   );

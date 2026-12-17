@@ -1,0 +1,575 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "oil_fired_power"
+	group: "14CFC96B5B37F10B"
+	id: "54356C1067ECB809"
+	images: [ ]
+	order_index: 4
+	quest_links: [{
+		id: "0180D3A673FAA934"
+		linked_quest: "4458E27C5252B296"
+		x: 0.0d
+		y: 0.0d
+	}]
+	quests: [
+		{
+			id: "1ADBDFB31928124D"
+			tasks: [{
+				id: "3AC97109BB7FD888"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "43B45F9D2DC4BD3E"
+			rewards: [{
+				id: "4013E54D1442DFC7"
+				item: {
+					count: 1
+					id: "minecraft:apple"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "21730CD203A63AFB"
+					item: { }
+					type: "item"
+				}
+				{
+					id: "7166F10AFA1A094F"
+					item: { }
+					type: "item"
+				}
+				{
+					id: "5FC6CE5E5190C4B9"
+					item: { }
+					type: "item"
+				}
+				{
+					id: "3F59BADB72CC0EA3"
+					item: { }
+					type: "item"
+				}
+				{
+					id: "4140E609BECE9455"
+					item: { }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "16E31AE06BF8CE13"
+			rewards: [{
+				id: "3864CCE25D855EC8"
+				item: {
+					count: 1
+					id: "minecraft:apple"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "10CD9BD0B5F80CE7"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "692E9718A4E1F811"
+			tasks: [{
+				id: "15E6D868014AB3E1"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1AAA21CD44B36815"
+			rewards: [{
+				id: "3C70F5DD03156E31"
+				item: {
+					count: 1
+					id: "minecraft:apple"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4903E879E49DC3F7"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "0C33D433CB5C97E5"
+			rewards: [{
+				id: "7248F08CB9202DB7"
+				item: {
+					count: 1
+					id: "minecraft:apple"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "79DC39D870E2C4AF"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "61A945984843E55A"
+			rewards: [{
+				id: "7D4A6E933F19184E"
+				item: {
+					count: 1
+					id: "minecraft:apple"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3EC3BC0630EC3A9C"
+				stat: "minecraft:mob_kills"
+				type: "stat"
+				value: 1
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1A10B417B7C082DF"
+			tasks: [{
+				id: "623600AC495BEF51"
+				stat: "minecraft:mob_kills"
+				type: "stat"
+				value: 1
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1CD3AA0F0A453C62"
+			tasks: [{
+				id: "3B1A79A5F2B4910D"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "24FAD19B32A0FEBE"
+			tasks: [{
+				id: "2F33D51054EC7BB5"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "5EB7ED288E82C023"
+			tasks: [{
+				id: "341DDD982810CEBD"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "65602AA94EEB3AA3"
+			tasks: [{
+				id: "611B55784533271A"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4E1668942F94DB7C"
+			tasks: [{
+				id: "506FFBD96BCD07CE"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1033CA5B5B983290"
+			tasks: [{
+				id: "038B8611A3020142"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1568A6972CBA1592"
+			tasks: [{
+				id: "6ECE4DE5113C2789"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "59E1D11E91310AA3"
+			tasks: [{
+				id: "2DCB222EABDB4D1B"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "530B929865B8E11B"
+			tasks: [{
+				id: "485D76DD3071845C"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1C15411E37F6A896"
+			rewards: [{
+				id: "105CA8D198D47B3C"
+				item: {
+					count: 1
+					id: "minecraft:apple"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0705391803740AC7"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7CE7C533E8A267F0"
+			rewards: [{
+				id: "777F432BA2F1A054"
+				item: {
+					count: 1
+					id: "minecraft:apple"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "147879D962784545"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2034DC15562715B2"
+			tasks: [{
+				id: "28BEB553111D0273"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "36E5C4C6A8E9DAB5"
+			tasks: [{
+				id: "706355E893B4CE8C"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "657B0199F1F6BC9A"
+			tasks: [{
+				id: "010E4549CE7BA651"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "183ED0CEDF627017"
+			tasks: [{
+				id: "3FC4E3A01DE47555"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "40D0657E9DDB5663"
+			tasks: [{
+				id: "2CD1A33502541B2A"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7D7F82D2E50E2CDF"
+			tasks: [{
+				id: "7BA290D7428578CF"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "037F074C7A3AACF5"
+			tasks: [{
+				id: "0029A7C17CA33063"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4346D9DC0525D683"
+			tasks: [{
+				id: "0232BB698CCD4636"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3CB8FDF09F47FD4F"
+			rewards: [{
+				id: "1ED7940863577832"
+				item: {
+					count: 1
+					id: "minecraft:apple"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3A4510150979636D"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2F0B3291F14AAA89"
+			rewards: [{
+				id: "22635BC82C9D788A"
+				item: {
+					count: 1
+					id: "minecraft:apple"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "2DB6DCE9C9F2B5CB"
+					item: { }
+					type: "item"
+				}
+				{
+					id: "12A42D34B94B6B30"
+					item: { }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7506866B743A60C1"
+			rewards: [{
+				id: "1AFD7DF6F50AD16C"
+				item: {
+					count: 1
+					id: "minecraft:apple"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "343572112DFCFA1C"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7DA3417CB0E6E7DB"
+			rewards: [{
+				id: "7204F07714B3B84B"
+				item: {
+					count: 1
+					id: "minecraft:apple"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "48FA24AEF202F105"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "39D218E0652E1CE0"
+			rewards: [{
+				id: "1D79BA603CCD9485"
+				item: {
+					count: 1
+					id: "minecraft:apple"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "362F55100242D671"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7BA43E50785D2492"
+			rewards: [{
+				id: "72F0D811DB91CBC6"
+				item: {
+					count: 1
+					id: "minecraft:apple"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "43BEA6B93B6CA71A"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "081AEF9714B8960E"
+			tasks: [{
+				id: "3A1F87D199AE297D"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "462CF1F71BC69A50"
+			tasks: [{
+				id: "6BDA2FCB3031E5EE"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "5A8B370796F17329"
+			tasks: [{
+				id: "4DAEEEC60F692F61"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "38E346D9F782E7BC"
+			tasks: [{
+				id: "751CDAB9B19BDBD6"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3C02610297BB8C09"
+			tasks: [{
+				id: "2A746506F606C0CA"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1D724B9AB0915D18"
+			tasks: [{
+				id: "5BEC0EA27248CE26"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "318E6868ED07188E"
+			rewards: [{
+				id: "67C7F9B2BAAFEFF6"
+				item: {
+					count: 1
+					id: "minecraft:apple"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2D279E549523227A"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2E60B3BAD25E14CA"
+			rewards: [{
+				id: "2732B3DFAEF1E64A"
+				item: {
+					count: 1
+					id: "minecraft:apple"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3442A1B8EC9CE32E"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

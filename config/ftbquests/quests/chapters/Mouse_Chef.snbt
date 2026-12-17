@@ -4582,7 +4582,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "4F4F05BC91156FFE"
-				item: { count: 1, id: "neapolitan:adzuki_beans" }
+				item: { count: 1, id: "createdelightcore:adzuki_beans_seed" }
 				type: "item"
 			}]
 			x: 12.0d

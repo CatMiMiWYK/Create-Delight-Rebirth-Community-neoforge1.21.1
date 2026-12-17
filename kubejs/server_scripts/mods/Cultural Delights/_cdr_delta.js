@@ -18,7 +18,10 @@ ServerEvents.recipes((event) => {
   run(['culturaldelights:corn_kernels'], () => {
     e.recipes.create
       .milling(
-        ['2x createdelightcore:corn_flour', CreateItem.of('2x createdelightcore:corn_flour', 0.5)],
+        [
+          '2x createdelightcore:corn_flour',
+          CreateItem.of('2x createdelightcore:corn_flour', 0.5),
+        ],
         'culturaldelights:corn_kernels'
       )
       .id('createdelightcore:milling/corn_flour');
@@ -46,9 +49,7 @@ ServerEvents.recipes((event) => {
   });
   run(['corn_delight:cornbread', 'corn_delight:cornbread_stuffing', 'minecraft:bowl'], () => {
     e.recipes.farmersdelight
-      .cooking(
-        'meals',
-        ['corn_delight:cornbread', '#c:vegetables', '#c:sausage', 'farmersdelight:onion'],
+      .cooking('meals', ['corn_delight:cornbread', '#c:vegetables', '#c:sausage', 'farmersdelight:onion'],
         'corn_delight:cornbread_stuffing',
         1.0,
         200,

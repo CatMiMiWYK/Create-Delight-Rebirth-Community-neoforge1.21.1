@@ -60,6 +60,5 @@ ServerEvents.recipes((e) => {
   );
   cutting(e, 'createdelightcore:meatlovers_pizza', '4x createdelightcore:meatlovers_pizza_slice');
   cutting(e, 'createdelightcore:vegetable_pizza', '4x createdelightcore:vegetable_pizza_slice');
-  cutting(e, 'bakeries:pizza', '4x createdelightcore:pizza_slice');
   cutting(e, 'createdelightcore:nether_pizza', '4x createdelightcore:nether_pizza_slice');
 });

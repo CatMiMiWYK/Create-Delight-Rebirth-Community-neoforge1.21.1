@@ -84,7 +84,10 @@ ServerEvents.recipes((event) => {
         [
           e.recipes.create.filling(iner, [iner, Fluid.lava(250)]),
           cd_step_deploying(iner, iner, 'minecraft:gunpowder'),
-          cd_deploy([iner, 'minecraft:bucket'], [iner, 'mynethersdelight:hot_cream']),
+          cd_deploy(
+            [iner, 'minecraft:bucket'],
+            [iner, 'mynethersdelight:hot_cream']
+          ),
           cd_step_deploying(iner, iner, 'minecraft:magma_cream'),
         ]
       );
@@ -213,9 +216,7 @@ ServerEvents.recipes((event) => {
       .id('createdelightcore:bread_from_smelting');
   });
   run(['farmersdelight:rice', 'minecraft:sugar', 'fruitsdelight:mangosteen_cake'], () => {
-    e.recipes.farmersdelight.cooking(
-      'meals',
-      [
+    e.recipes.farmersdelight.cooking('meals', [
         'farmersdelight:rice',
         'minecraft:sugar',
         'minecraft:sugar',

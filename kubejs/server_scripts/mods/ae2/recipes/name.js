@@ -119,16 +119,6 @@ if (global.hasAllMods(['ae2', 'create', 'vintageimprovements'])) {
       '#c:plates/iron'
     );
 
-    create
-      .sequenced_assembly('2x ae2:me_p2p_tunnel', '#c:ingots/iron', [
-        cd_deploy(incompleteMeP2pTunnel, [incompleteMeP2pTunnel, 'ae2:engineering_processor']),
-        cd_deploy(incompleteMeP2pTunnel, [incompleteMeP2pTunnel, 'ae2:singularity']),
-        cd_deploy(incompleteMeP2pTunnel, [incompleteMeP2pTunnel, fluixGem]),
-      ])
-      .transitionalItem(incompleteMeP2pTunnel)
-      .loops(1)
-      .id(id('me_p2p_tunnel'));
-
     kubejs
       .shaped('ae2:me_p2p_tunnel', ['ABA', 'BCB', 'DDD'], {
         A: 'ae2:singularity',

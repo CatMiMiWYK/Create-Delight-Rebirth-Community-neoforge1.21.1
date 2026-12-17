@@ -92,7 +92,8 @@
             "max": 1.0,
             "min": 0.0
           },
-          "function": "minecraft:enchanted_count_increase"
+          "function": "minecraft:enchanted_count_increase",
+          "enchantment": "minecraft:looting"
         }
       ],
       "rolls": 1.0
@@ -121,7 +122,8 @@
             "max": 1.0,
             "min": 0.0
           },
-          "function": "minecraft:enchanted_count_increase"
+          "function": "minecraft:enchanted_count_increase",
+          "enchantment": "minecraft:looting"
         }
       ],
       "rolls": 1.0

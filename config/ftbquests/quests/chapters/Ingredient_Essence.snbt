@@ -1502,7 +1502,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "231C8F36D70A6D3C"
-				item: { count: 1, id: "neapolitan:adzuki_beans" }
+				item: { count: 1, id: "createdelightcore:adzuki_beans_seed" }
 				type: "item"
 			}]
 			x: -77.5d

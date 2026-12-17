@@ -1,0 +1,1560 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tetra_armor_curios"
+	group: "57E934AC8166BC73"
+	id: "4ED32291AEAD9E7F"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4F4B89AF71FA7538"
+			tasks: [{
+				id: "6408F995587E240E"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2EA468C04A5F96E2"
+			tasks: [{
+				id: "7BF835E562A31BA1"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "358E3E08807EB29D"
+			tasks: [{
+				id: "17B276C43B709FAD"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1C1923D6875E014B"
+			tasks: [{
+				id: "6FAD60ADA9A4D538"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "67DBF7F3436BB718"
+			tasks: [{
+				id: "61E3C7753BBA5EB7"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "751437A06FBE4D39"
+			tasks: [{
+				id: "0013DD6B2F103DF7"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3753850032BA3348"
+			tasks: [{
+				id: "4F76CB3BD8A6D9E4"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "36B95ABB0167C834"
+			tasks: [{
+				id: "0EB41D629C6418EA"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3F95367DF3ABE4F6"
+			tasks: [{
+				id: "4394E4F705F7EDA0"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "36472E2FDE160820"
+			tasks: [{
+				id: "060842EF61DC804A"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "0734DB923E24A9E3"
+			tasks: [{
+				id: "588693721AE46FD3"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "79A8E7A7D6717C3B"
+			tasks: [{
+				id: "1A49A4E2BE858990"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "42D81D7504ACA399"
+			tasks: [{
+				id: "52F7A9A7BE2FB1FF"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6A85C83C922954B6"
+			tasks: [{
+				id: "78053956AE35AA75"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "397EED5D552AA0B1"
+			tasks: [{
+				id: "1C33C9C54F52E46B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "027C23211AAC6E54"
+			tasks: [{
+				id: "0670928C0634A651"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "11B0C849828D029B"
+			tasks: [{
+				id: "008DB38A77565748"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7E765C793B4CD094"
+			tasks: [{
+				id: "6E5066535423FC47"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "0C5C54D148A90158"
+			tasks: [{
+				id: "452BC00413A6A117"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "15D814487EFB129D"
+			tasks: [{
+				id: "584B0C082441F0E5"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3D3473F03AC960AB"
+			tasks: [{
+				id: "267DB609E0DD290D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6D0C0A2D92AC92DC"
+			tasks: [{
+				id: "1A362D6246D17B15"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "797CCA4BBCDBF822"
+			tasks: [{
+				id: "30010E5CF1B596DB"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "635CA8FDE6B93F99"
+			tasks: [{
+				id: "533D0B52FB22CE20"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7B47FD0ABFE56E48"
+			tasks: [{
+				id: "655DEB049FA5A696"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7AB4958B83999B4F"
+			tasks: [{
+				id: "3BF03F17E736620B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6AE111829BE06AE2"
+			tasks: [{
+				id: "4D458056C8D06FB3"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7552F4FB614608FC"
+			tasks: [{
+				id: "15AD26108BE86640"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4879DA01FD242A10"
+			tasks: [{
+				id: "2C45A0C8AD46543C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2F28C5F0F31F2DB9"
+			tasks: [{
+				id: "54E73F4384279742"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "57C8E59C244FE404"
+			tasks: [{
+				id: "159BDCFA7894F507"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6A24D1C296C97942"
+			tasks: [{
+				id: "7262AB6BD4A0057C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1CB4BDD307B3F0A3"
+			tasks: [{
+				id: "5A1024BF47C76C98"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "76A1EEB804477B34"
+			tasks: [{
+				id: "66A141CA85D39848"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "03203B1E3F2A96CA"
+			tasks: [{
+				id: "090E9177B98F1F5E"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "244D797723DEC1F8"
+			tasks: [{
+				id: "283A8E52E9BDE04C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1917B35D0B018CF9"
+			tasks: [{
+				id: "5DCD276E35E6CBD5"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4E5540B38BC8BFA2"
+			tasks: [{
+				id: "514977CC65863458"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7C429DAA88774E63"
+			tasks: [{
+				id: "7494080FE9E15878"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "36FF6371BF3A72B8"
+			tasks: [{
+				id: "2BDB9379C2673998"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "67CFA3F0EEC60E77"
+			tasks: [{
+				id: "6147CFA6B323EF25"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "5C3ABC59DF3F008E"
+			tasks: [{
+				id: "59B37723C7D84434"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "525C29C3F8EE5DF6"
+			tasks: [{
+				id: "15F0AC752B31A4AD"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "542A211756A3D517"
+			tasks: [{
+				id: "3F4186995245F69C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4E0FD74CA7C51834"
+			tasks: [{
+				id: "6ED03ED44A27FD6F"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4AA06EF7AF6254C6"
+			tasks: [{
+				id: "0847306AA8C61A98"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "5D8CB4F8066805C4"
+			tasks: [{
+				id: "1B3CC6E87274B84E"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "439778E0ACC0CD94"
+			tasks: [{
+				id: "1700D04DB479B002"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "03B3618351B75174"
+			tasks: [{
+				id: "3C94D82F971A8C0C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "231CD82801FF0BAF"
+			tasks: [{
+				id: "4E40474B1DF7608F"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "127C72E7FB480A9D"
+			tasks: [{
+				id: "1064FFFB456C79D4"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "492F33B59D200011"
+			tasks: [{
+				id: "60AD2BA060995D33"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "64550D2AC1386B8A"
+			tasks: [{
+				id: "62DE3D48A78BDA39"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6002F6CCA139B9E6"
+			tasks: [{
+				id: "2E9AA84DC6AFF004"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "59507034A0DD6BBB"
+			tasks: [{
+				id: "39E92B354AFF4CDA"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2E9A359C498A15A4"
+			tasks: [{
+				id: "3E0EE0B634E88BCC"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3849C3890001D50D"
+			tasks: [{
+				id: "3042397F3E8435B8"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "532D5F49600C3E78"
+			tasks: [{
+				id: "14FEBCB30FA1E8DA"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "48E6F54DA1D7073A"
+			tasks: [{
+				id: "1FD8386F29E769E6"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "439665285E4CDD1E"
+			tasks: [{
+				id: "4472922DEF1CF014"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4FA1676749F2A433"
+			tasks: [{
+				id: "4F1A3FCE29B18178"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7F227303A4DF15C2"
+			tasks: [{
+				id: "11810154A95DBC22"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "63A790DCF73C76AC"
+			tasks: [{
+				id: "1FFC8C58E97211FE"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "41A3F9C49C679552"
+			tasks: [{
+				id: "0CC665C041E37BB1"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "24E16AD241211026"
+			tasks: [{
+				id: "54E70A8A37086183"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2108DBFD5617ACD6"
+			tasks: [{
+				id: "7E813D4FE8E99AC5"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3F5244CD2671EBCD"
+			tasks: [{
+				id: "185C5E1A0E60E41F"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3615A13C29D8AEA8"
+			tasks: [{
+				id: "685A3511DB78A0BD"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "78AA57A573ADDFCB"
+			tasks: [{
+				id: "58373BA9371D62DF"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "00E7CA639CCF532C"
+			tasks: [{
+				id: "2C63901BB98B501D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4009EC8FF2311EEC"
+			tasks: [{
+				id: "4DFF7A79D7CB58CD"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6D101577C61AFF9D"
+			tasks: [{
+				id: "0BECEABDF56D1C6C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "31B7CD93CCAAF240"
+			tasks: [{
+				id: "25FF8A00E5E08126"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2D5B221BCAE09DC1"
+			tasks: [{
+				id: "721D1C86D0CC5C46"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "011F51F3AB5A13B9"
+			tasks: [{
+				id: "43CDBD59DA2B7376"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "46E74F43CF4E6E14"
+			tasks: [{
+				id: "3ADA4705B881CB75"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "24C70DE59CE45EA5"
+			tasks: [{
+				id: "12A3F4B2C897FAF3"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "0A5675DB81D5781A"
+			tasks: [{
+				id: "36B5F69752A2E25D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3FF2A613B198166F"
+			tasks: [{
+				id: "7448D4128F440E9E"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "5491A2556462B339"
+			tasks: [{
+				id: "3674F1C213928802"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2748AA8115578AFD"
+			tasks: [{
+				id: "5F8C2D8DA148FD90"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "18F28E1E651591FC"
+			tasks: [{
+				id: "380251500DD32D3E"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7A8E658DBD7D65CB"
+			tasks: [{
+				id: "0092ECE6F3378FF6"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "0FD35A7A88827532"
+			tasks: [{
+				id: "34EA4C6448E46DA0"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2691D35FB3C8D235"
+			tasks: [{
+				id: "258A77C6AEE0CBD2"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "0A2914E62079AE6D"
+			tasks: [{
+				id: "03AC9C980D0FCBE5"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "48ADF44CE0045515"
+			tasks: [{
+				id: "68A033F62681C804"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2F19A53815478F4F"
+			tasks: [{
+				id: "21E9688E42397572"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7793DF575058F689"
+			tasks: [{
+				id: "28EDBD4A790FC604"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7C5BF1B0E6FC52C0"
+			tasks: [{
+				id: "7546BA3C9B9A0F61"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "69F8F96CC7FA20D9"
+			tasks: [{
+				id: "754A130AE40D832D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "168963EBE8235BEA"
+			tasks: [{
+				id: "318FD501963F1E55"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6EF02023D042EC8E"
+			tasks: [{
+				id: "4E07F619FD4CA5A5"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2DD34D97288CAEF9"
+			tasks: [{
+				id: "2EA5E2AF017F37F1"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "5F6422E3F41535C6"
+			tasks: [{
+				id: "306DBF0BFD40F1AC"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "0DC2D714220B09CE"
+			tasks: [{
+				id: "22799D8308A276D9"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3FCAD432A639DA2E"
+			tasks: [{
+				id: "382752B263659AFB"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3FB16BA157C44223"
+			tasks: [{
+				id: "530C5AF62F6D1E57"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1D162022E6341F2A"
+			tasks: [{
+				id: "20981737FBF3BF40"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "38B298EBC77172EF"
+			tasks: [{
+				id: "72420741ED0E5F31"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2D7E51A2AF31AD4D"
+			tasks: [{
+				id: "2CA5FA61D1B17585"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "03ED6B5B86D25A6E"
+			tasks: [{
+				id: "2CC6ABF0BE9F927B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4E36DF433B7EBFE4"
+			tasks: [{
+				id: "4179D7E912C49231"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2FEBC3A5262B1975"
+			tasks: [{
+				id: "26F06A4CDA8C8169"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7DD494295398C5F3"
+			tasks: [{
+				id: "5F263310DAC1F1A4"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "0E29F41B0CFBC0D2"
+			tasks: [{
+				id: "15845AFA4675F337"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "64D7AAD13401AB7E"
+			tasks: [{
+				id: "29BFCEF134F19A15"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "48C704FFC308A81A"
+			tasks: [{
+				id: "7AD7F43296380D93"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "79BFCE990659F97E"
+			tasks: [{
+				id: "32BF2AA83193CC75"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2F6B3E66505981EE"
+			tasks: [{
+				id: "0C02648927D21CD9"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "59E0127E37C28DD6"
+			tasks: [{
+				id: "58C503313572EE7C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "373DB4B0230573BB"
+			tasks: [{
+				id: "71FBA18E86F7A473"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4D2727E26E6B1D0E"
+			tasks: [{
+				id: "66CA57531DD67F6F"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6974DE22C7CD87D7"
+			tasks: [{
+				id: "38CF768EAB8A9524"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "092DDD0716C6511F"
+			tasks: [{
+				id: "2C40ED2333B9EB3B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "18A006F18F458118"
+			tasks: [{
+				id: "6EDFF48E5C3B8E3F"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "5739B18A47DD7A0C"
+			tasks: [{
+				id: "77BB927DAAB92E1F"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4E72820B03EDFB4D"
+			tasks: [{
+				id: "422652D4C136862B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "09FD9388E32BCF5B"
+			tasks: [{
+				id: "2D30EF1A2D993278"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "5E747AB62CCB655B"
+			tasks: [{
+				id: "54B1F2272AA78DBF"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7E455F4C7A1C0144"
+			tasks: [{
+				id: "12040473B02645C1"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "5FAFAE913822EC8E"
+			tasks: [{
+				id: "36A31FD13681C71D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "40E741F1CDA459B8"
+			tasks: [{
+				id: "35E185CF765732A0"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6015E9A4FC664B3C"
+			tasks: [{
+				id: "3C5796CF07B9A23F"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7E2ABC30EC5AFD34"
+			tasks: [{
+				id: "52EF41EE7F22A52D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "284BDE3647FD23FB"
+			tasks: [{
+				id: "35F9DBD7827324FF"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "668F549F1B52DE43"
+			tasks: [{
+				id: "7E01E1327A27D858"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "65EDD8F88B789204"
+			tasks: [{
+				id: "06E875E331B60F5A"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2562AD4FA6E8E1C4"
+			tasks: [{
+				id: "38990AE99EC919B8"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3EB8421B0B4A570F"
+			tasks: [{
+				id: "6DE6AF76AC89FCF3"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "057DBF35E533AF84"
+			tasks: [{
+				id: "59BCAEA7F801582C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7F3C50CD4177D3CF"
+			tasks: [{
+				id: "684F432F1E173C9A"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "788F712B532188F5"
+			tasks: [{
+				id: "043C58AE4CF9BFE0"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "253AAFE7625E7A03"
+			tasks: [{
+				id: "56198892CDCEF09F"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6C8E0194CE2BADFC"
+			tasks: [{
+				id: "3F76C8C4ADBDA882"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3D215F9A896561E4"
+			tasks: [{
+				id: "776819F6EDF3C369"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "052FA84FB24BFE16"
+			tasks: [{
+				id: "608E582E1F8A8339"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2B1610516DEADDB3"
+			tasks: [{
+				id: "670A72BF4C8DF3A7"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7FFDA0AC9A40B229"
+			tasks: [{
+				id: "21602C1B9DC75703"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "46499A7A5C1E892A"
+			tasks: [{
+				id: "0AE124C956DFE421"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "51501C62658DE33D"
+			tasks: [{
+				id: "3F0C266A28BE3888"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "5EEB1493635F73BC"
+			tasks: [{
+				id: "028C57D07018351C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "187D8F5BBACBADF7"
+			tasks: [{
+				id: "51C9F9FF59794F8E"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2E24D80E50B1B0F4"
+			tasks: [{
+				id: "7BA11BF79DED4C6A"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "62D3909BF37D6502"
+			tasks: [{
+				id: "251B9B7EFE3F4681"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "06E0105A4EF46291"
+			tasks: [{
+				id: "434B47F5FD892CD8"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2E7350F02A027895"
+			tasks: [{
+				id: "4B942709A01BB053"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4CD7F21F532B5383"
+			tasks: [{
+				id: "6D940B966E6C9126"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1CE41A471D5551FB"
+			tasks: [{
+				id: "1B9D14F7E723411F"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1AC39FA116DC9F92"
+			tasks: [{
+				id: "2C208460A435CBD5"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2F1701F4FEC10C11"
+			tasks: [{
+				id: "70A0CD6EF37F2267"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1EE5E61C2C7EA516"
+			tasks: [{
+				id: "1A768D58374D5395"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "22C6F37A126C092D"
+			tasks: [{
+				id: "6CA00F1EBB599EEF"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "5A6F612635B8D6F5"
+			tasks: [{
+				id: "5861113E39158B1F"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "428C7D4B71B7117A"
+			tasks: [{
+				id: "60DCDBC908013675"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3D52E6FDBEF4EBC8"
+			tasks: [{
+				id: "4A9D9A64084ABC62"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "47DF8D2F2DA5595C"
+			tasks: [{
+				id: "75FC2BC2BD515965"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "5A8D15EEB3D7AABA"
+			tasks: [{
+				id: "069C061155C300D2"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3BBA8305E50EF55E"
+			tasks: [{
+				id: "4FFE490452988FD2"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "130377D76FC461BF"
+			tasks: [{
+				id: "2F95108B7B719946"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6E87F07499D56DCC"
+			tasks: [{
+				id: "0BA534F76D27145C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7F96A3228791845A"
+			tasks: [{
+				id: "6023FFB2F4EE7D3A"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "612E8D83F3E608A2"
+			tasks: [{
+				id: "22C48A5832CE54D8"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4049CADF45E69ED9"
+			tasks: [{
+				id: "3474411F29CD487F"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2EA28AAFD9E564DB"
+			tasks: [{
+				id: "795B7C9F0DD34048"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7B8726FD783DE147"
+			tasks: [{
+				id: "5B5314708BED1392"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4A3990CF8370E5AC"
+			tasks: [{
+				id: "2C3DE574941A8D5D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6E375864D1D8D6D3"
+			tasks: [{
+				id: "61C58FC861178A5E"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1C10A594BCC37090"
+			tasks: [{
+				id: "030275C48D5E5AB9"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4D7C81A62B2FE36A"
+			tasks: [{
+				id: "798E1A4F176ECB4D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "5EA156AA61DACC20"
+			tasks: [{
+				id: "78BC83FEB58C86EE"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1D75EDE4410CEFD7"
+			tasks: [{
+				id: "46F16D628D131EBE"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

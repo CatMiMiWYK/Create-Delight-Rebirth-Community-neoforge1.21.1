@@ -1,0 +1,21 @@
+{
+	icon: {
+		components: {
+			"ftbquests:missing_item": "nethervinery:nether_fizz"
+		}
+		id: "ftbquests:missing_item"
+	}
+	id: "5597BC3AB4EED459"
+	loot_size: 1
+	order_index: 11
+	rewards: [
+		{ id: "45C0A8B2B102B009", item: { count: 1, id: "vinery:noir_wine" } }
+		{ id: "0F77401E540B4D21", item: { count: 1, id: "createcafe:mango_milk_tea" } }
+		{ id: "3993D86CFF81B963", item: { count: 1, id: "vinery:stal_wine" } }
+		{ id: "1FD5AB2F9CE98B17", item: { count: 1, id: "vinery:kelp_cider" } }
+		{ id: "386DC8D9475E520D", item: { count: 1, id: "vinery:strad_wine" } }
+		{ id: "41487F35DD78E39C", item: { count: 1, id: "vinery:magnetic_wine" } }
+		{ id: "5AB56E95F33648BB", item: { count: 1, id: "vinery:chorus_wine" } }
+		{ id: "214C747B905BA460", item: { count: 1, id: "vinery:aegis_wine" } }
+	]
+}

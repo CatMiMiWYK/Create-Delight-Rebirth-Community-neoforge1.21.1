@@ -1,0 +1,6 @@
+gateways:gate_pearl	inventory_particles:gate_pearl/fallback/standard_0	0	0	8	8
+gateways:gate_pearl	inventory_particles:gate_pearl/fallback/standard_1	8	0	8	8
+gateways:gate_pearl	inventory_particles:gate_pearl/fallback/standard_2	16	0	8	8
+gateways:gate_pearl	inventory_particles:gate_pearl/fallback/standard_3	24	0	8	8
+gateways:gate_pearl	inventory_particles:gate_pearl/fallback/standard_4	32	0	8	8
+gateways:gate_pearl	inventory_particles:gate_pearl/fallback/standard_5	40	0	8	8

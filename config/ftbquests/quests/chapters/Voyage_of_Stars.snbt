@@ -167,7 +167,7 @@
 			quest_enhance_disable_scroll_paging: false
 			size: 2.0d
 			tasks: [{
-				dimension: "createdelight:lunar_farside"
+				dimension: "createdelightcore:lunar_farside"
 				id: "76C2EE32057A2768"
 				type: "dimension"
 			}]

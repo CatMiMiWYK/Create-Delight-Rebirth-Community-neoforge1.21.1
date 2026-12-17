@@ -884,7 +884,7 @@
 	# Range: -64 ~ 320
 	geladaMonkeySpawnRolls = 0
 	#Whether to restrict all pupfish spawns to one chunk (similar to real life) or have them only obey their spawn config.
-	restrictPupfishSpawns = true
+	restrictPupfishSpawns = false
 	#The maximum distance a pupfish spawn chunk is from world spawn(0, 0) in blocks.
 	# Default: 2000
 	# Range: 2 ~ 1000000000

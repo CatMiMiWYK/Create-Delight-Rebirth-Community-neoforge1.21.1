@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-10",
+  "buckets": [
+    {
+      "start": 1796832000000,
+      "metrics": {
+        "durationMillis": 75000,
+        "rawIngress": 0,
+        "rawEgress": 0,
+        "tcpIngress": 0,
+        "tcpEgress": 0,
+        "udpIngress": 0,
+        "udpEgress": 0
+      }
+    }
+  ]
+}

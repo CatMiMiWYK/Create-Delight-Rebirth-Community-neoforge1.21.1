@@ -51,21 +51,30 @@ if (global.hasAllMods(['tacz', 'ae2', 'megacells', 'createdelightcore'])) {
         ingredients: ingredients.map(ingredient),
         result: result,
       });
-    const inscribe = (name, result, top, middle, bottom) => {
-      const ingredients = { middle: ingredient(middle) };
-      if (top !== 'minecraft:air') ingredients.top = ingredient(top);
-      if (bottom !== 'minecraft:air') ingredients.bottom = ingredient(bottom);
-      add(name, { type: 'ae2:inscriber', ingredients: ingredients, result: result, mode: 'press' });
-    };
-    const transform = (name, result, ingredients, explosion) =>
-      add(name, {
-        type: 'ae2:transform',
-        ingredients: ingredients.map(ingredient),
-        result: result,
-        circumstance: explosion
-          ? { type: 'explosion' }
-          : { type: 'fluid', tag: 'createdelightcore:spent_liquor' },
+    // F21：AE 不再当加工机器——原 ae2:inscriber 压印与 ae2:transform 灌注统一改走枪械工作台
+    // （tacz:gun_smith_table_crafting；结果用 custom ItemStack 原样保留 NBT 组件）
+    const tableMat = (value, count) => ({ item: ingredient(value), count: count == null ? 1 : count });
+    const addTable = (name, result, materials) => {
+      // 同一原料重复出现时合并计数（TACZ 扣料按原料条目逐条扫描，分散写会只扣一份）
+      const merged = [];
+      materials.forEach((m) => {
+        const key = JSON.stringify(m.item);
+        const hit = merged.find((x) => x.key === key);
+        if (hit) hit.mat.count += m.count;
+        else merged.push({ key: key, mat: { item: m.item, count: m.count } });
       });
+      add(name, {
+        type: 'tacz:gun_smith_table_crafting',
+        materials: merged.map((x) => x.mat),
+        result: { type: 'custom', item: result, group: 'tacz:misc' },
+      });
+    };
+    const inscribe = (name, result, top, middle, bottom) => {
+      const materials = [tableMat(middle, 1)];
+      if (top !== 'minecraft:air') materials.unshift(tableMat(top, 1));
+      if (bottom !== 'minecraft:air') materials.push(tableMat(bottom, 1));
+      addTable(name, result, materials);
+    };
     // art_of_forging's life-fiber bracelet recipe is intentionally not migrated.
 
     shaped(
@@ -458,71 +467,25 @@ if (global.hasAllMods(['tacz', 'ae2', 'megacells', 'createdelightcore'])) {
       part('applied_armorer:niklas_lever_vigenere', 'gun', true),
       'ae2:energy_card'
     );
-    transform(
-      'cluster_quartz_bullet',
-      output('applied_armorer:cluster_quartz_bullet', 'ammo', 1),
-      ['#c:dusts/ender_pearl', '#c:dusts/certus_quartz', part('tacz:12g', 'ammo', false)],
-      false
-    );
-    transform(
-      'hard_core_quartz_bullet',
-      output('applied_armorer:hard_core_quartz_bullet', 'ammo', 1),
-      [
-        '#c:dusts/ender_pearl',
-        '#c:dusts/certus_quartz',
-        part('create_armorer:slap', 'ammo', false),
-      ],
-      false
-    );
-    transform(
-      'etched_quartz_bullet',
-      output('applied_armorer:etched_quartz_bullet', 'ammo', 1),
-      [
-        '#c:dusts/ender_pearl',
-        '#c:dusts/certus_quartz',
-        part('create_armorer:rbapb', 'ammo', false),
-      ],
-      false
-    );
-    transform(
-      'fluix_infused_grenade',
-      output('applied_armorer:fluix_infused_grenade', 'ammo', 1),
-      ['#c:dusts/ender_pearl', '#c:dusts/certus_quartz', 'ae2:tiny_tnt'],
-      false
-    );
-    transform(
-      'niklas_pistol_semi_union',
-      output('applied_armorer:niklas_pistol_semi_union', 'gun', 1, 'SEMI', false),
-      [
-        '#c:storage_blocks/sky_steel',
-        '#c:storage_blocks/iron',
-        'ae2:singularity',
-        part('create_armorer:pistol_auto_stress', 'gun', true),
-      ],
-      false
-    );
-    transform(
-      'niklas_smg_freedom',
-      output('applied_armorer:niklas_smg_freedom', 'gun', 1, 'SEMI', false),
-      [
-        '#c:storage_blocks/sky_steel',
-        '#c:storage_blocks/iron',
-        'ae2:singularity',
-        part('create_armorer:smg_auto_crank', 'gun', true),
-      ],
-      false
-    );
-    transform(
-      'moritz_mg_emg_prototype',
-      output('applied_armorer:moritz_mg_emg_prototype', 'gun', 1, 'AUTO', false),
-      [
-        part('applied_armorer:moritz_mg_hmg22', 'gun', true),
-        part('applied_armorer:moritz_mg_hmg22', 'gun', true),
-        part('applied_armorer:moritz_mg_hmg22', 'gun', true),
-        part('applied_armorer:moritz_mg_hmg22', 'gun', true),
-        'ae2:quantum_link',
-      ],
-      true
-    );
+    shapeless('cluster_quartz_bullet', output('applied_armorer:cluster_quartz_bullet', 'ammo', 1), ['#c:dusts/ender_pearl', '#c:dusts/certus_quartz', part('tacz:12g', 'ammo', false)]);
+    shapeless('hard_core_quartz_bullet', output('applied_armorer:hard_core_quartz_bullet', 'ammo', 1), [ '#c:dusts/ender_pearl', '#c:dusts/certus_quartz', part('create_armorer:slap', 'ammo', false)]);
+    shapeless('etched_quartz_bullet', output('applied_armorer:etched_quartz_bullet', 'ammo', 1), [ '#c:dusts/ender_pearl', '#c:dusts/certus_quartz', part('create_armorer:rbapb', 'ammo', false)]);
+    shapeless('fluix_infused_grenade', output('applied_armorer:fluix_infused_grenade', 'ammo', 1), ['#c:dusts/ender_pearl', '#c:dusts/certus_quartz', 'ae2:tiny_tnt']);
+    addTable('niklas_pistol_semi_union', output('applied_armorer:niklas_pistol_semi_union', 'gun', 1, 'SEMI', false), [
+      tableMat('#c:storage_blocks/sky_steel', 1),
+      tableMat('#c:storage_blocks/iron', 1),
+      tableMat('ae2:singularity', 1),
+      tableMat(part('create_armorer:pistol_auto_stress', 'gun', true), 1),
+    ]);
+    addTable('niklas_smg_freedom', output('applied_armorer:niklas_smg_freedom', 'gun', 1, 'SEMI', false), [
+      tableMat('#c:storage_blocks/sky_steel', 1),
+      tableMat('#c:storage_blocks/iron', 1),
+      tableMat('ae2:singularity', 1),
+      tableMat(part('create_armorer:smg_auto_crank', 'gun', true), 1),
+    ]);
+    addTable('moritz_mg_emg_prototype', output('applied_armorer:moritz_mg_emg_prototype', 'gun', 1, 'AUTO', false), [
+      tableMat(part('applied_armorer:moritz_mg_hmg22', 'gun', true), 4),
+      tableMat('ae2:quantum_link', 1),
+    ]);
   });
 }

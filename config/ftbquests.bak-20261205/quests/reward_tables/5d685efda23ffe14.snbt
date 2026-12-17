@@ -1,0 +1,88 @@
+{
+	id: "5D685EFDA23FFE14"
+	loot_size: 1
+	order_index: 3
+	rewards: [
+		{ id: "3CD875F511A19A3D", item: { count: 1, id: "create:mechanical_mixer" } }
+		{ id: "5A54520BA34588DB", item: { count: 1, id: "create:mechanical_press" } }
+		{ id: "62A26F456895DBF6", item: { count: 1, id: "create:water_wheel" } }
+		{ id: "1086DF64591AA349", item: { count: 1, id: "create:large_water_wheel" } }
+		{
+			count: 4
+			id: "0750BAF2895DCAC1"
+			item: {
+				count: 1
+				id: "create:gearbox"
+			}
+		}
+		{
+			count: 4
+			id: "7F24C3248B444F94"
+			item: {
+				count: 1
+				id: "create:belt_connector"
+			}
+		}
+		{
+			count: 32
+			id: "30874872022558F3"
+			item: {
+				count: 1
+				id: "create:shaft"
+			}
+		}
+		{
+			count: 8
+			id: "6D75FB0FB0864D36"
+			item: {
+				count: 1
+				id: "create:large_cogwheel"
+			}
+		}
+		{
+			count: 16
+			id: "00E5C33014BA2884"
+			item: {
+				count: 1
+				id: "create:cogwheel"
+			}
+		}
+		{ id: "349B33C20EBA6E69", item: { count: 1, id: "create:schematic_table" } }
+		{ id: "06F25845B31692B5", item: { count: 1, id: "create:schematicannon" } }
+		{ id: "31D7E71AB6ADF125", item: { count: 1, id: "create:encased_fan" } }
+		{ id: "432AB03598B7D278", item: { count: 1, id: "create:encased_fan" } }
+		{ id: "72668842ADF25472", item: { count: 1, id: "create:mechanical_saw" } }
+		{ id: "4A1E4F43A4BE1C0E", item: { count: 1, id: "create:mechanical_drill" } }
+		{ id: "6CCF14957B1B757D", item: { count: 1, id: "create:depot" } }
+		{ id: "7125E73521CC2952", item: { count: 1, id: "create:basin" } }
+		{
+			count: 16
+			id: "4AEEA70DACD8DB18"
+			item: {
+				count: 1
+				id: "create:andesite_casing"
+			}
+		}
+		{ id: "18C12FE09520E09B", item: { count: 1, id: "create:empty_schematic" } }
+		{
+			count: 4
+			id: "266E086C50B49096"
+			item: {
+				count: 1
+				id: "create:andesite_tunnel"
+			}
+		}
+		{
+			count: 8
+			id: "0529663CFC19FC45"
+			item: {
+				count: 1
+				id: "create:andesite_funnel"
+			}
+		}
+		{ id: "1B9C2C3CD9A4ED6D", item: { count: 1, id: "create:mechanical_plough" } }
+		{ id: "712024CBC3EB95DD", item: { count: 1, id: "create:mechanical_harvester" } }
+		{ id: "60C6748C6684E17E", item: { count: 1, id: "create:millstone" } }
+		{ id: "563841C7F27F0E05", item: { count: 1, id: "create_pattern_schematics:empty_pattern_schematic" } }
+	]
+}

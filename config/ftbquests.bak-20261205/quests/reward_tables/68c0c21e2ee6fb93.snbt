@@ -1,0 +1,66 @@
+{
+	icon: {
+		id: "minecraft:potion"
+	}
+	id: "68C0C21E2EE6FB93"
+	loot_size: 1
+	order_index: 6
+	rewards: [
+		{ id: "17877DE931AC1029", item: { count: 1, id: "minecraft:potion" } }
+		{ id: "12C83B941BC88375", item: { count: 1, id: "minecraft:potion" } }
+		{ id: "015BF01D43C8286F", item: { count: 1, id: "minecraft:potion" } }
+		{ id: "177569D293914EE2", item: { count: 1, id: "minecraft:potion" } }
+		{ id: "286232AD42EB0B50", item: { count: 1, id: "minecraft:potion" } }
+		{ id: "0F2951A80A8A08BB", item: { count: 1, id: "minecraft:potion" } }
+		{ id: "4E5636D64DC46E25", item: { count: 1, id: "minecraft:potion" } }
+		{ id: "415BBF56A0C7D54C", item: { count: 1, id: "minecraft:potion" } }
+		{ id: "578094D3E54584CE", item: { count: 1, id: "minecraft:potion" } }
+		{ id: "52A267C8EA3A5D7A", item: { count: 1, id: "minecraft:potion" } }
+		{ id: "1B300F064A3C2B3E", item: { count: 1, id: "minecraft:potion" } }
+		{ id: "3AA65E3508B9445B", item: { count: 1, id: "minecraft:potion" } }
+		{ id: "3E5BD8189EE72466", item: { count: 1, id: "minecraft:potion" } }
+		{ id: "712C06649BF0D85B", item: { count: 1, id: "minecraft:potion" } }
+		{ id: "4740CE619E2C322E", item: { count: 1, id: "minecraft:potion" } }
+		{ id: "42BB6DA78AF22505", item: { count: 1, id: "minecraft:potion" } }
+		{ id: "02987DB6CCC55528", item: { count: 1, id: "minecraft:potion" } }
+		{ id: "6D5366B86FFCE5E1", item: { count: 1, id: "minecraft:potion" } }
+		{ id: "1DEE010351AC55F8", item: { count: 1, id: "minecraft:potion" } }
+		{ id: "1D2C8A12B269D6FA", item: { count: 1, id: "minecraft:potion" } }
+		{ id: "41632B36FAF0A848", item: { count: 1, id: "minecraft:potion" } }
+		{
+			command: "/effect give @p blindness 10 255"
+			id: "58368ECAE2340C55"
+			silent: true
+			type: "command"
+			weight: 5.0f
+		}
+		{
+			command: "/effect give @p minecraft:hunger 10 255"
+			id: "5B51AE1BC5F09748"
+			silent: true
+			type: "command"
+			weight: 3.0f
+		}
+		{
+			command: "/effect give @p nausea 10 255"
+			id: "65ED0E49090901BA"
+			silent: true
+			type: "command"
+			weight: 3.0f
+		}
+		{
+			command: "/effect give @p poison 10 255"
+			id: "66D93D80C24812C9"
+			silent: true
+			type: "command"
+			weight: 3.0f
+		}
+		{
+			command: "/effect give @p wither 10 255"
+			id: "373E76479497174C"
+			silent: true
+			type: "command"
+			weight: 3.0f
+		}
+	]
+}

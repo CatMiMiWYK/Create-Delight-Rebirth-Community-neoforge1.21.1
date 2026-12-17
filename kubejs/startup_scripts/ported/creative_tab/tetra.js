@@ -2,12 +2,12 @@
 // 由 CDR 创造标签移植
 try {
   StartupEvents.modifyCreativeTab('tetra:default', (e) => {
-    const add = (arr) =>
-      global.cdTabAdd(
-        e,
-        arr.filter((i) => global.itemStackExists(i))
-      );
-    add(['tetra:modular_double', 'tetra:modular_double', 'tetra:modular_double']);
+    const add = (arr) => global.cdTabAdd(e, arr.filter((i) => global.itemStackExists(i)));
+    add([
+      'tetra:modular_double',
+      'tetra:modular_double',
+      'tetra:modular_double',
+    ]);
     add([
       custom_scroll(
         [1, 1, 4, 5],
@@ -93,11 +93,7 @@ try {
   });
   //添加tetra部件
   StartupEvents.modifyCreativeTab('createdelightcore:tetra_modul', (e) => {
-    const add = (arr) =>
-      global.cdTabAdd(
-        e,
-        arr.filter((i) => global.itemStackExists(i))
-      );
+    const add = (arr) => global.cdTabAdd(e, arr.filter((i) => global.itemStackExists(i)));
     add(['createdelightcore:pale_steel_needle']);
   });
 } catch (err) {

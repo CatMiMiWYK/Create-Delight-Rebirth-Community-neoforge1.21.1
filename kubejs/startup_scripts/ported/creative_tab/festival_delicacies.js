@@ -2,11 +2,7 @@
 // 由 CDR 创造标签移植
 try {
   StartupEvents.modifyCreativeTab('festival_delicacies:festival_delicacies', (e) => {
-    const add = (arr) =>
-      global.cdTabAdd(
-        e,
-        arr.filter((i) => global.itemStackExists(i))
-      );
+    const add = (arr) => global.cdTabAdd(e, arr.filter((i) => global.itemStackExists(i)));
     add(['createdelightcore:adzuki_beans_seed', 'createdelightcore:artemisia_argyi_seed']);
     global.cdTabRemove(e, [
       'festival_delicacies:boiled_dumpling',

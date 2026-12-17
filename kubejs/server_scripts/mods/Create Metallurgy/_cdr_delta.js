@@ -18,12 +18,12 @@ ServerEvents.recipes((event) => {
     ],
     () => {
       e.recipes.create
-        .mixing(Fluid.of('createmetallurgy:molten_bronze', 40), [
-          Fluid.of('createmetallurgy:molten_tin', 10),
-          Fluid.of('createmetallurgy:molten_copper', 30),
-        ])
-        .processingTime(150)
-        .heatRequirement('heated')
+        .mixing(
+          Fluid.of('createmetallurgy:molten_bronze', 40),
+          [
+            Fluid.of('createmetallurgy:molten_tin', 10),
+            Fluid.of('createmetallurgy:molten_copper', 30),
+          ]).processingTime(150).heatRequirement('heated')
         .id('createdelightcore:mixing/alloying_bronze');
     }
   );
@@ -35,12 +35,12 @@ ServerEvents.recipes((event) => {
     ],
     () => {
       e.recipes.create
-        .mixing(Fluid.of('createmetallurgy:molten_electrum', 30), [
-          Fluid.of('createmetallurgy:molten_silver', 15),
-          Fluid.of('createmetallurgy:molten_gold', 15),
-        ])
-        .processingTime(100)
-        .heatRequirement('heated')
+        .mixing(
+          Fluid.of('createmetallurgy:molten_electrum', 30),
+          [
+            Fluid.of('createmetallurgy:molten_silver', 15),
+            Fluid.of('createmetallurgy:molten_gold', 15),
+          ]).processingTime(100).heatRequirement('heated')
         .id('createdelightcore:mixing/molten_electrum');
     }
   );
@@ -52,12 +52,12 @@ ServerEvents.recipes((event) => {
     ],
     () => {
       e.recipes.create
-        .mixing(Fluid.of('createmetallurgy:molten_brass', 30), [
-          Fluid.of('createmetallurgy:molten_copper', 15),
-          Fluid.of('createmetallurgy:molten_zinc', 15),
-        ])
-        .processingTime(150)
-        .heatRequirement('heated')
+        .mixing(
+          Fluid.of('createmetallurgy:molten_brass', 30),
+          [
+            Fluid.of('createmetallurgy:molten_copper', 15),
+            Fluid.of('createmetallurgy:molten_zinc', 15),
+          ]).processingTime(150).heatRequirement('heated')
         .id('createdelightcore:mixing/alloying_brass');
     }
   );
@@ -65,12 +65,9 @@ ServerEvents.recipes((event) => {
     ['createdelightcore:molten_andesite', 'minecraft:andesite', 'createmetallurgy:molten_iron'],
     () => {
       e.recipes.create
-        .mixing(Fluid.of('createdelightcore:molten_andesite', 270), [
-          'minecraft:andesite',
-          Fluid.of('createmetallurgy:molten_iron', 20),
-        ])
-        .processingTime(50)
-        .heatRequirement('heated')
+        .mixing(
+          Fluid.of('createdelightcore:molten_andesite', 270),
+          ['minecraft:andesite', Fluid.of('createmetallurgy:molten_iron', 20)]).processingTime(50).heatRequirement('heated')
         .id('createdelightcore:mixing/andesite_alloyed_from_iron');
     }
   );
@@ -78,12 +75,9 @@ ServerEvents.recipes((event) => {
     ['createdelightcore:molten_andesite', 'minecraft:andesite', 'createmetallurgy:molten_zinc'],
     () => {
       e.recipes.create
-        .mixing(Fluid.of('createdelightcore:molten_andesite', 270), [
-          'minecraft:andesite',
-          Fluid.of('createmetallurgy:molten_zinc', 20),
-        ])
-        .processingTime(50)
-        .heatRequirement('heated')
+        .mixing(
+          Fluid.of('createdelightcore:molten_andesite', 270),
+          ['minecraft:andesite', Fluid.of('createmetallurgy:molten_zinc', 20)]).processingTime(50).heatRequirement('heated')
         .id('createdelightcore:mixing/andesite_alloyed_from_zinc');
     }
   );

@@ -1,0 +1,12 @@
+industrial_platform:fluid_pool	inventory_particles:fluid_pool/fallback/standard_0	0	0	8	8
+industrial_platform:fluid_pool	inventory_particles:fluid_pool/fallback/standard_1	8	0	8	8
+industrial_platform:fluid_pool	inventory_particles:fluid_pool/fallback/standard_2	16	0	8	8
+industrial_platform:fluid_pool	inventory_particles:fluid_pool/fallback/standard_3	24	0	8	8
+industrial_platform:fluid_pool	inventory_particles:fluid_pool/fallback/standard_4	32	0	8	8
+industrial_platform:fluid_pool	inventory_particles:fluid_pool/fallback/standard_5	40	0	8	8
+industrial_platform:industrial_platform	inventory_particles:industrial_platform/fallback/standard_0	48	0	8	8
+industrial_platform:industrial_platform	inventory_particles:industrial_platform/fallback/standard_1	56	0	8	8
+industrial_platform:industrial_platform	inventory_particles:industrial_platform/fallback/standard_2	64	0	8	8
+industrial_platform:industrial_platform	inventory_particles:industrial_platform/fallback/standard_3	72	0	8	8
+industrial_platform:industrial_platform	inventory_particles:industrial_platform/fallback/standard_4	80	0	8	8
+industrial_platform:industrial_platform	inventory_particles:industrial_platform/fallback/standard_5	88	0	8	8

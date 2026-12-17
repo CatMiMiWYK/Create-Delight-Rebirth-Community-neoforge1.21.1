@@ -1,0 +1,100 @@
+WRN: Pool 'chef_rews' has been loaded, but is not attached to any existing data! This is probably a configuration error.
+* If you intended to add this data to an existing Pool, please use an existing Pool name instead of 'chef_rews'.
+* Did you mean to use the pool name 'blacksmith_rews' instead of 'chef_rews'?
+* Otherwise, please add 'chef_rews' to a Decree.
+* NOTE: This data will not show up in game until one of the above fixes is made.
+WRN: Pool '_metal_objs' has been loaded, but is not attached to any existing data! This is probably a configuration error.
+* If you intended to add this data to an existing Pool, please use an existing Pool name instead of '_metal_objs'.
+* Did you mean to use the pool name 'blacksmith_objs' instead of '_metal_objs'?
+* Otherwise, please add '_metal_objs' to a Decree.
+* NOTE: This data will not show up in game until one of the above fixes is made.
+WRN: Pool 'carpenter_objs' has been loaded, but is not attached to any existing data! This is probably a configuration error.
+* If you intended to add this data to an existing Pool, please use an existing Pool name instead of 'carpenter_objs'.
+* Did you mean to use the pool name 'cashier_objs' instead of 'carpenter_objs'?
+* Otherwise, please add 'carpenter_objs' to a Decree.
+* NOTE: This data will not show up in game until one of the above fixes is made.
+WRN: Pool 'carpenter_rews' has been loaded, but is not attached to any existing data! This is probably a configuration error.
+* If you intended to add this data to an existing Pool, please use an existing Pool name instead of 'carpenter_rews'.
+* Did you mean to use the pool name 'blacksmith_rews' instead of 'carpenter_rews'?
+* Otherwise, please add 'carpenter_rews' to a Decree.
+* NOTE: This data will not show up in game until one of the above fixes is made.
+WRN: Pool 'chef_objs' has been loaded, but is not attached to any existing data! This is probably a configuration error.
+* If you intended to add this data to an existing Pool, please use an existing Pool name instead of 'chef_objs'.
+* Did you mean to use the pool name 'cashier_objs' instead of 'chef_objs'?
+* Otherwise, please add 'chef_objs' to a Decree.
+* NOTE: This data will not show up in game until one of the above fixes is made.
+WRN: Pool 'farmer_objs' has been loaded, but is not attached to any existing data! This is probably a configuration error.
+* If you intended to add this data to an existing Pool, please use an existing Pool name instead of 'farmer_objs'.
+* Did you mean to use the pool name 'cashier_objs' instead of 'farmer_objs'?
+* Otherwise, please add 'farmer_objs' to a Decree.
+* NOTE: This data will not show up in game until one of the above fixes is made.
+WRN: Pool 'farmer_rews' has been loaded, but is not attached to any existing data! This is probably a configuration error.
+* If you intended to add this data to an existing Pool, please use an existing Pool name instead of 'farmer_rews'.
+* Did you mean to use the pool name 'blacksmith_rews' instead of 'farmer_rews'?
+* Otherwise, please add 'farmer_rews' to a Decree.
+* NOTE: This data will not show up in game until one of the above fixes is made.
+WRN: Pool 'toolsmith_objs' has been loaded, but is not attached to any existing data! This is probably a configuration error.
+* If you intended to add this data to an existing Pool, please use an existing Pool name instead of 'toolsmith_objs'.
+* Did you mean to use the pool name 'blacksmith_objs' instead of 'toolsmith_objs'?
+* Otherwise, please add 'toolsmith_objs' to a Decree.
+* NOTE: This data will not show up in game until one of the above fixes is made.
+WRN: Pool 'toolsmith_rews' has been loaded, but is not attached to any existing data! This is probably a configuration error.
+* If you intended to add this data to an existing Pool, please use an existing Pool name instead of 'toolsmith_rews'.
+* Did you mean to use the pool name 'blacksmith_rews' instead of 'toolsmith_rews'?
+* Otherwise, please add 'toolsmith_rews' to a Decree.
+* NOTE: This data will not show up in game until one of the above fixes is made.
+WRN: Pool '_all_rews' has been loaded, but is not attached to any existing data! This is probably a configuration error.
+* If you intended to add this data to an existing Pool, please use an existing Pool name instead of '_all_rews'.
+* Did you mean to use the pool name 'blacksmith_rews' instead of '_all_rews'?
+* Otherwise, please add '_all_rews' to a Decree.
+* NOTE: This data will not show up in game until one of the above fixes is made.
+WRN: Pool 'cleric_rews' has been loaded, but is not attached to any existing data! This is probably a configuration error.
+* If you intended to add this data to an existing Pool, please use an existing Pool name instead of 'cleric_rews'.
+* Did you mean to use the pool name 'blacksmith_rews' instead of 'cleric_rews'?
+* Otherwise, please add 'cleric_rews' to a Decree.
+* NOTE: This data will not show up in game until one of the above fixes is made.
+WRN: Pool 'librarian_rews' has been loaded, but is not attached to any existing data! This is probably a configuration error.
+* If you intended to add this data to an existing Pool, please use an existing Pool name instead of 'librarian_rews'.
+* Did you mean to use the pool name 'blacksmith_rews' instead of 'librarian_rews'?
+* Otherwise, please add 'librarian_rews' to a Decree.
+* NOTE: This data will not show up in game until one of the above fixes is made.
+WRN: Pool 'inventor_objs' has been loaded, but is not attached to any existing data! This is probably a configuration error.
+* If you intended to add this data to an existing Pool, please use an existing Pool name instead of 'inventor_objs'.
+* Did you mean to use the pool name 'hunter_objs' instead of 'inventor_objs'?
+* Otherwise, please add 'inventor_objs' to a Decree.
+* NOTE: This data will not show up in game until one of the above fixes is made.
+WRN: Pool 'inventor_rews' has been loaded, but is not attached to any existing data! This is probably a configuration error.
+* If you intended to add this data to an existing Pool, please use an existing Pool name instead of 'inventor_rews'.
+* Did you mean to use the pool name 'cashier_money_rews' instead of 'inventor_rews'?
+* Otherwise, please add 'inventor_rews' to a Decree.
+* NOTE: This data will not show up in game until one of the above fixes is made.
+WRN: Pool '_all_objs' has been loaded, but is not attached to any existing data! This is probably a configuration error.
+* If you intended to add this data to an existing Pool, please use an existing Pool name instead of '_all_objs'.
+* Did you mean to use the pool name 'blacksmith_objs' instead of '_all_objs'?
+* Otherwise, please add '_all_objs' to a Decree.
+* NOTE: This data will not show up in game until one of the above fixes is made.
+WRN: Pool 'cleric_objs' has been loaded, but is not attached to any existing data! This is probably a configuration error.
+* If you intended to add this data to an existing Pool, please use an existing Pool name instead of 'cleric_objs'.
+* Did you mean to use the pool name 'cashier_objs' instead of 'cleric_objs'?
+* Otherwise, please add 'cleric_objs' to a Decree.
+* NOTE: This data will not show up in game until one of the above fixes is made.
+WRN: Pool 'fletcher_rews' has been loaded, but is not attached to any existing data! This is probably a configuration error.
+* If you intended to add this data to an existing Pool, please use an existing Pool name instead of 'fletcher_rews'.
+* Did you mean to use the pool name 'blacksmith_rews' instead of 'fletcher_rews'?
+* Otherwise, please add 'fletcher_rews' to a Decree.
+* NOTE: This data will not show up in game until one of the above fixes is made.
+WRN: Decree 'blacksmith' top value rewards cannot be matched with equivalent objectives. This will result in uneven bounties. Consider adding more high value objectives or lowering the value of your rewards.
+* Top Rewards: _money_rews.cashier_netherite_coin (810000.0), _money_rews.cashier_emerald_coin_legendary_2 (540000.0) total up to: 1350000.0
+* Top Objs: blacksmith_objs.blacksmith_ancient_debris (720000.0) total up to: 720000.0
+WRN: Decree 'cashier' top value rewards cannot be matched with equivalent objectives. This will result in uneven bounties. Consider adding more high value objectives or lowering the value of your rewards.
+* Top Rewards: cashier_money_rews.cashier_netherite_coin (243000.0), cashier_money_rews.cashier_emerald_coin_legendary_2 (162000.0) total up to: 405000.0
+* Top Objs: cashier_objs.cashier_obj_dragon_leg_with_sauce_block (80000.0) total up to: 80000.0
+WRN: Decree 'guardian' top value rewards cannot be matched with equivalent objectives. This will result in uneven bounties. Consider adding more high value objectives or lowering the value of your rewards.
+* Top Rewards: _money_rews.cashier_netherite_coin (810000.0), _money_rews.cashier_emerald_coin_legendary_2 (540000.0) total up to: 1350000.0
+* Top Objs: guardian_objs.guardian_obj_evoker_legendary (36000.0) total up to: 36000.0
+WRN: Decree 'hunter' top value rewards cannot be matched with equivalent objectives. This will result in uneven bounties. Consider adding more high value objectives or lowering the value of your rewards.
+* Top Rewards: _money_rews.cashier_netherite_coin (810000.0), _money_rews.cashier_emerald_coin_legendary_2 (540000.0) total up to: 1350000.0
+* Top Objs: hunter_objs.hunter_obj_fire_dragon_legendary (1000000.0) total up to: 1000000.0
+WRN: Decree 'scientist' top value rewards cannot be matched with equivalent objectives. This will result in uneven bounties. Consider adding more high value objectives or lowering the value of your rewards.
+* Top Rewards: _money_rews.cashier_netherite_coin (810000.0), _money_rews.cashier_emerald_coin_legendary_2 (540000.0) total up to: 1350000.0
+* Top Objs: scientist_objs.scientist_obj_steam_engine (512000.0) total up to: 512000.0

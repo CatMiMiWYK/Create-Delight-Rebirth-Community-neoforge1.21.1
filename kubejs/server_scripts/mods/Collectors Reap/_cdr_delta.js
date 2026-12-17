@@ -25,13 +25,10 @@ ServerEvents.tags('item', (e) => {
   add('c:crab_leg', ['collectorsreap:chieftain_leg']);
   add('c:shrimps', ['collectorsreap:tiger_prawn', 'collectorsreap:cooked_tiger_prawn']);
   add('c:crab_meat', ['collectorsreap:chieftain_claw', 'collectorsreap:chieftain_leg']);
+
 });
 
 // 12-12 修正：以下标签原本写在错误的 tags 事件里（item/block/fluid 混用），按真实类型归位
 ServerEvents.tags('block', (e) => {
-  try {
-    e.add('minecraft:mineable/shovel', ['collectorsreap:lucuma_ice_cream_block']);
-  } catch (err) {
-    console.warn('[CDR标签跳过] ' + err);
-  }
+  try { e.add('minecraft:mineable/shovel', ['collectorsreap:lucuma_ice_cream_block']); } catch (err) { console.warn('[CDR标签跳过] ' + err); }
 });

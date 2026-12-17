@@ -3,7 +3,11 @@ filename = "watut-neoforge-1.21.0-1.2.7.jar"
 side = "both"
 
 [download]
-url = "https://github.com/CatMiMiWYK/CDPR-External-Mods/releases/download/v1.21.1-aeronautics-mods/what-are-they-up-to.pw__5653ea61.jar"
-hash-format = "sha256"
-hash = "5653ea61756b0a8cd8736635be148eda63b19ae9108f03005bde78fd89a5f344"
-mode = "url"
+hash-format = "sha1"
+hash = "07cfb8fb1269f1eae1056492912e3544be979f62"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6418577
+project-id = 945479

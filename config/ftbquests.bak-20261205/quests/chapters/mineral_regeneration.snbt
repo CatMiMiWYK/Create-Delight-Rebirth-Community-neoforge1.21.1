@@ -1,0 +1,270 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mineral_regeneration"
+	group: "14CFC96B5B37F10B"
+	id: "37C42029C3527BCD"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "532B2FC7E0826D5E"
+			tasks: [{
+				id: "674772936F202FE0"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "13761553F15A2C1A"
+			rewards: [{
+				id: "2C4B6AFD7A8E6B04"
+				item: {
+					count: 1
+					id: "minecraft:apple"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "06BEEC5B7EA482E4"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7DC98E34AECFBB5C"
+			tasks: [{
+				id: "76E5AF8D288B99E7"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "00AF35D832509CB8"
+			tasks: [{
+				id: "0DEAA77D3812342B"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6E314AD4717C615D"
+			tasks: [
+				{
+					id: "0AC4442ECF3E4700"
+					item: { }
+					type: "item"
+				}
+				{
+					id: "49454C3E727E3D0E"
+					item: { }
+					type: "item"
+				}
+				{
+					id: "56DB3F22AAE550C9"
+					item: { }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6EE1A5AAA6A2A70D"
+			tasks: [{
+				id: "3C982A603192F38B"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "25402AC89D8A228D"
+			tasks: [{
+				id: "649498EBF3665514"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2FBE1D79E2ABE354"
+			tasks: [{
+				id: "55FB3F60B6382D92"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "14A7E300A6E8713A"
+			tasks: [{
+				id: "4BD0DF8766CDC565"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6AAABC407C109018"
+			tasks: [{
+				id: "2BD7B423285DC203"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "5F319B2C7BDEB8D0"
+			tasks: [{
+				id: "1F274E0B7622AA60"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3AEB8D651511A188"
+			tasks: [{
+				id: "6BA3EE6BAA5328C8"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "64F7A7BA1855669D"
+			tasks: [{
+				id: "36DF698BB1A69D21"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "06FA036AE91410FC"
+			tasks: [{
+				id: "33E48E24D80153A7"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "33E7550C9965BF70"
+			tasks: [{
+				id: "5282713A3EA2C8A1"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4E04056BA6BC96BD"
+			tasks: [{
+				id: "6F266DB394A6DAA2"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "17BE6A19EF732F33"
+			tasks: [{
+				id: "65F1E61DC5875D7A"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "5AF371516B6F9605"
+			tasks: [{
+				id: "3EF87E2098BB0BB1"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "390B290FDE3760CB"
+			tasks: [{
+				id: "7941D85240ED3724"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "678722D7C6137C3A"
+			tasks: [{
+				id: "5FAB7A5A3EA5BDF4"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "22AE46F2DB5C872F"
+			tasks: [{
+				id: "769B9EE81969BE88"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7E99FE558038EE94"
+			tasks: [{
+				id: "19F27E64C148DC72"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "7397600556B17895"
+			tasks: [{
+				id: "11310A533C6A6D10"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "044C475554C01F99"
+			tasks: [{
+				id: "427D3AF8BBA078FD"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

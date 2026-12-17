@@ -1,5 +1,6 @@
 {
-    "tip": {
-        "translate": "createdelight.tip.enigmatic_engine_obtain"
-    }
+  "type": "tipsmod:simple",
+  "text": {
+    "translate": "createdelight.tip.enigmatic_engine_obtain"
+  }
 }

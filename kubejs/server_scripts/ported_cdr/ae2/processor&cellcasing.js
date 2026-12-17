@@ -111,7 +111,7 @@ ServerEvents.recipes((event) => {
     });
   };
 
-  event.remove({ id: 'create:mixing/compat/ae2/fluix_crystal' });
+  // F03/F11: create:mixing/compat/ae2/fluix_crystal 的移除已由 mods/ae2/recipes/crystal.js 执行，这里不再重复移除
 
   event.remove({ id: 'extendedae:cobblestone_cell' });
   event.remove({ id: 'extendedae:water_cell' });
@@ -192,10 +192,7 @@ ServerEvents.recipes((event) => {
 
   // 膏合成
   create
-    .mixing('createdelightcore:redstone_paste', [
-      '32x #c:dusts/redstone',
-      Ingredient.of('#c:plates/iron'),
-    ])
+    .mixing('createdelightcore:redstone_paste', ['32x #c:dusts/redstone', Ingredient.of('#c:plates/iron')])
     .heated();
   create
     .mixing('createdelightcore:glowstone_paste', [
@@ -204,10 +201,7 @@ ServerEvents.recipes((event) => {
     ])
     .heated();
   create
-    .mixing('createdelightcore:sky_stone_paste', [
-      '32x ae2:sky_dust',
-      Ingredient.of('#c:plates/iron'),
-    ])
+    .mixing('createdelightcore:sky_stone_paste', ['32x ae2:sky_dust', Ingredient.of('#c:plates/iron')])
     .heated();
 
   // 通用压印模板的配方
@@ -274,9 +268,8 @@ ServerEvents.recipes((event) => {
 
     kubejs.shapeless(items[3], [items[2], 'ae2:printed_silicon']);
 
-    cd_deploy(items[3], [items[2], 'ae2:printed_silicon']).id(
-      `createdelightcore:deploying/${items[3].split(':')[1]}`
-    );
+    cd_deploy(items[3], [items[2], 'ae2:printed_silicon'])
+      .id(`createdelightcore:deploying/${items[3].split(':')[1]}`);
     vintageimprovements.vacuumizing(items[2], [items[1], dust]);
 
     vintageimprovements
@@ -489,7 +482,10 @@ ServerEvents.recipes((event) => {
   // 陨石再生
   create.milling('4x ae2:sky_dust', 'ae2:sky_stone_block').id('createdelightcore:sky_dust_1');
   create
-    .crushing(['4x ae2:sky_dust', CreateItem.of('2x ae2:sky_dust', 0.1)], 'ae2:sky_stone_block')
+    .crushing(
+      ['4x ae2:sky_dust', CreateItem.of('2x ae2:sky_dust', 0.1)],
+      'ae2:sky_stone_block'
+    )
     .id('createdelightcore:sky_dust_2');
   create
     .mixing('createdelightcore:enriched_sky_stone_block', [
@@ -508,8 +504,7 @@ ServerEvents.recipes((event) => {
     )
     .id('createdelightcore:sky_dust_3');
 
-  // 移除陨石粉配方
-  event.remove({ id: 'create:milling/compat/ae2/sky_stone_block' });
+  // F03/F11: create:milling/compat/ae2/sky_stone_block 的移除已由 mods/ae2/recipes/crystal.js 执行，这里不再重复移除
 
   // 红石再生
   create
@@ -534,7 +529,10 @@ ServerEvents.recipes((event) => {
   vintageimprovements.turning(Item.of('ae2:cable_anchor', 64), Ingredient.of('#c:ingots/iron'));
 
   // 添加福鲁伊克斯升级配方
-  cd_deploy('2x ae2:fluix_upgrade_smithing_template', ['minecraft:paper', 'ae2:fluix_crystal']);
+  cd_deploy('2x ae2:fluix_upgrade_smithing_template', [
+    'minecraft:paper',
+    'ae2:fluix_crystal',
+  ]);
 
   // 陨铜锭
   create
@@ -578,10 +576,7 @@ ServerEvents.recipes((event) => {
     .curving('4x createdelightcore:fluid_cell_housing_blank', Ingredient.of('#c:ingots/copper'))
     .id('createdelightcore:fluid_cell_housing_blank_curving');
   vintageimprovements
-    .curving(
-      '4x createdelightcore:mega_item_cell_housing_blank',
-      Ingredient.of('#c:ingots/sky_steel')
-    )
+    .curving('4x createdelightcore:mega_item_cell_housing_blank', Ingredient.of('#c:ingots/sky_steel'))
     .id('createdelightcore:mega_item_cell_housing_blank_curving');
   vintageimprovements
     .curving(
@@ -800,19 +795,11 @@ ServerEvents.recipes((event) => {
   ]);
   vintageimprovements.vacuumizing(
     'createdelightcore:initial_processing_of_mega_item_cell_housing',
-    [
-      'createdelightcore:mega_item_cell_housing_blank',
-      Ingredient.of('#c:dusts/redstone'),
-      'ae2:sky_dust',
-    ]
+    ['createdelightcore:mega_item_cell_housing_blank', Ingredient.of('#c:dusts/redstone'), 'ae2:sky_dust']
   );
   vintageimprovements.vacuumizing(
     'createdelightcore:initial_processing_of_mega_fluid_cell_housing',
-    [
-      'createdelightcore:mega_fluid_cell_housing_blank',
-      Ingredient.of('#c:dusts/redstone'),
-      'ae2:sky_dust',
-    ]
+    ['createdelightcore:mega_fluid_cell_housing_blank', Ingredient.of('#c:dusts/redstone'), 'ae2:sky_dust']
   );
 
   vintageimprovements.vacuumizing('createdelightcore:initial_processing_of_omni_cell_housing', [
@@ -951,21 +938,25 @@ ServerEvents.recipes((event) => {
   ]);
 
   cd_deploy('createdelightcore:unformed_item_cell_housing', [
-    'createdelightcore:initial_processing_of_item_cell_housing',
-    'createdelightcore:quartz_glass_parts',
-  ]).id('createdelightcore:unformed_item_cell_housing_deploying');
+      'createdelightcore:initial_processing_of_item_cell_housing',
+      'createdelightcore:quartz_glass_parts',
+    ])
+    .id('createdelightcore:unformed_item_cell_housing_deploying');
   cd_deploy('createdelightcore:unformed_fluid_cell_housing', [
-    'createdelightcore:initial_processing_of_fluid_cell_housing',
-    'createdelightcore:quartz_glass_parts',
-  ]).id('createdelightcore:unformed_fluid_cell_housing_deploying');
+      'createdelightcore:initial_processing_of_fluid_cell_housing',
+      'createdelightcore:quartz_glass_parts',
+    ])
+    .id('createdelightcore:unformed_fluid_cell_housing_deploying');
   cd_deploy('createdelightcore:unformed_mega_item_cell_housing', [
-    'createdelightcore:initial_processing_of_mega_item_cell_housing',
-    'createdelightcore:quartz_vibrant_glass_parts',
-  ]).id('createdelightcore:unformed_mega_item_cell_housing_deploying');
+      'createdelightcore:initial_processing_of_mega_item_cell_housing',
+      'createdelightcore:quartz_vibrant_glass_parts',
+    ])
+    .id('createdelightcore:unformed_mega_item_cell_housing_deploying');
   cd_deploy('createdelightcore:unformed_mega_fluid_cell_housing', [
-    'createdelightcore:initial_processing_of_mega_fluid_cell_housing',
-    'createdelightcore:quartz_vibrant_glass_parts',
-  ]).id('createdelightcore:unformed_mega_fluid_cell_housing_deploying');
+      'createdelightcore:initial_processing_of_mega_fluid_cell_housing',
+      'createdelightcore:quartz_vibrant_glass_parts',
+    ])
+    .id('createdelightcore:unformed_mega_fluid_cell_housing_deploying');
 
   create
     .sequenced_assembly(

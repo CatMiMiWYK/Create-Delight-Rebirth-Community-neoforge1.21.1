@@ -1,0 +1,34 @@
+{
+	id: "2CC3EC4FCDFB4E3E"
+	loot_size: 1
+	order_index: 27
+	rewards: [
+		{
+			count: 2
+			id: "67EBB088BF643483"
+			item: {
+				count: 1
+				id: "vinery:red_grape_seeds"
+			}
+			random_bonus: 2
+		}
+		{
+			count: 2
+			id: "68860D6E92C528CA"
+			item: {
+				count: 1
+				id: "vinery:taiga_grape_seeds_red"
+			}
+			random_bonus: 2
+		}
+		{
+			count: 2
+			id: "599B704938E07B17"
+			item: {
+				count: 1
+				id: "vinery:white_grape_seeds"
+			}
+			random_bonus: 2
+		}
+	]
+}

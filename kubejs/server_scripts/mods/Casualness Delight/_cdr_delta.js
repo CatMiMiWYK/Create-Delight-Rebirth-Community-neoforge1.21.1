@@ -58,9 +58,7 @@ ServerEvents.recipes((event) => {
   );
   run(['mynethersdelight:hoglin_loin', 'mynethersdelight:fried_hoglin_chop'], () => {
     e.recipes.farmersdelight
-      .cooking(
-        'meals',
-        [
+      .cooking('meals', [
           'mynethersdelight:hoglin_loin',
           '#c:doughs',
           '#c:drinks/milk',
@@ -179,9 +177,7 @@ ServerEvents.recipes((event) => {
     ],
     () => {
       e.recipes.farmersdelight
-        .cooking(
-          'meals',
-          [
+        .cooking('meals', [
             'casualnessdelight:raw_cabbage_bobo_chicken',
             'casualnessdelight:raw_cabbage_bobo_chicken',
             'casualnessdelight:raw_potato_bobo_chicken',

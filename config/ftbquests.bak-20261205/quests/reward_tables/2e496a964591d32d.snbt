@@ -1,0 +1,39 @@
+{
+	id: "2E496A964591D32D"
+	loot_size: 1
+	order_index: 9
+	rewards: [
+		{
+			count: 3
+			id: "2F0A7B7C2B0208A5"
+			item: {
+				count: 1
+				id: "vinery:red_grape_seeds"
+			}
+		}
+		{
+			count: 3
+			id: "5CF72503029AA0B5"
+			item: {
+				count: 1
+				id: "vinery:savanna_grape_seeds_red"
+			}
+		}
+		{
+			count: 3
+			id: "59F04EA6B1B104C0"
+			item: {
+				count: 1
+				id: "vinery:taiga_grape_seeds_red"
+			}
+		}
+		{
+			count: 3
+			id: "1EBC478582513F5D"
+			item: {
+				count: 1
+				id: "vinery:jungle_grape_seeds_red"
+			}
+		}
+	]
+}

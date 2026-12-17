@@ -1,5 +1,6 @@
 {
-    "tip": {
-        "translate": "createdelight.tip.vacuum_chamber_filter_reset"
-    }
+  "type": "tipsmod:simple",
+  "text": {
+    "translate": "createdelight.tip.vacuum_chamber_filter_reset"
+  }
 }

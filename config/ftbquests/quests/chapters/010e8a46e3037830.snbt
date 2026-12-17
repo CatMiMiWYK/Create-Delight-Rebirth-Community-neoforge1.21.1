@@ -1,0 +1,159 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "010e8a46e3037830"
+	group: ""
+	icon: {
+		components: {
+			"minecraft:profile": {
+				id: [I;
+					-777152180
+					-988590107
+					-1792786695
+					-1498144868
+				]
+				name: "White_LXB"
+				properties: [{
+					name: "textures"
+					signature: "wuSK3BNtST/uC/mUCzWIO7ZnQCpIlpWNUj8ICEC6E0//NXBs6n1VfpAm4e+9iWYHHuGdvgcRow/WZHCQE1FtCUg+NDaXzPj511CFSq+Smb/QASV3mhf79MWSHk0e27WAEUNFqcV1bj4WUwQZCNm29LLBumV3gWzRP12F9ybIu4ONZZU4/Oa1RWzVFS+Eu9SXe4iawOwmwvfeGbF+6rAurmE+n0AhhgGCZImTR6Odi3DPFE3V2ay9hbeqSy0U91TpLk7fP82/6WL8/YIMSeiuEp4FhL0+LVkO4SWkqgwQ6H1RyJ3U0X++7IWkBHR7dUHE+UhFxp9iGuvoVzA8JQgEW3YU6y2r80B6sPFZ8xRZHv7wGjoSB4ErGELdjYBeyYbI/XJ0CmGJm+X99qarIBleOQQBrR5/zmDTQFFmolB/Bi0tjCSUEmgO09/K/CYwUV3pEzwkZGlme1sOFr0nFXD55DmLlnr2D5ICGFCYOO8vyN0+J6/tWUOJo6m1WJoLGWNO6Af8yEd1UpeIF2j54CMw2/zSU/FtiZ3qpazZQovCHvMEEmJW1yfKhGrrZP60S/ptjKzOQI/m4MR8kqvuPBTiuvjR5i9dY9ktd6Pb2+xR6dmaqcE4ACdv7xXWKLwMd0SVLlMe1zKjfADvkfCofcgR6Wrykr+zExavmnShTQ12PzQ="
+					value: "ewogICJ0aW1lc3RhbXAiIDogMTc5NzUxOTg2OTA3MCwKICAicHJvZmlsZUlkIiA6ICJkMWFkOTk0Y2M1MTM0ZmU1OTUyNDNlZjlhNmI0MWY5YyIsCiAgInByb2ZpbGVOYW1lIiA6ICJXaGl0ZV9MWEIiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmM3NzY1YmZlMjZjOWYwMWUwZmFhZDFlMjIyZTc5NzM4NjA5ZWJkMjUyYmU1OTg4MThmYjllN2I1ZGMzNWY3NSIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9LAogICAgIkNBUEUiIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzI4ZGU0YTgxNjg4YWQxOGI0OWU3MzVhMjczZTA4NmMxOGYxZTM5NjY5NTYxMjNjY2I1NzQwMzRjMDZmNWQzMzYiCiAgICB9CiAgfQp9"
+				}]
+			}
+		}
+		id: "minecraft:player_head"
+	}
+	id: "010E8A46E3037830"
+	images: [ ]
+	order_index: 2
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				components: {
+					"minecraft:profile": {
+						id: [I;
+							-777152180
+							-988590107
+							-1792786695
+							-1498144868
+						]
+						name: "White_LXB"
+						properties: [{
+							name: "textures"
+							signature: "wuSK3BNtST/uC/mUCzWIO7ZnQCpIlpWNUj8ICEC6E0//NXBs6n1VfpAm4e+9iWYHHuGdvgcRow/WZHCQE1FtCUg+NDaXzPj511CFSq+Smb/QASV3mhf79MWSHk0e27WAEUNFqcV1bj4WUwQZCNm29LLBumV3gWzRP12F9ybIu4ONZZU4/Oa1RWzVFS+Eu9SXe4iawOwmwvfeGbF+6rAurmE+n0AhhgGCZImTR6Odi3DPFE3V2ay9hbeqSy0U91TpLk7fP82/6WL8/YIMSeiuEp4FhL0+LVkO4SWkqgwQ6H1RyJ3U0X++7IWkBHR7dUHE+UhFxp9iGuvoVzA8JQgEW3YU6y2r80B6sPFZ8xRZHv7wGjoSB4ErGELdjYBeyYbI/XJ0CmGJm+X99qarIBleOQQBrR5/zmDTQFFmolB/Bi0tjCSUEmgO09/K/CYwUV3pEzwkZGlme1sOFr0nFXD55DmLlnr2D5ICGFCYOO8vyN0+J6/tWUOJo6m1WJoLGWNO6Af8yEd1UpeIF2j54CMw2/zSU/FtiZ3qpazZQovCHvMEEmJW1yfKhGrrZP60S/ptjKzOQI/m4MR8kqvuPBTiuvjR5i9dY9ktd6Pb2+xR6dmaqcE4ACdv7xXWKLwMd0SVLlMe1zKjfADvkfCofcgR6Wrykr+zExavmnShTQ12PzQ="
+							value: "ewogICJ0aW1lc3RhbXAiIDogMTc5NzUxOTg2OTA3MCwKICAicHJvZmlsZUlkIiA6ICJkMWFkOTk0Y2M1MTM0ZmU1OTUyNDNlZjlhNmI0MWY5YyIsCiAgInByb2ZpbGVOYW1lIiA6ICJXaGl0ZV9MWEIiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmM3NzY1YmZlMjZjOWYwMWUwZmFhZDFlMjIyZTc5NzM4NjA5ZWJkMjUyYmU1OTg4MThmYjllN2I1ZGMzNWY3NSIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9LAogICAgIkNBUEUiIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzI4ZGU0YTgxNjg4YWQxOGI0OWU3MzVhMjczZTA4NmMxOGYxZTM5NjY5NTYxMjNjY2I1NzQwMzRjMDZmNWQzMzYiCiAgICB9CiAgfQp9"
+						}]
+					}
+				}
+				id: "minecraft:player_head"
+			}
+			id: "558A12C17035D95C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "6D6BE028B1B1FAFF"
+					item: {
+						components: {
+							"minecraft:profile": {
+								id: [I;
+									-777152180
+									-988590107
+									-1792786695
+									-1498144868
+								]
+								name: "White_LXB"
+								properties: [{
+									name: "textures"
+									signature: "wuSK3BNtST/uC/mUCzWIO7ZnQCpIlpWNUj8ICEC6E0//NXBs6n1VfpAm4e+9iWYHHuGdvgcRow/WZHCQE1FtCUg+NDaXzPj511CFSq+Smb/QASV3mhf79MWSHk0e27WAEUNFqcV1bj4WUwQZCNm29LLBumV3gWzRP12F9ybIu4ONZZU4/Oa1RWzVFS+Eu9SXe4iawOwmwvfeGbF+6rAurmE+n0AhhgGCZImTR6Odi3DPFE3V2ay9hbeqSy0U91TpLk7fP82/6WL8/YIMSeiuEp4FhL0+LVkO4SWkqgwQ6H1RyJ3U0X++7IWkBHR7dUHE+UhFxp9iGuvoVzA8JQgEW3YU6y2r80B6sPFZ8xRZHv7wGjoSB4ErGELdjYBeyYbI/XJ0CmGJm+X99qarIBleOQQBrR5/zmDTQFFmolB/Bi0tjCSUEmgO09/K/CYwUV3pEzwkZGlme1sOFr0nFXD55DmLlnr2D5ICGFCYOO8vyN0+J6/tWUOJo6m1WJoLGWNO6Af8yEd1UpeIF2j54CMw2/zSU/FtiZ3qpazZQovCHvMEEmJW1yfKhGrrZP60S/ptjKzOQI/m4MR8kqvuPBTiuvjR5i9dY9ktd6Pb2+xR6dmaqcE4ACdv7xXWKLwMd0SVLlMe1zKjfADvkfCofcgR6Wrykr+zExavmnShTQ12PzQ="
+									value: "ewogICJ0aW1lc3RhbXAiIDogMTc5NzUxOTg2OTA3MCwKICAicHJvZmlsZUlkIiA6ICJkMWFkOTk0Y2M1MTM0ZmU1OTUyNDNlZjlhNmI0MWY5YyIsCiAgInByb2ZpbGVOYW1lIiA6ICJXaGl0ZV9MWEIiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmM3NzY1YmZlMjZjOWYwMWUwZmFhZDFlMjIyZTc5NzM4NjA5ZWJkMjUyYmU1OTg4MThmYjllN2I1ZGMzNWY3NSIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9LAogICAgIkNBUEUiIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzI4ZGU0YTgxNjg4YWQxOGI0OWU3MzVhMjczZTA4NmMxOGYxZTM5NjY5NTYxMjNjY2I1NzQwMzRjMDZmNWQzMzYiCiAgICB9CiAgfQp9"
+								}]
+							}
+						}
+						count: 1
+						id: "minecraft:player_head"
+					}
+					type: "item"
+				}
+				{
+					id: "5C41FDD444CDB661"
+					item: {
+						count: 1
+						id: "tetrawhetstone:whetstone"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4CED8583E0C40B44"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				components: {
+					"minecraft:profile": {
+						id: [I;
+							661936710
+							133318758
+							-2091960311
+							39043869
+						]
+						name: "LLH"
+						properties: [{
+							name: "textures"
+							signature: "jAhunUxLQgjsdr7pbQt8KGR/YBBv5K+qfLY7aVWbMileMjBxYUOvhxLc7vo8lcMpBB9spucmELcg3ZZAV/LFLv/SCPQCM3N4rNTfkghJvbLtqjUX9mM/fCgs67c4k7vlS2d3PxeXyL/Flufpi/pL2E4KrpaELO362RCte68cAqpzLD90LIaz52HNJQPHPbe3hsucLntHqQpBKLHFkct9Wjj95/yAUb7ZSuXrRQGA1PKFs4iXm0r9NaPQEtT2XP/hQLMJqPYeGCEzfEl9EVfv2FyJYHIZ4Tj+vcPoaxx7KR8meoLOQyTrtH4dTjC55Wkrj8hW5t4OFFFbc+CSLPHwY28pd2S7j54w5OIAjWArWHue7FS1lKO2Ukx6EGbZJLnku/S44M9OepRCDVM8F76A8GbVvs1vVOnQput5RiwrXmcjL7r1yctxaFok7TXgneY0B+6FkCjDC/dFIfg6Kd6KliZ1/BH7EBnrAa1KopqEfuZTuqoxqn1+i35YoCv7qdO7tUdZifJaxwFZ0inQIs6coi0h5krbCBpxi1wmAuJ7m4HVN5fVgQDFVRkj7p3iJuJxb/u148AUsjjPgJtE9skcpfN8JMHcvlcGqsHqf+wxTJgqNMNKIcqBC7fstrD22UjokkMe8Rece09NR/MDaoHhIG2Qbav1DQRsZCELHlRWNis="
+							value: "ewogICJ0aW1lc3RhbXAiIDogMTc5NzUxOTk1MDQxNiwKICAicHJvZmlsZUlkIiA6ICIyNzc0NWE0NjA3ZjI0ODY2ODM0ZjM4MDkwMjUzYzMxZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJMTEgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTBlNzVjZDQyOWJhNjMzMWNkMjEwYjliZDE5Mzk5NTI3ZWUzYmFiNDY3YjVhOWY2MWNiOGEyN2IxNzdmNjc4OSIKICAgIH0KICB9Cn0="
+						}]
+					}
+				}
+				id: "minecraft:player_head"
+			}
+			id: "0DAE50DE926322A9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5038C7C4693C5C72"
+					item: {
+						components: {
+							"minecraft:profile": {
+								id: [I;
+									661936710
+									133318758
+									-2091960311
+									39043869
+								]
+								name: "LLH"
+								properties: [{
+									name: "textures"
+									signature: "jAhunUxLQgjsdr7pbQt8KGR/YBBv5K+qfLY7aVWbMileMjBxYUOvhxLc7vo8lcMpBB9spucmELcg3ZZAV/LFLv/SCPQCM3N4rNTfkghJvbLtqjUX9mM/fCgs67c4k7vlS2d3PxeXyL/Flufpi/pL2E4KrpaELO362RCte68cAqpzLD90LIaz52HNJQPHPbe3hsucLntHqQpBKLHFkct9Wjj95/yAUb7ZSuXrRQGA1PKFs4iXm0r9NaPQEtT2XP/hQLMJqPYeGCEzfEl9EVfv2FyJYHIZ4Tj+vcPoaxx7KR8meoLOQyTrtH4dTjC55Wkrj8hW5t4OFFFbc+CSLPHwY28pd2S7j54w5OIAjWArWHue7FS1lKO2Ukx6EGbZJLnku/S44M9OepRCDVM8F76A8GbVvs1vVOnQput5RiwrXmcjL7r1yctxaFok7TXgneY0B+6FkCjDC/dFIfg6Kd6KliZ1/BH7EBnrAa1KopqEfuZTuqoxqn1+i35YoCv7qdO7tUdZifJaxwFZ0inQIs6coi0h5krbCBpxi1wmAuJ7m4HVN5fVgQDFVRkj7p3iJuJxb/u148AUsjjPgJtE9skcpfN8JMHcvlcGqsHqf+wxTJgqNMNKIcqBC7fstrD22UjokkMe8Rece09NR/MDaoHhIG2Qbav1DQRsZCELHlRWNis="
+									value: "ewogICJ0aW1lc3RhbXAiIDogMTc5NzUxOTk1MDQxNiwKICAicHJvZmlsZUlkIiA6ICIyNzc0NWE0NjA3ZjI0ODY2ODM0ZjM4MDkwMjUzYzMxZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJMTEgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTBlNzVjZDQyOWJhNjMzMWNkMjEwYjliZDE5Mzk5NTI3ZWUzYmFiNDY3YjVhOWY2MWNiOGEyN2IxNzdmNjc4OSIKICAgIH0KICB9Cn0="
+								}]
+							}
+						}
+						count: 1
+						id: "minecraft:player_head"
+					}
+					type: "item"
+				}
+				{
+					id: "22300BBAE2D5ED1E"
+					item: {
+						count: 1
+						id: "minecraft:end_rod"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3EBC53083746361D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

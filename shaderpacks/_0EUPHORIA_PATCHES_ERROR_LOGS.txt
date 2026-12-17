@@ -1,0 +1,41 @@
+2026-12-14 23:15:17 [ERROR] EuphoriaPatcher: === SHADER NOT FOUND ===
+2026-12-14 23:15:17 [ERROR] EuphoriaPatcher: Required: ComplementaryShaders r5.10.1
+2026-12-14 23:15:17 [ERROR] EuphoriaPatcher: Found: ComplementaryUnbound_r5.9.3.zip
+2026-12-14 23:15:17 [ERROR] EuphoriaPatcher: You have an older version installed.
+2026-12-14 23:15:17 [ERROR] EuphoriaPatcher: 
+2026-12-14 23:15:17 [ERROR] EuphoriaPatcher: SOLUTION:
+2026-12-14 23:15:17 [ERROR] EuphoriaPatcher: Step 1: Download and install ComplementaryShaders r5.10.1
+2026-12-14 23:15:17 [ERROR] EuphoriaPatcher: Download from: https://www.complementary.dev/manual-download/
+2026-12-14 23:15:17 [ERROR] EuphoriaPatcher: 
+2026-12-14 23:15:17 [ERROR] EuphoriaPatcher: Step 2: Paste the downloaded zip file into your shaderpacks folder.
+2026-12-14 23:16:23 [ERROR] EuphoriaPatcher: The download link has been copied to your clipboard. Paste it in your browser.
+
+--------------------------------------
+Restart happened
+--------------------------------------
+2026-12-14 23:24:47 [ERROR] EuphoriaPatcher: === SHADER NOT FOUND ===
+2026-12-14 23:24:47 [ERROR] EuphoriaPatcher: Required: ComplementaryShaders r5.10.1
+2026-12-14 23:24:47 [ERROR] EuphoriaPatcher: Found: ComplementaryUnbound_r5.9.3.zip
+2026-12-14 23:24:47 [ERROR] EuphoriaPatcher: You have an older version installed.
+2026-12-14 23:24:47 [ERROR] EuphoriaPatcher: 
+2026-12-14 23:24:47 [ERROR] EuphoriaPatcher: SOLUTION:
+2026-12-14 23:24:47 [ERROR] EuphoriaPatcher: Step 1: Download and install ComplementaryShaders r5.10.1
+2026-12-14 23:24:47 [ERROR] EuphoriaPatcher: Download from: https://www.complementary.dev/manual-download/
+2026-12-14 23:24:47 [ERROR] EuphoriaPatcher: 
+2026-12-14 23:24:47 [ERROR] EuphoriaPatcher: Step 2: Paste the downloaded zip file into your shaderpacks folder.
+2026-12-14 23:26:12 [ERROR] EuphoriaPatcher: The download link has been copied to your clipboard. Paste it in your browser.
+
+--------------------------------------
+Restart happened
+--------------------------------------
+2026-12-16 22:50:25 [ERROR] EuphoriaPatcher: === SHADER NOT FOUND ===
+2026-12-16 22:50:25 [ERROR] EuphoriaPatcher: Required: ComplementaryShaders r5.10.1
+2026-12-16 22:50:25 [ERROR] EuphoriaPatcher: Found: ComplementaryUnbound_r5.9.3.zip
+2026-12-16 22:50:25 [ERROR] EuphoriaPatcher: You have an older version installed.
+2026-12-16 22:50:25 [ERROR] EuphoriaPatcher: 
+2026-12-16 22:50:25 [ERROR] EuphoriaPatcher: SOLUTION:
+2026-12-16 22:50:25 [ERROR] EuphoriaPatcher: Step 1: Download and install ComplementaryShaders r5.10.1
+2026-12-16 22:50:25 [ERROR] EuphoriaPatcher: Download from: https://www.complementary.dev/manual-download/
+2026-12-16 22:50:25 [ERROR] EuphoriaPatcher: 
+2026-12-16 22:50:25 [ERROR] EuphoriaPatcher: Step 2: Paste the downloaded zip file into your shaderpacks folder.
+2026-12-16 22:51:37 [ERROR] EuphoriaPatcher: The download link has been copied to your clipboard. Paste it in your browser.

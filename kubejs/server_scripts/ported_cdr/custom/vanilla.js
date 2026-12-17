@@ -33,25 +33,7 @@ ServerEvents.recipes((e) => {
     .pressurizing(['minecraft:deepslate'], [Fluid.lava(50), '#c:cobblestone'])
     .heated()
     .id('createdelightcore:pressurizing/deepslate');
-  create
-    .sequenced_assembly(
-      [
-        CreateItem.of('minecraft:budding_amethyst', 0.1),
-        CreateItem.of('minecraft:amethyst_block', 0.9),
-      ],
-      'minecraft:amethyst_block',
-      [
-        create.filling('minecraft:amethyst_block', [
-          'minecraft:amethyst_block',
-          Fluid.of('createdelightcore:spent_liquor', 1000),
-        ]),
-        create_new_age.energising('minecraft:amethyst_block', 'minecraft:amethyst_block', 20000),
-      ]
-    )
-    .transitionalItem('minecraft:amethyst_block')
-    .loops(1)
-    .id('createdelightcore:sequenced_assembly/budding_amethyst_from_amethyst_block');
-
+  // F11: amethyst_block 自指装配线已由 mods/createdelightcore/recipes.js 注册（带 id()），这里不再重复注册
   make_growing_cluster(
     e,
     [

@@ -1,5 +1,6 @@
 {
 	chapter.00F7CEC38A8C570C.title: "&e商店解锁"
+	chapter.010E8A46E3037830.title: "社区版致谢"
 	chapter.010F3251541FC7DC.title: "§6§l越野载具"
 	chapter.017290D6C1632677.title: "命定之门"
 	chapter.045A2479E8D37705.subtitle: "从独眼巨人到灾变首领，本服异兽图鉴"
@@ -13,7 +14,7 @@
 	chapter.11CC1E726D9118BC.title: "&d糖果世界 | "
 	chapter.13EC1FC7D05736DB.title: "伪装方块+  "
 	chapter.1B7D651FA31589F3.title: "&0异寂空谷 | "
-	chapter.1D6981F32D6C7E04.title: "难度索引（好像失效？）"
+	chapter.1D6981F32D6C7E04.title: "难度索引"
 	chapter.1E7A476EE0C13AD1.chapter_subtitle: ["当前小版本后更新森罗物语内容"]
 	chapter.1E7A476EE0C13AD1.title: "&5盛宴准备时！ "
 	chapter.1F569B60F0942F25.title: "航空发动机  "
@@ -30,8 +31,8 @@
 	chapter.30A3CAC66DFE7283.title: "远程、防御与携行"
 	chapter.34EC8C9716956C8E.title: "&e仓储如此简单"
 	chapter.37C42029C3527BCD.title: "&6虚空采矿 "
-	chapter.380C3F9A1B590C90.title: "增产小技巧（定稿）"
-	chapter.385CDEE9B44CE7DF.title: "&e动物朋友们（仅供参考）"
+	chapter.380C3F9A1B590C90.title: "增产小技巧"
+	chapter.385CDEE9B44CE7DF.title: "&e动物朋友们"
 	chapter.3A4DFF0EE24A58EE.title: "&6超级多方块 "
 	chapter.4207541FDD188A27.title: "装饰方块"
 	chapter.467649501F6EE065.title: "&b储存与合成 "
@@ -61,7 +62,7 @@
 	chapter.733D8D6D133580DF.subtitle: "剑、斧锤与法杖的模块图鉴"
 	chapter.733D8D6D133580DF.title: "近战武器与工具"
 	chapter.747E24C142A0FBEA.title: "&1渊海陷窟 | "
-	chapter.771AF9716A950812.chapter_subtitle: ["后续大版本会做魔改和平衡"]
+	chapter.771AF9716A950812.chapter_subtitle: ["任务书还在优化阶段"]
 	chapter.771AF9716A950812.title: "介绍 "
 	chapter.785EA502775C1402.title: "&e玩转经济！"
 	chapter.7DDE0F8620589E02.title: "&9体系渐成 "
@@ -176,6 +177,7 @@
 		"奖励就是合成所需所有物品"
 	]
 	quest.008FCE2C7E01286C.quest_subtitle: "疑似有点过于营养了"
+	quest.008FCE2C7E01286C.title: "Alex 的营养餐"
 	quest.00951F65B81F623B.quest_desc: [
 		"&e用途：蕴魔杖柄。"
 		"&b适合：安装在“法杖杖柄”槽位。"
@@ -367,6 +369,7 @@
 	quest.0224BE2CE5FCE22A.title: "&d日蚀"
 	quest.0228E972777A85C9.quest_desc: ["饮用后，可使幻翼暂停生成，抵消不睡觉的负面效果"]
 	quest.0228E972777A85C9.quest_subtitle: "克制宿管利器"
+	quest.0228E972777A85C9.title: "热巧克力瓶"
 	quest.0229C1C79FE257F3.quest_desc: ["         史莱姆（Slime）是一种生成在部分区块地下和沼泽生物群系及其变种的敌对生物，因其作为凝胶生物，它的攻击速度可不是一般生物能够比拟的，并且这种生物还存在着许多不同种类的个体，掌握着多种多样的能力。"]
 	quest.0229C1C79FE257F3.quest_subtitle: "会跳的果冻（0.o）"
 	quest.0229C1C79FE257F3.title: "粘液关卡"
@@ -393,6 +396,7 @@
 		"&a改进：在工作台中查看可用打磨、附层或镶嵌。"
 	]
 	quest.027C23211AAC6E54.title: "缠臂"
+	quest.028A18E266C539E7.title: "彩虹弹跳靴"
 	quest.029CDC329FE594B3.quest_desc: [
 		"以幽暗蛾为祭品，于狂热的仪式中诞生的扭曲怪物，拥有着远高于地底异教徒的身高和长着飞蛾翅膀的脸。"
 		"战斗时，窥心者首先会张开双臂，对敌人施加控心术，身中控心术的玩家无法移动，也无法攻击和放置方块，但可以转动视角和潜行。"
@@ -595,6 +599,7 @@
 		"&b选择：按用途与手感挑选，不按材料数值拆页。"
 	]
 	quest.04CB876F2F392D4E.title: "&b法杖杖顶"
+	quest.0501DD97040BC06D.title: "拐杖糖"
 	quest.050AB9237E1A220F.quest_desc: ["         在无边的“虚空”中，我们尝试利用现在的知识获取裂隙，不过范围似乎有点大了，无法高概率获得大型传送门，前路依旧遥远啊......“虚空”？你说的哪个虚空？"]
 	quest.050AB9237E1A220F.quest_subtitle: "通关本章试炼解锁"
 	quest.050AB9237E1A220F.title: "裂隙提取"
@@ -786,6 +791,7 @@
 		"魔法阵会持续对接触法阵的敌人造成1点魔法伤害并击退。"
 		"魔法阵可维持5秒，在结束时法阵会亮起并发生爆炸，分别造成5点和6点魔法伤害。"
 	]
+	quest.06A9DC545F9F0E68.title: "糖果法杖"
 	quest.06B035939A77A146.quest_desc: ["         一部分洞穴介绍为mc模组百科中的介绍，其详细介绍可在洞穴相关任务中查看。另一部分则为其主题的相关知识和原理，尽管有些不够专业，但我觉得还是比较有趣的（"]
 	quest.06C244AEF0521053.quest_desc: [""]
 	quest.06C244AEF0521053.quest_subtitle: "这条产线可实现以&e一个仙人掌/菠萝苗/腐肉/粗布以及少量海带&r为原料制皮革两张"
@@ -1360,6 +1366,7 @@
 	]
 	quest.0D84377B8557480E.quest_subtitle: "§8先画图再施工"
 	quest.0D84377B8557480E.title: "§7§l构造蓝图"
+	quest.0DAE50DE926322A9.title: "社区版最最最最大的赞助者"
 	quest.0DC2D714220B09CE.quest_desc: [
 		"&e用途：汇总“基底”槽位的当前可用模块。"
 		"&b选择：按用途与手感挑选，不按材料数值拆页。"
@@ -1399,6 +1406,7 @@
 	quest.0E29F41B0CFBC0D2.title: "巫师徽章"
 	quest.0E304FB124AC4C64.quest_desc: ["自然生成也可合成"]
 	quest.0E304FB124AC4C64.quest_subtitle: "收集所有的冰糖块吧"
+	quest.0E304FB124AC4C64.title: "冰糖块"
 	quest.0E3E76591FA54573.quest_desc: ["玩家可以使用剪刀来剪后背长满苔藓的大鳄龟，大多数情况会掉落海草，但有时也会掉落锥形鳞甲。"]
 	quest.0E3E76591FA54573.quest_subtitle: "“这鳄龟的鳞甲片真的是梆硬，比钻石还要硬。”"
 	quest.0E55D456F9FEB190.quest_desc: [
@@ -1708,6 +1716,7 @@
 	quest.1238442EB5F11C85.title: "§f§l锌 · 黄信号灯"
 	quest.126AD66CE6378CF8.quest_desc: ["手持空玻璃瓶右击紫色苏打水即可获取。"]
 	quest.126AD66CE6378CF8.quest_subtitle: "快乐水🤤"
+	quest.126AD66CE6378CF8.title: "紫色苏打水瓶"
 	quest.12724E3FC7775208.quest_desc: [
 		"&e用途：散射弩箭台可以为弩提供多重射击能力。"
 		"&b适合：安装在“附件”槽位。"
@@ -1845,7 +1854,6 @@
 	quest.145F965DB20EE686.title: "炮座奠基"
 	quest.14613C15CED4E5BA.quest_desc: [
 		"对于只想要一个大箱子的人来说，使用&4存储总线&r连接容器（箱子/保险箱/抽屉），然后再接上&4发电机&r并连上&4合成终端&r，就可以使用合成终端统一访问存储总线连接的所有容器。"
-		"{image:createdelightcore:textures/gui/simple_network_example.png width:98 height:90 align:center}"
 		"{@pagebreak}"
 	]
 	quest.14613C15CED4E5BA.title: "想要一个大箱子"
@@ -2225,6 +2233,7 @@
 	quest.18A006F18F458118.title: "镶嵌"
 	quest.18A6FA761345806D.quest_desc: ["以口香糖堆作为弹药，每个口香糖堆可发射4次，而且子弹具有弹力"]
 	quest.18A6FA761345806D.quest_subtitle: "好玩又好吃"
+	quest.18A6FA761345806D.title: "口香糖霰弹枪"
 	quest.18BC9A9DF55EC929.quest_desc: ["如果战斗时你的武器经常打不中怪物而是挖方块，可使用按键 &l[  。 ] &r来开关武器破坏方块。"]
 	quest.18BC9A9DF55EC929.quest_subtitle: "按下。开启战斗模式！"
 	quest.18BC9A9DF55EC929.title: "战斗配置"
@@ -2392,6 +2401,7 @@
 	quest.1A65900BEA05FCC5.title: "战争扁斧"
 	quest.1A740811A8BAC55B.quest_desc: ["可食用，食用为玩家回复12点饥饿值和8.4点饱和度，同时有20%的概率获得20秒甜蜜冲刺。"]
 	quest.1A740811A8BAC55B.quest_subtitle: "圣代日，休假日"
+	quest.1A740811A8BAC55B.title: "圣代"
 	quest.1A851F2AC4486963.quest_subtitle: "等价于消耗1粉"
 	quest.1A851F2AC4486963.title: "使用膏"
 	quest.1A860155658FC9FD.quest_desc: [
@@ -2706,6 +2716,7 @@
 		"{\"text\":\"查看卷轴：远古净化\",\"underlined\":true,\"color\":\"aqua\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"55D1E2CD63E32F1E\"}}"
 	]
 	quest.1D75EDE4410CEFD7.title: "纯白书袋"
+	quest.1D8177D02710667A.title: "甘草蔓"
 	quest.1D82FB88238CAF69.quest_subtitle: "可以让机器直接对相邻容器操纵（输入/输出）"
 	quest.1D9488A68AE70172.quest_desc: [
 		"§f▶ 任务目标：提交穿刺者"
@@ -2723,6 +2734,7 @@
 		"口香糖蠕虫跃出后会直接吃掉糖槌，玩家需要抓住这个稍纵即逝的机会"
 	]
 	quest.1D983ED8ED5B0BFB.quest_subtitle: "口香糖蠕虫的最爱"
+	quest.1D983ED8ED5B0BFB.title: "糖槌"
 	quest.1DAA7B2A273EF5C1.quest_desc: ["         这是一个童话世界一般的地方，这里的一切都由糖果构成。在这里你无需担心饥饿，因为你所看到的一切都是可食用的；你也无须担心黑暗，多亏了日光软糖，这里亮如白昼。当然，尽管这里看起来像是一个适合散步的公园，但在甜美的外表下，同样隐藏着一些危险。"]
 	quest.1DAA7B2A273EF5C1.quest_subtitle: "品尝一下这里的糖果吧！"
 	quest.1DAA7B2A273EF5C1.title: "甜蜜的负担"
@@ -2745,6 +2757,7 @@
 		"可用于繁殖软糖熊"
 	]
 	quest.1DC5E003961CA53D.quest_subtitle: "软糖熊最爱"
+	quest.1DC5E003961CA53D.title: "软糖鱼"
 	quest.1DC61087B89E7B71.quest_desc: ["         破坏野生黄瓜获得，种子可以用于种植黄瓜，果实可以烹饪该模组的食物。"]
 	quest.1DC61087B89E7B71.quest_subtitle: "翠绿色的新生"
 	quest.1DC61087B89E7B71.title: "瓜熟蒂落"
@@ -2877,6 +2890,7 @@
 		"若拐杖糖钩索勾中口香糖蠕虫，玩家就会骑乘在口香糖蠕虫上，但无法控制。双持拐杖糖钩索并使两个钩索都命中口香糖蠕虫时，玩家就可以控制口香糖蠕虫，同时完成挑战&a[甜品力量]&r。"
 	]
 	quest.1E98DA71B3E82F6F.quest_subtitle: "立体机动装置，启动"
+	quest.1E98DA71B3E82F6F.title: "拐杖糖钩索"
 	quest.1EA17F4E1E2EAC08.quest_desc: [
 		"§f▶ 任务目标：提交威胁规避模块"
 		"§7▶ 效果：检测到致命威胁时自动闪避"
@@ -3315,6 +3329,7 @@
 		""
 		"可食用，食用为玩家回复3点饥饿值和0.6点饱和度，同时有1%的概率获得10秒&d甜蜜冲刺&r。"
 	]
+	quest.22C2E93C6347BF12.title: "冰雪薄荷糖"
 	quest.22C6F37A126C092D.quest_desc: [
 		"&e用途：【需要远古净化卷轴】为弹射物触发列表加入一种状态效果。"
 		"&b适合：安装在“七种色彩模块”槽位。"
@@ -3359,7 +3374,6 @@
 		"&e订单交付器&r会在每天上午检查桌布上的订单。"
 		"把交付器放在&e白色桌布&r上，再从东、南、西、北四个方向继续铺桌布；每个方向最多 8 格。"
 		""
-		"{image:createdelightcore:textures/gui/order_deliverer_usage_1.png width:256 height:133 align:center}"
 		"{@pagebreak}"
 		"把&e开封后的订单&r放在一块桌布上，再把货物包裹放在这块桌布及其后方。遇到下一张订单时，后面的包裹会归给下一张订单。"
 		""
@@ -3667,6 +3681,7 @@
 		""
 		"自然生成的姜饼人会将偷盗的和拾取到的稀有甜食放入姜饼桶，并合成姜饼套装"
 	]
+	quest.275E2EAA61ABC223.title: "姜饼桶"
 	quest.276D7CEBF07EFBCB.quest_desc: [
 		"&1「捷足的羁客」愿翻飞之币爱佑其身，赐予诡计的决绝"
 		"&7以异世飞贼的行窃心得调律工具，使持有者获得幸运、机动与更灵巧的攻击；"
@@ -3752,7 +3767,7 @@
 		"另外需要注意的一点：&e目前同一ftb队伍下的玩家除了死亡，难度是同升降的。&r"
 		"&etips:如果要查看难度可以使用/improvedmob指令"
 	]
-	quest.28A38E3B4EE9EFEC.quest_subtitle: "{ \"text\": \"难度索引\", \"underlined\": \"true\", \"color\":\"blue\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1D6981F32D6C7E04\" } }"
+	quest.28A38E3B4EE9EFEC.quest_subtitle: "难度索引"
 	quest.28A38E3B4EE9EFEC.title: "难度系统"
 	quest.28A5AF919EA1D256.quest_desc: ["由伽马蟑螂掉落。"]
 	quest.28A5AF919EA1D256.quest_subtitle: "黏糊糊恶心心"
@@ -4053,6 +4068,7 @@
 	quest.2BD079F13B42814F.title: "更好的飞机配件！"
 	quest.2BEF70CE526D3061.quest_subtitle: "获得半妖怪化（小心灵梦哦）"
 	quest.2BEF70CE526D3061.title: "向着妖怪转变......"
+	quest.2C227E1C5201EC1D.title: "姜饼盔甲"
 	quest.2C45BF71BECF6F56.quest_desc: [
 		"&e黑石锤&r已经远远无法满足加工的需求了，我们现在需要去寻找失落的&e锻造遗迹&r，"
 		"锻造遗迹中的锻造锤拥有更高的锤等级"
@@ -4364,6 +4380,7 @@
 		"若其下方没有冰糖，则会判定为单独的一种颜色，与其他下方同样没有冰糖的糖果烤炉召唤出的姜饼人敌对。"
 	]
 	quest.2E87AE1160C2E83A.quest_subtitle: "出来吧，姜饼人"
+	quest.2E87AE1160C2E83A.title: "糖果烤炉"
 	quest.2E8CD8B82C5838AF.quest_desc: "&e原版&r的弓可用于改造"
 	quest.2E8CD8B82C5838AF.quest_subtitle: "弓臂与弓弦可换"
 	quest.2E8CD8B82C5838AF.title: "模块化弓"
@@ -4511,7 +4528,7 @@
 	quest.300372C7A93BD7C5.quest_subtitle: "等价于消耗0.25个石英玻璃"
 	quest.300372C7A93BD7C5.title: "使用石英玻璃部件"
 	quest.3027E5E07BE0B171.quest_desc: ["每条&e处理方式&r的增产数量&4不同&r，请&e自行计算&r"]
-	quest.3027E5E07BE0B171.quest_subtitle: "{ \"text\": \"矿物处理\", \"underlined\": \"true\", \"color\":\"blue\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"37C42029C3527BCD\" } }"
+	quest.3027E5E07BE0B171.quest_subtitle: "矿物处理"
 	quest.3027E5E07BE0B171.title: "矿物处理流程"
 	quest.303EA194AE59D751.quest_desc: [
 		"&b&l【社区作者：浪小白和他的朋友们】&r"
@@ -4775,6 +4792,7 @@
 		"在向坩埚中投入所有需求的物品之后，转换坩埚会剧烈抖动并发出粒子特效（与要转化的群系的颜色一致），同时周围的一部分方块会被替换为目标生物群系的方块。随后伴随着一次仅视觉效果的爆炸，周围一部分区域的生物群系会被改变为目标生物群系。"
 	]
 	quest.338129D1624B153A.quest_subtitle: "妈妈，快看，没有创世神模组"
+	quest.338129D1624B153A.title: "转换坩埚"
 	quest.338DDAB937B02FD6.title: "收集所有龙蛋吧"
 	quest.33AAE82D654F9523.quest_subtitle: "烤制物品用的（废话）"
 	quest.33AEA40FA5FE2CE3.quest_subtitle: "木卫二冰下海 / 渊海陷窟"
@@ -4917,6 +4935,7 @@
 		"属于稀有甜品，可以用于借姜饼人之手在姜饼桶中合成姜饼套装。"
 	]
 	quest.35A44DD49F796034.quest_subtitle: "游园日"
+	quest.35A44DD49F796034.title: "焦糖苹果"
 	quest.35B43C124186578F.quest_subtitle: "超超超方便的"
 	quest.35C4EB6D268C0D28.title: "别忘了垫上！"
 	quest.35CFE29C0207239D.title: "任意红葡萄"
@@ -5278,7 +5297,7 @@
 	quest.38EC378844976A93.title: "§7§l飞行员护目镜"
 	quest.38FEB46E9F16E159.quest_subtitle: "可丢出"
 	quest.38FEB46E9F16E159.title: "冰淇淋球"
-	quest.3911F2778F70E4B9.quest_subtitle: "{ \"text\": \"磨刀霍霍\", \"underlined\": \"true\", \"color\":\"blue\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2A0C295CDBE6C743\" } }"
+	quest.3911F2778F70E4B9.quest_subtitle: "磨刀霍霍 "
 	quest.3914C78F40176BB3.quest_subtitle: "烈焰人使用超越经验可增加一级附魔，&e突破极限！"
 	quest.3914C78F40176BB3.title: "这是...&1超越附魔？"
 	quest.391BA5D92F977F17.quest_subtitle: "1陨石粉碎得到n陨石粉，1陨石粉烧炼得到1陨石"
@@ -5371,7 +5390,7 @@
 		"本整合包的武器系统主要由tetra的工具和武器模板提供，详细的玩法流程可以参考任务书相关章节&4昔人已逝"
 		"Tetra 模组的内容围绕着模块化物品展开，并致力于将之与冒险、科技等其它概念融合在一起。"
 	]
-	quest.398AE54EB6F55F0D.quest_subtitle: "{ \"text\": \"锻造之艺，就在其中\", \"underlined\": \"true\", \"color\":\"blue\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"214BED3560F53D72\" } }"
+	quest.398AE54EB6F55F0D.quest_subtitle: "锻造之艺，就在其中"
 	quest.398BA75CFB6FB80E.quest_desc: [
 		"§f▶ 用途：低矮的落地椅，坐下后位置很低"
 		"§7▶ 用法：配矮桌、地毯做日式或北欧风的角落"
@@ -6140,6 +6159,7 @@
 	]
 	quest.4108E34BF67C230F.title: "工具尾部"
 	quest.410E15EA8DDEB4FE.quest_subtitle: "右键&4空气&r或者&e蹲下右键&r可以将其放置在墙上，且会根据&4湿度的不同&r产生&e不同的红石信号强度"
+	quest.410E78E98F2CA0E2.title: "甘草糖"
 	quest.411B941645EE7CB5.quest_desc: [
 		"§f▶ 任务目标：提交手柄缠带"
 		"§7▶ 效果：提升武器握持力，降低后坐力与手抖"
@@ -6649,6 +6669,7 @@
 	quest.469FE7C3E5D69E66.quest_subtitle: "声望6级：检查货物并输出奖励"
 	quest.469FE7C3E5D69E66.title: "声望6级 · 订单提交口"
 	quest.46A2A4617CF4877C.quest_desc: ["使用不带有精准采集附魔的工具挖掘拐杖糖柱、去皮拐杖糖柱、大型薄荷糖、小型薄荷糖、雕纹拐杖糖块和拐杖糖块及其制作的建筑方块时掉落。"]
+	quest.46A2A4617CF4877C.title: "薄荷糖粉"
 	quest.46A840BE69AA3FE8.quest_subtitle: "用绯红孑孑右击衣壳体，转化为虚空蠕虫"
 	quest.46BBBC2AE23D9E77.quest_desc: [
 		"§f▶ 用途：垂直承重的立柱构件"
@@ -6710,7 +6731,7 @@
 	quest.46ECC1943FC57485.quest_subtitle: "§c备用心脏辅助循环系统"
 	quest.46ECC1943FC57485.title: "§c第二心脏"
 	quest.46F1F92929FC8F9F.quest_desc: ["整合包修改了作物的生长机制，且相较于原版有一定差距，种植前请阅读相关章节！"]
-	quest.46F1F92929FC8F9F.quest_subtitle: "{ \"text\": \"季节系统\", \"underlined\": \"true\", \"color\":\"blue\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1E7A476EE0C13AD1\" } }"
+	quest.46F1F92929FC8F9F.quest_subtitle: "季节系统"
 	quest.46F1F92929FC8F9F.title: "种植相关"
 	quest.46F22198F00A2AFB.quest_desc: ["击杀夜行蝠概率掉落"]
 	quest.46F22198F00A2AFB.quest_subtitle: "可投掷🤨"
@@ -6767,6 +6788,7 @@
 	]
 	quest.478E54ABFCD65A6B.title: "水晶镶饰"
 	quest.479D2AA0928D94D2.quest_desc: ["由嗜糖魔一定概率掉落。"]
+	quest.479D2AA0928D94D2.title: "削尖的拐杖糖"
 	quest.47A479C14CBB0B92.quest_desc: [
 		"&e用途：附在剑柄尾部的配重。"
 		"&b适合：安装在“剑柄圆头”槽位。"
@@ -6900,7 +6922,7 @@
 	]
 	quest.48E6F54DA1D7073A.title: "&a手镯"
 	quest.48EC662CDE792B76.quest_desc: ["本整合包增加了一系列来自alex的生物，如有不了解的问题可以查看&4任务书内相关章节&r"]
-	quest.48EC662CDE792B76.quest_subtitle: "{ \"text\": \"来自Alex的生物\", \"underlined\": \"true\", \"color\":\"blue\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"329597CAA8B8D983\" } }"
+	quest.48EC662CDE792B76.quest_subtitle: "来自Alex的生物"
 	quest.48EC662CDE792B76.title: "各式各样的生物"
 	quest.48F3DF24DC2E2149.quest_desc: "模块化腰带"
 	quest.48F3DF24DC2E2149.quest_subtitle: "随身带工具"
@@ -6960,6 +6982,7 @@
 		"伤害范围内的掉落物在冰雪薄荷糖长矛造成伤害时会被推动。"
 	]
 	quest.496B6D902F85E8D9.quest_subtitle: "矛薄荷"
+	quest.496B6D902F85E8D9.title: "冰雪薄荷糖长矛"
 	quest.496B7360D1A2B11D.quest_desc: [
 		"§f▶ 任务目标：提交距离护卫"
 		"§7▶ 效果：衰减远程伤害，距离越远伤害越低"
@@ -7863,6 +7886,7 @@
 	]
 	quest.542A211756A3D517.title: "&b鞋底"
 	quest.54368B2A50A6A0A7.quest_desc: ["在糖果龋洞的地面上中随处可见的糖果，空手即可采集。一格内最多存在4个拐杖糖。"]
+	quest.54368B2A50A6A0A7.title: "拐杖糖"
 	quest.543E6BC387AB7771.title: "熔金之盆"
 	quest.5452569B53AF9228.quest_desc: [
 		"§f▶ 用途：带棱线的舱体外壳板，拼出机房与设备舱外壁"
@@ -7990,6 +8014,7 @@
 	quest.557B2311D1730F5B.title: "风啸者"
 	quest.55819F6D302C7D1B.quest_desc: ["将其放于副手便可延展磁性工具的范围（铁，下界合金）。"]
 	quest.55819F6D302C7D1B.quest_subtitle: "伸缩机械手？？"
+	quest.558A12C17035D95C.title: "社区版作者"
 	quest.55A6B28675771550.quest_desc: ["按键]打开菜单"]
 	quest.55A6B28675771550.quest_subtitle: " "
 	quest.55A6B28675771550.title: "Dango Music"
@@ -8001,11 +8026,9 @@
 	quest.55BE81A7CBA9D72F.quest_subtitle: "§8四种锭各二十个"
 	quest.55BE81A7CBA9D72F.title: "§7§l推进器的底料"
 	quest.55C42BCE0E399B3D.quest_desc: [
-		"社区版基于齿轮盛宴制作"
+		"&4社区版基于齿轮盛宴制作"
 		""
-		"QQ或微信扫码访问齿轮盛宴整合包官网："
-		""
-		"{image:createdelightcore:textures/images_for_readme/document_qr_code.png width:100 height:100 align:center}"
+		"&d&f&lQQ群：1136681253&r"
 	]
 	quest.55C42BCE0E399B3D.quest_subtitle: "欢迎来到齿轮盛宴社区版的世界！"
 	quest.55C42BCE0E399B3D.title: "齿轮盛宴"
@@ -8146,6 +8169,7 @@
 	quest.57407E56E12AB41A.title: "§9酪氨酸注射器"
 	quest.5747450EF7797B3D.quest_desc: ["相当于可以在水下使用的火把，会发出亮度等级为15的光。"]
 	quest.5747450EF7797B3D.quest_subtitle: "可以水下使用"
+	quest.5750ECB9C1709BB9.title: "明胶"
 	quest.575185F2DB0AD44C.quest_subtitle: "需要&e弹簧&r制作哦"
 	quest.5774CF914D62E9B0.quest_desc: [
 		"&e用途：咒法杖顶。"
@@ -8278,6 +8302,7 @@
 	quest.58E158C8F2C04BEB.quest_subtitle: "§8先找到天上掉下来的东西"
 	quest.58E158C8F2C04BEB.title: "§6§l浮空石 · 不明飞行物"
 	quest.58FA73E9933465FA.quest_subtitle: "可以当灯用的食物"
+	quest.58FA73E9933465FA.title: "日光软糖"
 	quest.58FB0865EB045B8C.quest_subtitle: "&e选择性&r通过！"
 	quest.5901D18C4E177068.quest_subtitle: "消耗3粉"
 	quest.5901D18C4E177068.title: "直接无序合成"
@@ -8288,7 +8313,7 @@
 	quest.591CA06C6483B19B.title: "破损空间站"
 	quest.59248AB16E5C04E6.title: "青柠"
 	quest.59350A53C2738BD9.quest_desc: ["机械动力（Create）是一个围绕着建筑、装饰和机械的新兴模组，所添加的元素旨在为玩家提供全新的建筑与自动化体验，并尽可能多地为玩家预留自定义空间。在机器与能源方面，模组做出了极大的创新。机器不再由传统科技模组中乏味的电线供能，而是需要玩家搭建机械传动系统驱动。&4任务书中的相关内容&f会引导大家制造一个实用的机器。"]
-	quest.59350A53C2738BD9.quest_subtitle: "{ \"text\": \"欢迎来到机械动力！世界就在你的手中！\", \"underlined\": \"true\", \"color\":\"blue\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"510B2EE25982FD73\" } }"
+	quest.59350A53C2738BD9.quest_subtitle: "欢迎来到机械动力！世界就在你的手中！"
 	quest.59350A53C2738BD9.title: "欢迎来到机械动力"
 	quest.594CC8F081BBB101.title: "接装成炮"
 	quest.59507034A0DD6BBB.quest_desc: [
@@ -8796,6 +8821,7 @@
 	quest.5ED895209BCBDFF2.quest_subtitle: "“当我看到熔岩中那只巨兽时，我就下定了决心，无论如何也要骑上它一次”"
 	quest.5EE546E079A6747B.quest_desc: ["会自然生成于糖果龋洞的紫色苏打水之中无论水中或是水面，其中粉红色的软糖圈更为稀有。空手即可采集，但使用锄类工具会更快。"]
 	quest.5EE546E079A6747B.quest_subtitle: "集齐所有五种颜色的软糖圈会取得进度[水上救援系列]。"
+	quest.5EE546E079A6747B.title: "软糖圈"
 	quest.5EEB1493635F73BC.quest_desc: [
 		"&e用途：【需要远古净化卷轴】为近战触发列表加入一种状态效果。"
 		"&b适合：安装在“七种色彩模块”槽位。"
@@ -9331,7 +9357,7 @@
 	]
 	quest.64AE37050534D9E8.title: "镶嵌"
 	quest.64B9CFE4337A3EAA.quest_desc: ["注意！包内大部分合金的合成都需要使用&4熔融金属&r进行合成，具体合成方式请&e查询JEI&r！"]
-	quest.64B9CFE4337A3EAA.quest_subtitle: "{ \"text\": \"更高效的合金方式\", \"underlined\": \"true\", \"color\":\"blue\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"7DDE0F8620589E02\" } }"
+	quest.64B9CFE4337A3EAA.quest_subtitle: "更高效的合金方式"
 	quest.64B9CFE4337A3EAA.title: "熔炼相关"
 	quest.64BDB4FEDC5142AF.quest_subtitle: "一个格子，能存2048个物品"
 	quest.64C29CDDF65C0793.quest_desc: [
@@ -9785,6 +9811,7 @@
 		""
 		"在甘草女巫塔顶端的战利品箱中也可以发现。"
 	]
+	quest.69944633AC8D22F7.title: "虹彩香精"
 	quest.69946FFCA797BB79.quest_subtitle: "热气腾腾"
 	quest.69981B7B10197B1D.quest_desc: [
 		"§f▶ 用途：把锅炉压力、速度、应力这些数值搬到你眼前，不用再伸脖子去看方块"
@@ -10143,16 +10170,6 @@
 	quest.6D48EBB02348DAE4.quest_subtitle: "&4生活需要仪式感！！！"
 	quest.6D48EBB02348DAE4.title: "珍藏你的名酒！"
 	quest.6D62093A07CCE710.quest_subtitle: "增加交易器的库存的大小（虽然本身每个槽位就已经可以存576个物品了））"
-	quest.6D88BDC3681A445F.quest_desc: [
-		"特别鸣谢(排名不分先后)："
-		"CFPAOrg(cfpa.team)的模组翻译"
-		"XeKr(space.bilibili.com/5930630)的材质包"
-		"Qi-Month(https://github.com/Qi-Month)提供的部分代码"
-		"史莱姆li(https://b23.tv/1gjok8E)提供的部分代码"
-		"song_5007(https://space.bilibili.com/263315)的优化帮助"
-		"以及内测群中帮助我们内测的各位同好们的测试bug以及提出意见"
-	]
-	quest.6D88BDC3681A445F.quest_subtitle: "感谢所有mc社区开发者和玩家们，是你们的优秀作品构成了整合包的砖瓦"
 	quest.6D9F677B651F6006.quest_desc: [
 		"右键长按可以吸收蜜蜂精华，并永久获得以下效果："
 		""
@@ -10627,6 +10644,7 @@
 		"0-2根骨头，每等级抢夺附魔会随机额外增加0-1根骨头。"
 	]
 	quest.72F197353ACCD96A.quest_subtitle: "“拿到剑鱼头骨的老蟹，简直像天神下凡”"
+	quest.731F8C9DC5ADC57F.title: "冰淇淋"
 	quest.73217EF7E2EEE151.title: "南瓜"
 	quest.73223F233DE74941.quest_desc: ["         提升攻击伤害，但摇晃屏幕。醉酒状态下无法再喝清醒饮品。醉酒状态可叠加至五层，层数越多摇晃越强烈，每层加2点伤害。当获得5级醉酒时获得成就-烂醉如泥。"]
 	quest.73223F233DE74941.title: "醉酒 (Drunk)"
@@ -10679,7 +10697,7 @@
 		""
 		"（具体内容可以查看&e玩转经济&r章节）"
 	]
-	quest.7429D7F92D04A8BB.quest_subtitle: "{ \"text\": \"玩转货币！\", \"underlined\": \"true\", \"color\":\"blue\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"34C9A7E928820147\" } }"
+	quest.7429D7F92D04A8BB.quest_subtitle: "玩转货币"
 	quest.74305D1EA38FBFCD.quest_desc: [
 		"&e用途：一个装饰性的剑格，它纯粹是装饰性的，仅影响物品的外观。"
 		"&b适合：安装在“护手”槽位。"
@@ -11239,6 +11257,7 @@
 	quest.7AD023035D706FCA.title: "&b功能模块"
 	quest.7ADFE591949B9A4D.title: "可以做奶茶啦！"
 	quest.7AE5D359B0B7CA65.quest_subtitle: "新型烟花火箭"
+	quest.7AE5D359B0B7CA65.title: "紫色苏打水瓶火箭"
 	quest.7AEDB672D45DEDC8.title: "苹果"
 	quest.7B0F4836728F6D5D.quest_subtitle: "对着水右键就可以取水了，但是这玩意是只貔貅（只进不出）..."
 	quest.7B1ED64FF75CBD29.quest_desc: [
@@ -11554,6 +11573,7 @@
 	quest.7E765C793B4CD094.title: "重型护肩"
 	quest.7E971B325ED93F82.quest_desc: ["生成于糖果龋洞之中，通常可以在地表的巨大冰淇淋球顶端发现用于点缀的巨大甜浆果。"]
 	quest.7E971B325ED93F82.quest_subtitle: "比甜浆果大"
+	quest.7E971B325ED93F82.title: "巨大甜浆果"
 	quest.7EA6A2B009FDDC9F.quest_desc: [
 		"§f▶ 任务目标：提交瘢痕融合器"
 		"§7▶ 效果：加速伤口愈合，持续恢复生命值"
@@ -11618,6 +11638,7 @@
 	]
 	quest.7F121F8D77B8FBA0.quest_subtitle: "§8锌系列 · 冷调干净饰面"
 	quest.7F121F8D77B8FBA0.title: "§f§l锌 · 网格围栏"
+	quest.7F1F5AD57B3C3E57.title: "姜饼屑"
 	quest.7F227303A4DF15C2.quest_desc: [
 		"&e用途：【需要雷鸣战技卷轴】自带暴击率。"
 		"&b适合：安装在“镯环”槽位。"
@@ -12990,7 +13011,6 @@
 	task.28B058DAD785FEB3.title: "驯服一只糖果独角兽"
 	task.28EDBD4A790FC604.title: "阅读钉形鞋底"
 	task.2938AE1EABBFE843.title: "Unknown type: block"
-	task.294ED5BD3E8222C1.title: "致谢"
 	task.29BFCEF134F19A15.title: "阅读战士徽章"
 	task.2A2260741F096F47.title: "下界"
 	task.2A5092B15035D856.title: "高强度弹簧"

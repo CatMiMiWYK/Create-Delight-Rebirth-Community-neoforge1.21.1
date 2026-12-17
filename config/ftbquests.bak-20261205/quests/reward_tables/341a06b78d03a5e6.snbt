@@ -1,0 +1,46 @@
+{
+	id: "341A06B78D03A5E6"
+	loot_size: 1
+	order_index: 13
+	rewards: [
+		{
+			id: "4084DF3A34E9F863"
+			item: {
+				count: 1
+				id: "minecraft:wheat_seeds"
+			}
+			weight: 5.0f
+		}
+		{ id: "1E02254184D0E86E", item: { count: 1, id: "minecraft:pumpkin_seeds" } }
+		{ id: "1023BF2B44A16B47", item: { count: 1, id: "minecraft:melon_seeds" } }
+		{ id: "2A3148EA59CC6599", item: { count: 1, id: "minecraft:beetroot_seeds" } }
+		{ id: "7560DA6C397E9106", item: { count: 1, id: "fruitsdelight:durian_sapling" } }
+		{ id: "14038DA8E8014786", item: { count: 1, id: "fruitsdelight:lemon_seeds" } }
+		{ id: "4476ACD40D6C91FD", item: { count: 1, id: "createcafe:cassava_seeds" } }
+		{
+			id: "547BB7E555203093"
+			item: {
+				count: 1
+				id: "farmersdelight:cabbage_seeds"
+			}
+			weight: 5.0f
+		}
+		{
+			id: "632772A31C8B684B"
+			item: {
+				count: 1
+				id: "farmersdelight:tomato_seeds"
+			}
+			weight: 5.0f
+		}
+		{ id: "7902315A4D19CF6A", item: { count: 1, id: "vintagedelight:cucumber_seeds" } }
+		{ id: "5AC148117D98BCC4", item: { count: 1, id: "culturaldelights:eggplant_seeds" } }
+		{ id: "2BC6173F6E119C09", item: { count: 1, id: "culturaldelights:eggplant_seeds" } }
+		{ id: "459C78AF61EDA9F5", item: { components: { "ftbquests:missing_item": "festival_delicacies:chinese_cabbage_seeds" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "12152BA87E14F56D", item: { components: { "ftbquests:missing_item": "festival_delicacies:eggplant_seeds" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "6B63909E36ED8B84", item: { components: { "ftbquests:missing_item": "festival_delicacies:garlic_chive_seeds" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "21F4B457F5E577E5", item: { components: { "ftbquests:missing_item": "festival_delicacies:fennel_seeds" }, count: 1, id: "ftbquests:missing_item" } }
+		{ id: "4625AC828BF26C4E", item: { count: 1, id: "quark:seed_pouch" } }
+		{ id: "5C8AE420FA831547", item: { count: 1, id: "supplementaries:flax_seeds" } }
+	]
+}

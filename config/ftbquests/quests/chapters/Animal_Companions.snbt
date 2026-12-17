@@ -20,7 +20,7 @@
 			shape: "rsquare"
 			size: 3.0d
 			tasks: [{
-				advancement: "alexsmobs:alexsmobs/root"
+				advancement: "alexsmobsup:alexsmobsup/root"
 				criterion: ""
 				id: "443BF498DB0DC050"
 				type: "advancement"
@@ -143,7 +143,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:fly"
+				to_observe: "alexsmobsup:fly"
 				type: "observation"
 			}]
 			x: 6.0d
@@ -159,7 +159,7 @@
 					observation_type: "entity_type"
 					observe_type: 5
 					timer: 0L
-					to_observe: "alexsmobs:lobster"
+					to_observe: "alexsmobsup:lobster"
 					type: "observation"
 				}
 				{
@@ -180,7 +180,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:cockroach"
+				to_observe: "alexsmobsup:cockroach"
 				type: "observation"
 			}]
 			x: 6.5d
@@ -200,7 +200,7 @@
 			}]
 			tasks: [
 				{
-					advancement: "alexsmobs:alexsmobs/la_cucaracha"
+					advancement: "alexsmobsup:alexsmobsup/la_cucaracha"
 					criterion: ""
 					id: "6097DF291FDF50D7"
 					type: "advancement"
@@ -224,7 +224,7 @@
 				xp: 100
 			}]
 			tasks: [{
-				advancement: "alexsmobs:alexsmobs/tame_mantis_shrimp"
+				advancement: "alexsmobsup:alexsmobsup/tame_mantis_shrimp"
 				criterion: ""
 				id: "1EE8325CF046A4A1"
 				type: "advancement"
@@ -242,7 +242,7 @@
 				xp: 100
 			}]
 			tasks: [{
-				advancement: "alexsmobs:alexsmobs/mantis_shrimp_bucket"
+				advancement: "alexsmobsup:alexsmobsup/mantis_shrimp_bucket"
 				criterion: ""
 				id: "3022698C57543B0A"
 				type: "advancement"
@@ -279,7 +279,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:leafcutter_ant"
+				to_observe: "alexsmobsup:leafcutter_ant"
 				type: "observation"
 			}]
 			x: 5.0d
@@ -290,7 +290,7 @@
 			id: "495DDB24D781F836"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				advancement: "alexsmobs:alexsmobs/stomp_leafcutter_anthill"
+				advancement: "alexsmobsup:alexsmobsup/stomp_leafcutter_anthill"
 				criterion: ""
 				id: "251DBB51F083D318"
 				type: "advancement"
@@ -303,7 +303,7 @@
 			id: "279AA1CC6987C65C"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				advancement: "alexsmobs:alexsmobs/gongylidia"
+				advancement: "alexsmobsup:alexsmobsup/gongylidia"
 				criterion: ""
 				id: "5EC34C6B01FF8506"
 				type: "advancement"
@@ -316,7 +316,7 @@
 			id: "1BB0B8F4B9E12E13"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				advancement: "alexsmobs:alexsmobs/leafcutter_ant_pupa"
+				advancement: "alexsmobsup:alexsmobsup/leafcutter_ant_pupa"
 				criterion: ""
 				id: "3CBC9DF85276CBEE"
 				type: "advancement"
@@ -329,7 +329,7 @@
 			id: "1D36D13A35180A3E"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				advancement: "alexsmobs:alexsmobs/tarantula_hawk"
+				advancement: "alexsmobsup:alexsmobsup/tarantula_hawk"
 				criterion: ""
 				id: "38CA26DA01C088D7"
 				type: "advancement"
@@ -342,7 +342,7 @@
 			id: "1DE8606EE07B72B2"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				advancement: "alexsmobs:alexsmobs/tame_tarantula_hawk"
+				advancement: "alexsmobsup:alexsmobsup/tame_tarantula_hawk"
 				criterion: ""
 				id: "7E51741312EAB0AF"
 				type: "advancement"
@@ -359,7 +359,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:mimic_octopus"
+				to_observe: "alexsmobsup:mimic_octopus"
 				type: "observation"
 			}]
 			x: 5.5d
@@ -385,7 +385,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:giant_squid"
+				to_observe: "alexsmobsup:giant_squid"
 				type: "observation"
 			}]
 			x: 7.0d
@@ -418,7 +418,7 @@
 					observation_type: "entity_type"
 					observe_type: 5
 					timer: 0L
-					to_observe: "alexsmobs:banana_slug"
+					to_observe: "alexsmobsup:banana_slug"
 					type: "observation"
 				}
 			]
@@ -439,7 +439,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:rain_frog"
+				to_observe: "alexsmobsup:rain_frog"
 				type: "observation"
 			}]
 			x: 7.0d
@@ -460,7 +460,7 @@
 					observation_type: "entity_type"
 					observe_type: 5
 					timer: 0L
-					to_observe: "alexsmobs:grizzly_bear"
+					to_observe: "alexsmobsup:grizzly_bear"
 					type: "observation"
 				}
 			]
@@ -487,7 +487,7 @@
 					observation_type: "entity_type"
 					observe_type: 5
 					timer: 0L
-					to_observe: "alexsmobs:gazelle"
+					to_observe: "alexsmobsup:gazelle"
 					type: "observation"
 				}
 			]
@@ -499,7 +499,7 @@
 			id: "252F78F22BBA6748"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				advancement: "alexsmobs:alexsmobs/tame_gorilla"
+				advancement: "alexsmobsup:alexsmobsup/tame_gorilla"
 				criterion: ""
 				id: "465ECE066E6F6AE0"
 				type: "advancement"
@@ -524,7 +524,7 @@
 			invisible_until_tasks: 1
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				advancement: "alexsmobs:alexsmobs/tame_capuchin"
+				advancement: "alexsmobsup:alexsmobsup/tame_capuchin"
 				criterion: ""
 				id: "031595708F4164FB"
 				type: "advancement"
@@ -538,7 +538,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
-					entity: "alexsmobs:moose"
+					entity: "alexsmobsup:moose"
 					id: "3A62476C609E3E62"
 					type: "kill"
 					value: 1L
@@ -558,7 +558,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
-					entity: "alexsmobs:raccoon"
+					entity: "alexsmobsup:raccoon"
 					id: "36A58C7DA22DBEA7"
 					type: "kill"
 					value: 1L
@@ -581,7 +581,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:elephant"
+				to_observe: "alexsmobsup:elephant"
 				type: "observation"
 			}]
 			x: 13.0d
@@ -593,13 +593,13 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
-					advancement: "alexsmobs:alexsmobs/tame_elephant"
+					advancement: "alexsmobsup:alexsmobsup/tame_elephant"
 					criterion: ""
 					id: "12C6E4FB4E52A36E"
 					type: "advancement"
 				}
 				{
-					advancement: "alexsmobs:alexsmobs/tame_elephant_tusked"
+					advancement: "alexsmobsup:alexsmobsup/tame_elephant_tusked"
 					criterion: ""
 					id: "30A25B597D5CB5BE"
 					type: "advancement"
@@ -613,7 +613,7 @@
 			id: "0FC8BFDE2C473840"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				advancement: "alexsmobs:alexsmobs/elephant_swag"
+				advancement: "alexsmobsup:alexsmobsup/elephant_swag"
 				criterion: ""
 				id: "492A5ABFBB7523BE"
 				type: "advancement"
@@ -630,7 +630,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:snow_leopard"
+				to_observe: "alexsmobsup:snow_leopard"
 				type: "observation"
 			}]
 			x: 13.0d
@@ -642,7 +642,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
-					entity: "alexsmobs:kangaroo"
+					entity: "alexsmobsup:kangaroo"
 					id: "666B13C51971E411"
 					type: "kill"
 					value: 1L
@@ -666,7 +666,7 @@
 			id: "4638A0A6517DD591"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				advancement: "alexsmobs:alexsmobs/kangaroo"
+				advancement: "alexsmobsup:alexsmobsup/kangaroo"
 				criterion: ""
 				id: "2699D27E3ADD295B"
 				type: "advancement"
@@ -688,7 +688,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:platypus"
+				to_observe: "alexsmobsup:platypus"
 				type: "observation"
 			}]
 			x: 13.0d
@@ -703,7 +703,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:tasmanian_devil"
+				to_observe: "alexsmobsup:tasmanian_devil"
 				type: "observation"
 			}]
 			x: 13.0d
@@ -718,7 +718,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:tiger"
+				to_observe: "alexsmobsup:tiger"
 				type: "observation"
 			}]
 			x: 13.0d
@@ -729,7 +729,7 @@
 			id: "2038EA092FA0866A"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				advancement: "alexsmobs:alexsmobs/tigers_blessing"
+				advancement: "alexsmobsup:alexsmobsup/tigers_blessing"
 				criterion: ""
 				id: "272CCF7459FCB77D"
 				type: "advancement"
@@ -746,7 +746,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:anteater"
+				to_observe: "alexsmobsup:anteater"
 				type: "observation"
 			}]
 			x: 13.0d
@@ -757,7 +757,7 @@
 			id: "570C5C561EF72C08"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				advancement: "alexsmobs:alexsmobs/breed_anteater"
+				advancement: "alexsmobsup:alexsmobsup/breed_anteater"
 				criterion: ""
 				id: "2C9C3E14102D8117"
 				type: "advancement"
@@ -770,7 +770,7 @@
 			id: "391BB239A590E550"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				advancement: "alexsmobs:alexsmobs/maned_wolf_apple"
+				advancement: "alexsmobsup:alexsmobsup/maned_wolf_apple"
 				criterion: ""
 				id: "5FF5CD05849D7050"
 				type: "advancement"
@@ -787,7 +787,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:gelada_monkey"
+				to_observe: "alexsmobsup:gelada_monkey"
 				type: "observation"
 			}]
 			x: 13.0d
@@ -802,7 +802,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:jerboa"
+				to_observe: "alexsmobsup:jerboa"
 				type: "observation"
 			}]
 			x: 12.0d
@@ -817,7 +817,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:rhinoceros"
+				to_observe: "alexsmobsup:rhinoceros"
 				type: "observation"
 			}]
 			x: 10.0d
@@ -829,7 +829,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
-					entity: "alexsmobs:bison"
+					entity: "alexsmobsup:bison"
 					id: "2B7A30B9E59721C3"
 					type: "kill"
 					value: 1L
@@ -853,7 +853,7 @@
 			id: "4FF63C846511501E"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				advancement: "alexsmobs:alexsmobs/bison_spyglass"
+				advancement: "alexsmobsup:alexsmobsup/bison_spyglass"
 				criterion: ""
 				id: "334118673EF20472"
 				type: "advancement"
@@ -870,7 +870,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:sugar_glider"
+				to_observe: "alexsmobsup:sugar_glider"
 				type: "observation"
 			}]
 			x: 10.0d
@@ -885,7 +885,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:skunk"
+				to_observe: "alexsmobsup:skunk"
 				type: "observation"
 			}]
 			x: 9.0d
@@ -896,7 +896,7 @@
 			id: "7454F22C77A7885B"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				advancement: "alexsmobs:alexsmobs/skunk"
+				advancement: "alexsmobsup:alexsmobsup/skunk"
 				criterion: ""
 				id: "411B491992EA9948"
 				type: "advancement"
@@ -914,7 +914,7 @@
 				xp: 100
 			}]
 			tasks: [{
-				advancement: "alexsmobs:alexsmobs/stink_bottle"
+				advancement: "alexsmobsup:alexsmobsup/stink_bottle"
 				criterion: ""
 				id: "1059EE3CF5FC3FC7"
 				type: "advancement"
@@ -927,7 +927,7 @@
 			id: "0761CA25B3C69985"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				advancement: "alexsmobs:alexsmobs/orcas_might"
+				advancement: "alexsmobsup:alexsmobsup/orcas_might"
 				criterion: ""
 				id: "0F842D80E3F7C09E"
 				type: "advancement"
@@ -944,7 +944,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:seal"
+				to_observe: "alexsmobsup:seal"
 				type: "observation"
 			}]
 			x: 1.0d
@@ -982,7 +982,7 @@
 					observation_type: "entity_type"
 					observe_type: 5
 					timer: 0L
-					to_observe: "alexsmobs:cachalot_whale"
+					to_observe: "alexsmobsup:cachalot_whale"
 					type: "observation"
 				}
 			]
@@ -994,7 +994,7 @@
 			id: "7B65475E3465CD6D"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				advancement: "alexsmobs:alexsmobs/save_cachalot_whale"
+				advancement: "alexsmobsup:alexsmobsup/save_cachalot_whale"
 				criterion: ""
 				id: "32DFF334920BEFF8"
 				type: "advancement"
@@ -1029,7 +1029,7 @@
 					observation_type: "entity_type"
 					observe_type: 5
 					timer: 0L
-					to_observe: "alexsmobs:hammerhead_shark"
+					to_observe: "alexsmobsup:hammerhead_shark"
 					type: "observation"
 				}
 				{
@@ -1068,7 +1068,7 @@
 					observation_type: "entity_type"
 					observe_type: 5
 					timer: 0L
-					to_observe: "alexsmobs:blobfish"
+					to_observe: "alexsmobsup:blobfish"
 					type: "observation"
 				}
 				{
@@ -1090,7 +1090,7 @@
 					observation_type: "entity_type"
 					observe_type: 5
 					timer: 0L
-					to_observe: "alexsmobs:frilled_shark"
+					to_observe: "alexsmobsup:frilled_shark"
 					type: "observation"
 				}
 				{
@@ -1111,7 +1111,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:comb_jelly"
+				to_observe: "alexsmobsup:comb_jelly"
 				type: "observation"
 			}]
 			x: 0.0d
@@ -1127,7 +1127,7 @@
 					observation_type: "entity_type"
 					observe_type: 5
 					timer: 0L
-					to_observe: "alexsmobs:devils_hole_pupfish"
+					to_observe: "alexsmobsup:devils_hole_pupfish"
 					type: "observation"
 				}
 				{
@@ -1149,7 +1149,7 @@
 					observation_type: "entity_type"
 					observe_type: 5
 					timer: 0L
-					to_observe: "alexsmobs:catfish"
+					to_observe: "alexsmobsup:catfish"
 					type: "observation"
 				}
 				{
@@ -1175,7 +1175,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:flying_fish"
+				to_observe: "alexsmobsup:flying_fish"
 				type: "observation"
 			}]
 			x: -1.0d
@@ -1214,7 +1214,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:mudskipper"
+				to_observe: "alexsmobsup:mudskipper"
 				type: "observation"
 			}]
 			x: 0.0d
@@ -1229,7 +1229,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:roadrunner"
+				to_observe: "alexsmobsup:roadrunner"
 				type: "observation"
 			}]
 			x: 2.5d
@@ -1268,7 +1268,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:hummingbird"
+				to_observe: "alexsmobsup:hummingbird"
 				type: "observation"
 			}]
 			x: 2.5d
@@ -1300,7 +1300,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:shoebill"
+				to_observe: "alexsmobsup:shoebill"
 				type: "observation"
 			}]
 			x: 2.5d
@@ -1315,7 +1315,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:crow"
+				to_observe: "alexsmobsup:crow"
 				type: "observation"
 			}]
 			x: 1.5d
@@ -1330,7 +1330,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:emu"
+				to_observe: "alexsmobsup:emu"
 				type: "observation"
 			}]
 			x: 0.5d
@@ -1381,7 +1381,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:bald_eagle"
+				to_observe: "alexsmobsup:bald_eagle"
 				type: "observation"
 			}]
 			x: -0.5d
@@ -1421,7 +1421,7 @@
 				xp: 100
 			}]
 			tasks: [{
-				advancement: "alexsmobs:alexsmobs/bald_eagle_challenge"
+				advancement: "alexsmobsup:alexsmobsup/bald_eagle_challenge"
 				criterion: ""
 				id: "21AEB1C2D9472EE1"
 				type: "advancement"
@@ -1438,7 +1438,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:seagull"
+				to_observe: "alexsmobsup:seagull"
 				type: "observation"
 			}]
 			x: -1.5d
@@ -1453,7 +1453,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:toucan"
+				to_observe: "alexsmobsup:toucan"
 				type: "observation"
 			}]
 			x: -2.5d
@@ -1468,7 +1468,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:potoo"
+				to_observe: "alexsmobsup:potoo"
 				type: "observation"
 			}]
 			x: -2.5d
@@ -1483,7 +1483,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:blue_jay"
+				to_observe: "alexsmobsup:blue_jay"
 				type: "observation"
 			}]
 			x: -2.5d
@@ -1498,7 +1498,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:crocodile"
+				to_observe: "alexsmobsup:crocodile"
 				type: "observation"
 			}]
 			x: 6.0d
@@ -1538,7 +1538,7 @@
 				xp: 100
 			}]
 			tasks: [{
-				advancement: "alexsmobs:alexsmobs/breed_crocodile"
+				advancement: "alexsmobsup:alexsmobsup/breed_crocodile"
 				criterion: ""
 				id: "652579936E361641"
 				type: "advancement"
@@ -1555,7 +1555,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:rattlesnake"
+				to_observe: "alexsmobsup:rattlesnake"
 				type: "observation"
 			}]
 			x: 6.5d
@@ -1570,7 +1570,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:komodo_dragon"
+				to_observe: "alexsmobsup:komodo_dragon"
 				type: "observation"
 			}]
 			x: 5.0d
@@ -1585,7 +1585,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:alligator_snapping_turtle"
+				to_observe: "alexsmobsup:alligator_snapping_turtle"
 				type: "observation"
 			}]
 			x: 5.0d
@@ -1624,7 +1624,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:anaconda"
+				to_observe: "alexsmobsup:anaconda"
 				type: "observation"
 			}]
 			x: 4.0d
@@ -1663,7 +1663,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:terrapin"
+				to_observe: "alexsmobsup:terrapin"
 				type: "observation"
 			}]
 			x: 3.5d
@@ -1720,7 +1720,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:sunbird"
+				to_observe: "alexsmobsup:sunbird"
 				type: "observation"
 			}]
 			x: -5.5d
@@ -1736,7 +1736,7 @@
 				xp: 100
 			}]
 			tasks: [{
-				advancement: "alexsmobs:alexsmobs/sunbird_blessing"
+				advancement: "alexsmobsup:alexsmobsup/sunbird_blessing"
 				criterion: ""
 				id: "34196DA460416746"
 				type: "advancement"
@@ -1798,7 +1798,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:mungus"
+				to_observe: "alexsmobsup:mungus"
 				type: "observation"
 			}]
 			x: -7.5d
@@ -1813,7 +1813,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:guster"
+				to_observe: "alexsmobsup:guster"
 				type: "observation"
 			}]
 			x: -8.5d
@@ -1828,7 +1828,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:froststalker"
+				to_observe: "alexsmobsup:froststalker"
 				type: "observation"
 			}]
 			x: -9.5d
@@ -1867,7 +1867,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:tusklin"
+				to_observe: "alexsmobsup:tusklin"
 				type: "observation"
 			}]
 			x: -9.5d
@@ -1899,7 +1899,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:rocky_roller"
+				to_observe: "alexsmobsup:rocky_roller"
 				type: "observation"
 			}]
 			x: -9.5d
@@ -1938,7 +1938,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:flutter"
+				to_observe: "alexsmobsup:flutter"
 				type: "observation"
 			}]
 			x: -9.5d
@@ -1953,7 +1953,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:skelewag"
+				to_observe: "alexsmobsup:skelewag"
 				type: "observation"
 			}]
 			x: -9.5d
@@ -1985,7 +1985,7 @@
 					type: "item"
 				}
 				{
-					entity: "alexsmobs:skelewag"
+					entity: "alexsmobsup:skelewag"
 					id: "0A854F7C42D2D2B4"
 					type: "kill"
 					value: 50L
@@ -2004,7 +2004,7 @@
 					observation_type: "entity_type"
 					observe_type: 5
 					timer: 0L
-					to_observe: "alexsmobs:bunfungus"
+					to_observe: "alexsmobsup:bunfungus"
 					type: "observation"
 				}
 				{
@@ -2048,7 +2048,7 @@
 					observation_type: "entity_type"
 					observe_type: 5
 					timer: 0L
-					to_observe: "alexsmobs:farseer"
+					to_observe: "alexsmobsup:farseer"
 					type: "observation"
 				}
 				{
@@ -2070,7 +2070,7 @@
 					observation_type: "entity_type"
 					observe_type: 5
 					timer: 0L
-					to_observe: "alexsmobs:skreecher"
+					to_observe: "alexsmobsup:skreecher"
 					type: "observation"
 				}
 				{
@@ -2108,7 +2108,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:underminer"
+				to_observe: "alexsmobsup:underminer"
 				type: "observation"
 			}]
 			x: -5.5d
@@ -2119,7 +2119,7 @@
 			id: "3E540298ED0A5EF7"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				advancement: "alexsmobs:alexsmobs/ghostly_pickaxe"
+				advancement: "alexsmobsup:alexsmobsup/ghostly_pickaxe"
 				criterion: ""
 				id: "1A3A0D8706FD209D"
 				type: "advancement"
@@ -2161,7 +2161,7 @@
 					observation_type: "entity_type"
 					observe_type: 5
 					timer: 0L
-					to_observe: "alexsmobs:bone_serpent"
+					to_observe: "alexsmobsup:bone_serpent"
 					type: "observation"
 				}
 				{
@@ -2183,7 +2183,7 @@
 					observation_type: "entity_type"
 					observe_type: 5
 					timer: 0L
-					to_observe: "alexsmobs:crimson_mosquito"
+					to_observe: "alexsmobsup:crimson_mosquito"
 					type: "observation"
 				}
 				{
@@ -2233,7 +2233,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:warped_toad"
+				to_observe: "alexsmobsup:warped_toad"
 				type: "observation"
 			}]
 			x: -11.0d
@@ -2249,7 +2249,7 @@
 					observation_type: "entity_type"
 					observe_type: 5
 					timer: 0L
-					to_observe: "alexsmobs:soul_vulture"
+					to_observe: "alexsmobsup:soul_vulture"
 					type: "observation"
 				}
 				{
@@ -2282,7 +2282,7 @@
 					observation_type: "entity_type"
 					observe_type: 5
 					timer: 0L
-					to_observe: "alexsmobs:dropbear"
+					to_observe: "alexsmobsup:dropbear"
 					type: "observation"
 				}
 				{
@@ -2325,7 +2325,7 @@
 					observation_type: "entity_type"
 					observe_type: 5
 					timer: 0L
-					to_observe: "alexsmobs:straddler"
+					to_observe: "alexsmobsup:straddler"
 					type: "observation"
 				}
 				{
@@ -2363,7 +2363,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:stradpole"
+				to_observe: "alexsmobsup:stradpole"
 				type: "observation"
 			}]
 			x: -11.0d
@@ -2379,7 +2379,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:warped_mosco"
+				to_observe: "alexsmobsup:warped_mosco"
 				type: "observation"
 			}]
 			x: -10.5d
@@ -2435,7 +2435,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:laviathan"
+				to_observe: "alexsmobsup:laviathan"
 				type: "observation"
 			}]
 			x: -7.5d
@@ -2475,7 +2475,7 @@
 				xp: 100
 			}]
 			tasks: [{
-				advancement: "alexsmobs:alexsmobs/laviathan_spyglass"
+				advancement: "alexsmobsup:alexsmobsup/laviathan_spyglass"
 				criterion: ""
 				id: "38CEB8B62BFBF56C"
 				type: "advancement"
@@ -2493,7 +2493,7 @@
 					observation_type: "entity_type"
 					observe_type: 5
 					timer: 0L
-					to_observe: "alexsmobs:endergrade"
+					to_observe: "alexsmobsup:endergrade"
 					type: "observation"
 				}
 				{
@@ -2515,7 +2515,7 @@
 					observation_type: "entity_type"
 					observe_type: 5
 					timer: 0L
-					to_observe: "alexsmobs:mimicube"
+					to_observe: "alexsmobsup:mimicube"
 					type: "observation"
 				}
 				{
@@ -2536,7 +2536,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:spectre"
+				to_observe: "alexsmobsup:spectre"
 				type: "observation"
 			}]
 			x: -7.5d
@@ -2551,7 +2551,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:enderiophage"
+				to_observe: "alexsmobsup:enderiophage"
 				type: "observation"
 			}]
 			x: -5.5d
@@ -2583,7 +2583,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:cosmaw"
+				to_observe: "alexsmobsup:cosmaw"
 				type: "observation"
 			}]
 			x: -4.5d
@@ -2598,7 +2598,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:cosmic_cod"
+				to_observe: "alexsmobsup:cosmic_cod"
 				type: "observation"
 			}]
 			x: -4.5d
@@ -2645,7 +2645,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:void_worm"
+				to_observe: "alexsmobsup:void_worm"
 				type: "observation"
 			}]
 			x: -5.5d
@@ -3298,7 +3298,7 @@
 				type: "random"
 			}]
 			tasks: [{
-				entity: "alexsmobs:farseer"
+				entity: "alexsmobsup:farseer"
 				id: "08FB5D7D992E9B8A"
 				type: "kill"
 				value: 1L
@@ -3409,7 +3409,7 @@
 				observation_type: "entity_type"
 				observe_type: 5
 				timer: 0L
-				to_observe: "alexsmobs:mungus"
+				to_observe: "alexsmobsup:mungus"
 				type: "observation"
 			}]
 			x: -9.5d

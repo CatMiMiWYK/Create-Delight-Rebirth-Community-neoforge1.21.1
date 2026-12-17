@@ -47,11 +47,7 @@ function cdViewerRemove(type, cb) {
       const one = (x) => {
         try {
           if (x === null || x === undefined) return;
-          if (
-            typeof x !== 'string' &&
-            typeof x.getItem !== 'function' &&
-            typeof x.length === 'number'
-          ) {
+          if (typeof x !== 'string' && typeof x.getItem !== 'function' && typeof x.length === 'number') {
             for (let i = 0; i < x.length; i++) one(x[i]);
             return;
           }

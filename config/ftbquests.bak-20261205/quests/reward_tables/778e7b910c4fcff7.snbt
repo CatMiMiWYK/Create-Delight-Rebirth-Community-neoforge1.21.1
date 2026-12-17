@@ -1,0 +1,40 @@
+{
+	id: "778E7B910C4FCFF7"
+	loot_size: 1
+	order_index: 14
+	rewards: [
+		{
+			id: "304A98481F20A40E"
+			item: {
+				count: 1
+				id: "createdelightcore:iron_coin"
+			}
+			weight: 2.0f
+		}
+		{ id: "78F93A8E945D1DBD", item: { count: 1, id: "createdelightcore:copper_coin" } }
+		{
+			id: "6152D98249978614"
+			item: {
+				count: 1
+				id: "createdelightcore:gold_coin"
+			}
+			weight: 0.75f
+		}
+		{
+			id: "1AD389DDAF00F965"
+			item: {
+				count: 1
+				id: "createdelightcore:emerald_coin"
+			}
+			weight: 0.1f
+		}
+		{
+			id: "7BFDA9629FE74A18"
+			item: {
+				count: 1
+				id: "createdelightcore:netherite_coin"
+			}
+			weight: 0.01f
+		}
+	]
+}

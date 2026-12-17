@@ -1,6 +1,6 @@
 if (global.hasAllMods(['tacz', 'dummmmmmy'])) {
   ServerEvents.recipes((event) => {
-    remove_recipes_id(event, ['tacz:gunpowder', 'tacz:gun_smith_table', 'tacz:target']);
+    remove_recipes_id(event, ['tacz:target']);
 
     event
       .shaped('tacz:target', ['AAA', 'ABA', 'AAA'], {

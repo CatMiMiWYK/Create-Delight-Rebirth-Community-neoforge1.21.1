@@ -29,5 +29,7 @@ if (global.hasMod('create')) {
 
 // 2026-12-12 从影子脚本 mods/create/_cdr_delta.js 合并过来的独有条目（其标签段已停用）
 ServerEvents.tags('fluid', (event) => {
-  event.add('create:bottomless/allow', ['vintageimprovements:sulfuric_acid']);
+  event.add('create:bottomless/allow', [
+    'vintageimprovements:sulfuric_acid',
+  ]);
 });

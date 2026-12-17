@@ -12,4 +12,5 @@ ServerEvents.recipes((event) => {
   };
 });
 
+
 // 12-12 修正：以下标签原本写在错误的 tags 事件里（item/block/fluid 混用），按真实类型归位

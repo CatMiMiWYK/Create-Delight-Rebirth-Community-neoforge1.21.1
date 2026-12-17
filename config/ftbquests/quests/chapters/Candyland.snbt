@@ -7,23 +7,16 @@
 		id: "alexscavesup:gumball_pile"
 	}
 	id: "11CC1E726D9118BC"
-	images: [{
-		click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default糖豆"
-		height: 0.4583333333333333d
-		id: "40D53D127BD432B6"
-		image: ""
-		quest_enhance_exclude_from_box_selection: 0b
-		rotation: 0.0d
-		width: 0.75d
-		x: -5.0d
-		y: 2.0d
-	}]
+	images: [ ]
 	order_index: 10
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
 	quests: [
 		{
+			icon: {
+				id: "alexscavesup:gumball_pile"
+			}
 			id: "278C1A8A569B34B7"
 			quest_enhance_disable_scroll_paging: false
 			size: 2.0d
@@ -38,6 +31,9 @@
 		}
 		{
 			dependencies: ["278C1A8A569B34B7"]
+			icon: {
+				id: "alexscavesup:spawn_egg_caramel_cube"
+			}
 			id: "2CC1BC6ACE08C47A"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -60,6 +56,9 @@
 		}
 		{
 			dependencies: ["278C1A8A569B34B7"]
+			icon: {
+				id: "alexscavesup:spawn_egg_gumbeeper"
+			}
 			id: "3646EB84565B8EDF"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -83,6 +82,9 @@
 		}
 		{
 			dependencies: ["2E87AE1160C2E83A"]
+			icon: {
+				id: "alexscavesup:gingerbread_helmet"
+			}
 			id: "2C227E1C5201EC1D"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -120,6 +122,9 @@
 		}
 		{
 			dependencies: ["4BD0AD910E185807"]
+			icon: {
+				id: "alexscavesup:gingerbread_crumbs"
+			}
 			id: "7F1F5AD57B3C3E57"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -132,6 +137,9 @@
 		}
 		{
 			dependencies: ["278C1A8A569B34B7"]
+			icon: {
+				id: "alexscavesup:vanilla_ice_cream_scoop"
+			}
 			id: "38FEB46E9F16E159"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [
@@ -216,6 +224,9 @@
 		}
 		{
 			dependencies: ["278C1A8A569B34B7"]
+			icon: {
+				id: "alexscavesup:gelatin_red"
+			}
 			id: "5750ECB9C1709BB9"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -228,6 +239,9 @@
 		}
 		{
 			dependencies: ["278C1A8A569B34B7"]
+			icon: {
+				id: "alexscavesup:peppermint_powder"
+			}
 			id: "46A2A4617CF4877C"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -240,6 +254,9 @@
 		}
 		{
 			dependencies: ["2E33F1249238AF9E"]
+			icon: {
+				id: "alexscavesup:radiant_essence"
+			}
 			id: "69944633AC8D22F7"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -252,6 +269,9 @@
 		}
 		{
 			dependencies: ["4BD0AD910E185807"]
+			icon: {
+				id: "alexscavesup:confection_oven"
+			}
 			id: "2E87AE1160C2E83A"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -272,6 +292,9 @@
 		}
 		{
 			dependencies: ["69944633AC8D22F7"]
+			icon: {
+				id: "alexscavesup:conversion_crucible"
+			}
 			id: "338129D1624B153A"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -296,6 +319,9 @@
 				"4BD0AD910E185807"
 				"7F1F5AD57B3C3E57"
 			]
+			icon: {
+				id: "alexscavesup:gingerbarrel"
+			}
 			id: "275E2EAA61ABC223"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -308,6 +334,9 @@
 		}
 		{
 			dependencies: ["1D8177D02710667A"]
+			icon: {
+				id: "alexscavesup:gobthumper"
+			}
 			id: "1D983ED8ED5B0BFB"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -320,6 +349,9 @@
 		}
 		{
 			dependencies: ["278C1A8A569B34B7"]
+			icon: {
+				id: "alexscavesup:candy_cane"
+			}
 			id: "54368B2A50A6A0A7"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -341,6 +373,9 @@
 		}
 		{
 			dependencies: ["278C1A8A569B34B7"]
+			icon: {
+				id: "alexscavesup:frostmint"
+			}
 			id: "22C2E93C6347BF12"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -362,6 +397,9 @@
 		}
 		{
 			dependencies: ["278C1A8A569B34B7"]
+			icon: {
+				id: "alexscavesup:giant_sweetberry"
+			}
 			id: "7E971B325ED93F82"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -374,6 +412,9 @@
 		}
 		{
 			dependencies: ["5750ECB9C1709BB9"]
+			icon: {
+				id: "alexscavesup:gummy_ring_red"
+			}
 			id: "5EE546E079A6747B"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [
@@ -408,6 +449,9 @@
 		}
 		{
 			dependencies: ["2CC1BC6ACE08C47A"]
+			icon: {
+				id: "alexscavesup:caramel_apple"
+			}
 			id: "35A44DD49F796034"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -429,6 +473,9 @@
 		}
 		{
 			dependencies: ["35A44DD49F796034"]
+			icon: {
+				id: "alexscavesup:spawn_egg_candicorn"
+			}
 			id: "6FCB5249B7643E44"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -442,6 +489,9 @@
 		}
 		{
 			dependencies: ["278C1A8A569B34B7"]
+			icon: {
+				id: "alexscavesup:spawn_egg_gingerbread_man"
+			}
 			id: "4BD0AD910E185807"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -455,6 +505,9 @@
 		}
 		{
 			dependencies: ["278C1A8A569B34B7"]
+			icon: {
+				id: "alexscavesup:hot_chocolate_bottle"
+			}
 			id: "0228E972777A85C9"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -467,6 +520,9 @@
 		}
 		{
 			dependencies: ["1DC5E003961CA53D"]
+			icon: {
+				id: "alexscavesup:jelly_bean"
+			}
 			id: "7141C1EC0D7702D2"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -479,7 +535,7 @@
 			}]
 			tasks: [{
 				id: "26277D6CE5C3C69B"
-				item: { components: { "ftbfiltersystem:filter": "or(item_tag(netherexp:doesnt_modify_potion_stack_size))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				item: { count: 1, id: "alexscavesup:jelly_bean" }
 				type: "item"
 			}]
 			x: -4.0d
@@ -487,6 +543,9 @@
 		}
 		{
 			dependencies: ["278C1A8A569B34B7"]
+			icon: {
+				id: "alexscavesup:purple_soda_bottle"
+			}
 			id: "126AD66CE6378CF8"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -507,6 +566,9 @@
 			]
 			dependency_requirement: "all_started"
 			hide_dependency_lines: true
+			icon: {
+				id: "alexscavesup:sundae"
+			}
 			id: "1A740811A8BAC55B"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -528,6 +590,9 @@
 		}
 		{
 			dependencies: ["278C1A8A569B34B7"]
+			icon: {
+				id: "alexscavesup:sweetish_fish_red"
+			}
 			id: "1DC5E003961CA53D"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [
@@ -563,6 +628,9 @@
 		{
 			dependencies: ["278C1A8A569B34B7"]
 			hide_dependency_lines: true
+			icon: {
+				id: "alexscavesup:alex_meal"
+			}
 			id: "008FCE2C7E01286C"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -634,6 +702,9 @@
 		}
 		{
 			dependencies: ["1D8177D02710667A"]
+			icon: {
+				id: "alexscavesup:candy_cane_hook"
+			}
 			id: "1E98DA71B3E82F6F"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -646,6 +717,9 @@
 		}
 		{
 			dependencies: ["126AD66CE6378CF8"]
+			icon: {
+				id: "alexscavesup:purple_soda_bottle_rocket"
+			}
 			id: "7AE5D359B0B7CA65"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -667,6 +741,9 @@
 		}
 		{
 			dependencies: ["04778EFD56A81C80"]
+			icon: {
+				id: "alexscavesup:sack_of_sating"
+			}
 			id: "11387D5437F357DD"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -680,6 +757,9 @@
 		}
 		{
 			dependencies: ["22C2E93C6347BF12"]
+			icon: {
+				id: "alexscavesup:frostmint_spear"
+			}
 			id: "496B6D902F85E8D9"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -692,6 +772,9 @@
 		}
 		{
 			dependencies: ["54368B2A50A6A0A7"]
+			icon: {
+				id: "alexscavesup:sharpened_candy_cane"
+			}
 			id: "479D2AA0928D94D2"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -704,6 +787,9 @@
 		}
 		{
 			dependencies: ["2E33F1249238AF9E"]
+			icon: {
+				id: "alexscavesup:sugar_staff"
+			}
 			id: "06A9DC545F9F0E68"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -716,6 +802,9 @@
 		}
 		{
 			dependencies: ["3646EB84565B8EDF"]
+			icon: {
+				id: "alexscavesup:shot_gum"
+			}
 			id: "18A6FA761345806D"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -728,6 +817,9 @@
 		}
 		{
 			dependencies: ["278C1A8A569B34B7"]
+			icon: {
+				id: "alexscavesup:licoroot_vine"
+			}
 			id: "1D8177D02710667A"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -740,6 +832,9 @@
 		}
 		{
 			dependencies: ["1E98DA71B3E82F6F"]
+			icon: {
+				id: "alexscavesup:spawn_egg_gum_worm"
+			}
 			id: "04778EFD56A81C80"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -772,6 +867,9 @@
 		{
 			dependencies: ["278C1A8A569B34B7"]
 			hide_dependency_lines: true
+			icon: {
+				id: "alexscavesup:rock_candy_white"
+			}
 			id: "0E304FB124AC4C64"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [
@@ -878,6 +976,9 @@
 		}
 		{
 			dependencies: ["278C1A8A569B34B7"]
+			icon: {
+				id: "alexscavesup:spawn_egg_licowitch"
+			}
 			id: "2E33F1249238AF9E"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -900,6 +1001,9 @@
 		}
 		{
 			dependencies: ["58FA73E9933465FA"]
+			icon: {
+				id: "alexscavesup:rainbounce_boots"
+			}
 			id: "028A18E266C539E7"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -912,6 +1016,9 @@
 		}
 		{
 			dependencies: ["69944633AC8D22F7"]
+			icon: {
+				id: "alexscavesup:sundrop"
+			}
 			id: "58FA73E9933465FA"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -924,6 +1031,9 @@
 		}
 		{
 			dependencies: ["38FEB46E9F16E159"]
+			icon: {
+				id: "alexscavesup:vanilla_ice_cream"
+			}
 			id: "731F8C9DC5ADC57F"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [
@@ -948,6 +1058,9 @@
 		}
 		{
 			dependencies: ["1D8177D02710667A"]
+			icon: {
+				id: "alexscavesup:licoroot"
+			}
 			id: "410E78E98F2CA0E2"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -959,6 +1072,9 @@
 			y: 3.0d
 		}
 		{
+			icon: {
+				id: "alexscavesup:candy_cane"
+			}
 			id: "0501DD97040BC06D"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{

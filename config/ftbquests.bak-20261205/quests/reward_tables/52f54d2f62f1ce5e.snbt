@@ -1,0 +1,52 @@
+{
+	id: "52F54D2F62F1CE5E"
+	loot_size: 1
+	order_index: 25
+	rewards: [
+		{
+			count: 16
+			id: "645AFC8EC31F4C55"
+			item: {
+				count: 1
+				id: "minecraft:mud"
+			}
+			random_bonus: 16
+		}
+		{
+			count: 16
+			id: "35CFB83EF6ECB357"
+			item: {
+				count: 1
+				id: "minecraft:coarse_dirt"
+			}
+			random_bonus: 16
+		}
+		{
+			count: 16
+			id: "78F8F482C672052E"
+			item: {
+				count: 1
+				id: "minecraft:soul_soil"
+			}
+			random_bonus: 16
+		}
+		{
+			count: 16
+			id: "3709427C6AB88541"
+			item: {
+				count: 1
+				id: "minecraft:podzol"
+			}
+			random_bonus: 16
+		}
+		{
+			count: 16
+			id: "4CE9E64F5204D543"
+			item: {
+				count: 1
+				id: "minecraft:clay"
+			}
+			random_bonus: 16
+		}
+	]
+}

@@ -77,9 +77,7 @@ ServerEvents.recipes((e) => {
     CreateItem.of('crabbersdelight:pearl', 0.5),
   ]);
   e.recipes.farmersdelight
-    .cooking(
-      'meals',
-      [
+    .cooking('meals', [
         'crabbersdelight:crab',
         'crabbersdelight:shrimp',
         'minecraft:cooked_porkchop',

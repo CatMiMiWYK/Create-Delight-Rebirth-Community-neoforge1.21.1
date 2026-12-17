@@ -1,0 +1,290 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "voyage_of_stars"
+	group: "14CFC96B5B37F10B"
+	id: "5C904287FAE8488A"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5D413834648E277E"
+			tasks: [{
+				id: "43CDABE68393929D"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "49759BA2FFD9ED2D"
+			tasks: [{
+				id: "361B8B8E75482FFF"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6C6B2505ED53D1F2"
+			tasks: [{
+				id: "5D2B2E81F5C3A7D0"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1F75964D5DF64594"
+			tasks: [{
+				id: "05EEF2BA49205DC1"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "298DCE38C0E0D5B9"
+			tasks: [{
+				id: "21D7DEFD42EBACF7"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1DD55129A6C4D355"
+			tasks: [{
+				id: "16F0AC2789780655"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "0A974EE1B5462D2A"
+			tasks: [{
+				id: "638F884BA21A6BD9"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "089E81F7DCA47A98"
+			tasks: [{
+				advancement: "minecraft:story/root"
+				criterion: ""
+				id: "00682A403F82D3BF"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1F2950ECAD5BEAC8"
+			tasks: [{
+				id: "6BF2CB71D50411B1"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "591CA06C6483B19B"
+			tasks: [{
+				id: "65B3285F63DC4542"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "1F6B56E6DE97C1D7"
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "76C2EE32057A2768"
+				type: "dimension"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "53F8AADD69D02613"
+			tasks: [{
+				id: "4A0B3550BF43FA98"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2E6B5F41CF4AA9BC"
+			tasks: [
+				{
+					id: "03647EC8926C208F"
+					item: { }
+					type: "item"
+				}
+				{
+					id: "0BFCA2DB3C2E68AC"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "08C745BBD482DFE1"
+			tasks: [{
+				id: "49F9E599DDA4FE2E"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "6E1FA3004CE9768C"
+			tasks: [{
+				id: "5F879AB9186E94AF"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "0A838A84677688BA"
+			tasks: [{
+				id: "6E16BCDDD0EAA6E6"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "54954EA4980915B0"
+			tasks: [{
+				id: "13AFACBA70E3AA15"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "77DBDCB991847E35"
+			tasks: [{
+				advancement: "minecraft:story/root"
+				criterion: ""
+				id: "596E02BC4409566D"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "2322C47E80F706AA"
+			tasks: [{
+				id: "08F14997892AB57F"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "0A78650F17E1E069"
+			tasks: [{
+				id: "74C650668673026E"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3AB22C937A6B1E8C"
+			tasks: [{
+				id: "502C2B46DFA51F45"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "119E0BF4CFAA0B5F"
+			tasks: [{
+				id: "2DA834973EBF90E4"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "25377BD23842CC96"
+			tasks: [
+				{
+					id: "6CDA56C913CAFDF9"
+					item: { }
+					type: "item"
+				}
+				{
+					id: "25B0D54FE4BCDD85"
+					item: { }
+					type: "item"
+				}
+				{
+					id: "5B10C5D1B271D24F"
+					item: { }
+					type: "item"
+				}
+				{
+					id: "7D2BA98D2909AA5A"
+					item: { }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "615F08354B8D9B00"
+			tasks: [{
+				id: "2DABB6DC54F56730"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3C1CBC4F971804DF"
+			tasks: [{
+				id: "0813B5CCB8B8A1A1"
+				item: { }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "4500AE5CD0F890A9"
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

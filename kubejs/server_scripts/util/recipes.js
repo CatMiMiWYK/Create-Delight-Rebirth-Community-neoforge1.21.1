@@ -208,6 +208,15 @@ function cd_deploy(result, items) {
   });
   if (conv.some((x) => x == null)) {
     // 有空标签/缺失物品：退化成一条无操作压制步，保证整条序列还能被解析
+    // F15：退化必须留痕，避免配方静默消失难以定位
+    try {
+      console.warn(
+        '[cd_deploy] 参数缺失，退化为占位压制步: ' +
+          list.join(' | ') +
+          ' | 缺失: ' +
+          list.filter((x, i) => conv[i] == null).join(', ')
+      );
+    } catch (e) {}
     let anchor = cd_step_ing(list[0]);
     if (anchor == null) anchor = result;
     if (cdCreateRecipes && cdCreateRecipes.pressing) {
